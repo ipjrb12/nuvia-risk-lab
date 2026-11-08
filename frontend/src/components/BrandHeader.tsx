@@ -28,7 +28,7 @@ export default function BrandHeader() {
               {link.label === "Decision Lab" && <span data-testid="decision-lab-active-marker" className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-[#e6b84a]" />}
             </NavLink>
           ))}
-          <div data-testid="header-learning-status" className="flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white/80"><Sparkles size={13} className="text-[#e6b84a]" /> Explore</div>
+          <Link to="/#modules" data-testid="header-explore-link" className="flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white/80 transition-colors duration-200 hover:bg-white/20 hover:text-white"><Sparkles size={13} className="text-[#e6b84a]" /> Explore labs</Link>
         </nav>
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger render={<Button data-testid="mobile-navigation-button" variant="ghost" size="icon" className="text-white hover:bg-white/10 md:hidden" />}><Menu /></SheetTrigger>

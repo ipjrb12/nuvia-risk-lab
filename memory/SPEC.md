@@ -10,7 +10,12 @@ Standalone NUVIA Institute learning application for investigating insurance and 
 - `AssessmentReport`: exact five 4-point dimensions, total out of 20, three strengths, two opportunities, and learning points.
 
 ## Key flows
-1. Home → any of five section landing pages → distinct workspace prototype.
+1. Home → any of five section landing pages (hero + learning objectives) → "Open the workspace" scrolls to that lab's interactive workspace.
+   - Claims: vertical numbered steps — Claim overview, Evidence & documents (4 doc slots w/ review notes), Policy & coverage (Yes/No/Unknown per question), Investigation steps checklist, Assess & settle decision.
+   - Corporate: horizontal tabs — Company profile, Operations checklist, Risk assessment (student 1–5 ratings), Financials checklist, Exposure analysis (bar chart from student ratings), Terms & decision.
+   - Captive: circular hub nav — Risk profile list builder, Retention & transfer (4 sliders → donut, % of student mix), Captive structure choice, Capital & financing, Scenarios (severity slider → retained vs transferred bar), Recommendation.
+   - Broking: right-side nav — Client brief, Requirements list builder (Must/Should/Nice), Market quotations (student-entered 3-row table), Coverage comparison (cards from entered insurers, pick "best fit"), Negotiation checklist, Placement (choose from entered insurers).
+   - All four: workspace state persists in localStorage key `nuvia-ws-<slug>`; Reset clears; Save & Exit returns to home #modules; decisions need a choice + 20+ chars reasoning before "Record". No case figures are shown — only "Not supplied"/"Awaiting" states and student inputs.
 2. Home/Family landing → Miller Level 1 Discover → start or resume a session.
 3. Student selects a family member/specialists, asks free-form questions, and receives server-streamed AI conversation.
 4. Backend disclosure rules reveal only relevant authoritative Miller facts; the AI receives only public plus disclosed context.

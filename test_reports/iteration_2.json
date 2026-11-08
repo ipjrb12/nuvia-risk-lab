@@ -1,0 +1,16 @@
+{
+  "iteration": 2,
+  "summary": "Retest of donut chart fix. 3 checks run (1 backend suite re-run + 2 browser regression + 1 targeted browser check = 3 browser + 1 backend lane). All passed. The previously-blank Captive 'Retention & transfer' donut now renders as a visible CSS conic-gradient donut with distinct coloured segments (navy/gold/teal), percentages and gradient angles update live when retention/captive/insurance sliders move, and the gradient persists correctly after page reload. Verified once against the public preview URL. No regressions: Captive Scenarios bar chart (recharts <path> bars) and Corporate Exposure bar chart both still render and update from ratings.",
+  "passed": 4,
+  "failed": 0,
+  "bugs": [],
+  "action_items": [],
+  "retest_needed": false,
+  "checks": [
+    {"criterion": "Captive Retention & transfer donut chart is visibly drawn", "name": "captive-donut-css-chart", "lane": "browser", "status": "passed", "evidence": "ws-mix-chart has inline style containing 'conic-gradient'; moving ws-mix-retention-slider via ArrowRight x10 changes the conic-gradient style string; after page.reload() and reselecting the tab, conic-gradient style is still present and non-empty. Screenshot shows a clearly drawn navy/gold/teal donut with 'YOUR MIX 100%' center label and 32%/23%/23% segment labels matching slider positions."},
+    {"criterion": "Captive Retention & transfer donut chart is visibly drawn (public preview URL)", "name": "captive-donut-css-chart", "lane": "browser", "status": "passed", "evidence": "Re-ran same check against https://nuvia-risk-lab--2w8m3h6e.preview.emergentagent.com - passed identically, confirming the fix is live through the ingress path, not just localhost."},
+    {"criterion": "No regressions in other workspace charts", "name": "captive-scenario-chart-debug", "lane": "browser", "status": "passed", "evidence": "ws-scenario-chart innerHTML contains two drawn <path class=\"recharts-rectangle\"> bars ('Retained (you + captive)' navy, 'Transferred to market' gold) with real x/y/width/height/d attributes - bar chart renders correctly, no regression from the donut fix."},
+    {"criterion": "No regressions in other workspace charts", "name": "corporate-workspace-interactions", "lane": "browser", "status": "passed", "evidence": "Rating a corporate risk area 5/5 still produces >0 drawn <rect> bars in ws-exposure-chart; full corporate workspace flow (tabs, ratings, profile fields, decision recording) still passes end-to-end with no console errors."},
+    {"criterion": "Backend suite sanity (unchanged by this fix)", "name": "pytest backend/tests", "lane": "backend", "status": "passed", "evidence": "cd /app/backend && python -m pytest -q tests/ -> '4 passed in 4.20s' (test_tscheck_sections_endpoint.py, test_tscheck_miller_ai_conversation.py)."}
+  ]
+}

@@ -1,21 +1,24 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, MessageCircle, Network, Scale, SlidersHorizontal, Target, Workflow } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, MessageCircle, Network, SlidersHorizontal, Target } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { apiGet } from "@/lib/api";
 import BrandHeader from "@/components/BrandHeader";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { BrokingWorkspace, CaptiveWorkspace, ClaimsWorkspace, CorporateWorkspace } from "@/components/Workspaces";
 import { fallbackSections, type SectionInfo } from "@/lib/decisionLab";
 
 const ICONS = { conversation: MessageCircle, investigation: FileSearch, analytical: SlidersHorizontal, strategy: Network, comparison: GitCompareArrows };
-const STAGES: Record<string, string[]> = {
-  conversation: ["Discover the brief", "Question the people", "Frame the recommendation"],
-  investigation: ["Claim overview", "Evidence trail", "Coverage decision"],
-  analytical: ["Company profile", "Exposure analysis", "Terms and decision"],
-  strategy: ["Risk profile", "Retention and transfer", "Capital and governance"],
-  comparison: ["Client brief", "Market options", "Negotiation and placement"],
+
+const OBJECTIVES: Record<string, string[]> = {
+  "family-underwriting": ["Identify and analyse household risks", "Evaluate prevention and retention options", "Compare insurance terms and coverage", "Make and justify a recommendation"],
+  "family-claims": ["Understand the claim and its circumstances", "Assess policy coverage and exclusions", "Evaluate the loss and supporting evidence", "Decide on settlement and next steps"],
+  "corporate-underwriting": ["Understand the business and its operations", "Identify and assess key risks", "Evaluate risk improvements and controls", "Decide on underwriting terms and conditions"],
+  "captive-management": ["Assess the organisation's risk profile", "Evaluate the captive option and structure", "Analyse capital, financing and cost", "Recommend a captive strategy and conditions"],
+  broking: ["Understand the client's needs and risk profile", "Compare insurer options and terms", "Negotiate terms, coverage and price", "Recommend and justify the placement"],
 };
+
+const FAMILY_STAGES = ["Discover the brief", "Question the people", "Frame the recommendation"];
 
 export default function Section() {
   const { slug = "family-underwriting" } = useParams();
@@ -23,18 +26,63 @@ export default function Section() {
   const section = (data ?? fallbackSections).find((item) => item.slug === slug) ?? fallbackSections[0];
   const [stage, setStage] = useState(0);
   const Icon = ICONS[section.pattern as keyof typeof ICONS] ?? Target;
-  const stages = STAGES[section.pattern] ?? STAGES.conversation;
   const family = section.slug === "family-underwriting";
+  const objectives = OBJECTIVES[section.slug] ?? [];
+  const scrollToWorkspace = () => document.getElementById("workspace")?.scrollIntoView({ behavior: "smooth", block: "start" });
+
   return (
     <div data-testid="section-page" className="min-h-svh bg-[#f5f8fa] text-[#0b2846]"><BrandHeader /><main>
-      <section data-testid="section-hero" className="relative overflow-hidden bg-[#08213a] text-white"><img data-testid="section-hero-image" src={section.image_url} alt="" className="absolute inset-0 h-full w-full object-cover opacity-35" /><div className="absolute inset-0 bg-gradient-to-r from-[#08213a] via-[#08213a]/90 to-[#08213a]/35" /><div className="relative mx-auto grid max-w-[1480px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[1fr_0.8fr] lg:items-end lg:px-12 lg:py-24">
-        <div data-testid="section-hero-copy"><Link to="/" data-testid="section-back-link" className="mb-10 inline-flex items-center gap-2 text-sm font-semibold text-white/65 hover:text-white"><ArrowLeft size={16} /> Back to Decision Lab</Link><div data-testid="section-hero-eyebrow" className="mb-5 flex items-center gap-3 text-xs font-bold tracking-[0.2em] text-[#65e6e8]"><Icon size={17} /> {section.eyebrow}</div><h1 data-testid="section-hero-title" className="max-w-3xl font-heading text-5xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-7xl">{section.title}</h1><p data-testid="section-hero-description" className="mt-7 max-w-xl text-lg leading-8 text-white/72">{section.description}</p><div data-testid="section-hero-actions" className="mt-9 flex flex-wrap gap-3">{family ? <Link to="/miller/discover" data-testid="section-start-miller-link" className="inline-flex items-center gap-3 rounded-full bg-[#e6b84a] px-6 py-3.5 text-sm font-bold text-[#08213a]">Enter Level 1 <ArrowRight size={17} /></Link> : <Button data-testid="section-open-prototype-button" onClick={() => setStage(0)} className="rounded-full bg-[#15c5d5] px-6 py-3.5 font-bold text-[#08213a] hover:bg-[#65e6e8]">Open prototype <ArrowRight size={17} /></Button>}</div></div>
-        <div data-testid="section-hero-promise" className="rounded-[1.6rem] border border-white/15 bg-white/10 p-6 backdrop-blur-xl"><div data-testid="section-promise-label" className="text-xs font-bold uppercase tracking-[0.2em] text-[#e6b84a]">The decision lens</div><p data-testid="section-promise-copy" className="mt-4 font-heading text-2xl font-semibold leading-tight">{family ? "A conversation that rewards curiosity, not a fixed script." : "A structured canvas ready for the official case file."}</p><div data-testid="section-promise-divider" className="my-6 h-px bg-white/15" /><div className="flex items-center gap-3 text-sm text-white/70"><Check size={17} className="text-[#65e6e8]" /> Source-aware interface</div><div className="mt-3 flex items-center gap-3 text-sm text-white/70"><Check size={17} className="text-[#65e6e8]" /> Responsive by design</div></div>
-      </div></section>
+      <section data-testid="section-hero" className="relative overflow-hidden bg-[#08213a] text-white">
+        <img data-testid="section-hero-image" src={section.image_url} alt="" className="absolute inset-0 h-full w-full object-cover opacity-60" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#08213a] via-[#08213a]/85 to-[#08213a]/20" />
+        <div className="relative mx-auto grid max-w-[1480px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[1fr_0.75fr] lg:items-end lg:px-12 lg:py-24">
+          <div data-testid="section-hero-copy">
+            <Link to="/#modules" data-testid="section-back-link" className="mb-10 inline-flex items-center gap-2 text-sm font-semibold text-white/65 transition-colors hover:text-white"><ArrowLeft size={16} /> Back to Decision Lab</Link>
+            <div data-testid="section-hero-eyebrow" className="mb-5 flex items-center gap-3 text-xs font-bold tracking-[0.2em] text-[#65e6e8]"><Icon size={17} /> {section.eyebrow}</div>
+            <h1 data-testid="section-hero-title" className="max-w-3xl font-heading text-5xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-7xl">{section.title}</h1>
+            <p data-testid="section-hero-description" className="mt-7 max-w-xl text-lg leading-8 text-white/75">{section.description}</p>
+            <div data-testid="section-hero-actions" className="mt-9 flex flex-wrap gap-3">
+              {family
+                ? <Link to="/miller/discover" data-testid="section-start-miller-link" className="group inline-flex items-center gap-3 rounded-full bg-[#e6b84a] px-6 py-3.5 text-sm font-bold text-[#08213a] transition-transform duration-200 hover:-translate-y-0.5">Start Level 1 <ArrowRight size={17} className="transition-transform group-hover:translate-x-1" /></Link>
+                : <button type="button" data-testid="section-open-workspace-button" onClick={scrollToWorkspace} className="group inline-flex items-center gap-3 rounded-full bg-[#e6b84a] px-6 py-3.5 text-sm font-bold text-[#08213a] transition-transform duration-200 hover:-translate-y-0.5">Open the workspace <ArrowRight size={17} className="transition-transform group-hover:translate-x-1" /></button>}
+              {family && <button type="button" data-testid="section-preview-button" onClick={scrollToWorkspace} className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-white/12">See how it works</button>}
+            </div>
+          </div>
+          <div data-testid="section-objectives-card" className="rounded-[1.6rem] border border-white/15 bg-white/95 p-6 text-[#0b2846] shadow-2xl shadow-black/20 backdrop-blur-xl">
+            <div data-testid="section-objectives-label" className="text-xs font-bold uppercase tracking-[0.2em] text-[#0d96a7]">Learning objectives</div>
+            <ul className="mt-4 space-y-3">{objectives.map((o, i) => <li key={o} data-testid={`section-objective-${i + 1}`} className="flex items-start gap-3 text-sm leading-6 text-[#3f5b6d]"><span className="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#15c5d5] text-[#08213a]"><Check size={12} /></span>{o}</li>)}</ul>
+            {family && <div data-testid="section-levels" className="mt-5 grid grid-cols-3 gap-2 border-t border-[#e1eaee] pt-5">{[["discover", "1", "Discover"], ["practice", "2", "Practice"], ["decide", "3", "Decide"]].map(([m, n, l]) => <Link key={m} to={`/miller/${m}`} data-testid={`section-level-${m}-link`} className={`rounded-xl px-2 py-2.5 text-center text-xs font-bold transition-colors ${m === "discover" ? "bg-[#0b2846] text-white" : "bg-[#eef4f6] text-[#3f5b6d] hover:bg-[#dff2f4]"}`}><span className="block font-mono text-[#e0a82d]">{n}</span>{l}</Link>)}</div>}
+          </div>
+        </div>
+        <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#e6b84a] via-[#15c5d5] to-[#e6b84a]" />
+      </section>
 
-      <section data-testid="section-workspace-preview" className="mx-auto max-w-[1480px] px-5 py-16 sm:px-8 lg:px-12"><div data-testid="workspace-preview-heading" className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end"><div><Badge data-testid="workspace-preview-badge" className="border-[#b8e8eb] bg-[#e5fafb] text-[#0d7480]">{family ? "LIVE LEARNING EXPERIENCE" : "INTERACTIVE PROTOTYPE"}</Badge><h2 data-testid="workspace-preview-title" className="mt-4 font-heading text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">{family ? "Underwriter’s conversation desk" : "A distinct workspace for this discipline"}</h2></div><p data-testid="workspace-preview-note" className="max-w-md text-sm leading-6 text-[#587084]">{family ? "The Miller case is grounded in the uploaded master document. Facts reveal as you investigate." : "No case file, financial figures, quotations, or factual scenario has been supplied for this lab yet."}</p></div>
-        <div data-testid="workspace-preview-shell" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]"><div data-testid="workspace-preview-topbar" className="flex flex-wrap items-center justify-between gap-4 border-b border-[#d8e5eb] bg-[#08213a] px-5 py-4 text-white sm:px-7"><div className="flex items-center gap-3"><Icon size={18} className="text-[#65e6e8]" /><span data-testid="workspace-preview-topbar-title" className="font-heading font-semibold">{section.title} · {family ? "Level 1: Discover" : "Prototype canvas"}</span></div><span data-testid="workspace-preview-topbar-status" className="rounded-full border border-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.14em] text-white/65">Source-aware</span></div><div className="grid gap-0 lg:grid-cols-[230px_1fr]"><aside data-testid="workspace-stage-navigation" className="border-b border-[#d8e5eb] bg-[#f6fafb] p-4 lg:border-b-0 lg:border-r"><div data-testid="workspace-stage-navigation-label" className="mb-3 px-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#668094]">Workflow</div>{stages.map((item, index) => <button key={item} type="button" data-testid={`workspace-stage-${index + 1}-button`} onClick={() => setStage(index)} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left text-sm font-semibold transition-colors duration-200 ${stage === index ? "bg-[#d8f5f6] text-[#0b7280]" : "text-[#5d7485] hover:bg-white"}`}><span className={`grid h-7 w-7 place-items-center rounded-full text-xs ${stage === index ? "bg-[#15c5d5] text-[#08213a]" : "bg-white text-[#7f96a5]"}`}>{index + 1}</span>{item}</button>)}</aside><div data-testid="workspace-stage-content" className="min-h-[350px] p-5 sm:p-8"><div data-testid="workspace-stage-content-header" className="flex flex-wrap items-start justify-between gap-4"><div><div data-testid="workspace-stage-overline" className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d96a7]">Stage 0{stage + 1}</div><h3 data-testid="workspace-stage-title" className="mt-2 font-heading text-2xl font-semibold">{stages[stage]}</h3></div><div data-testid="workspace-stage-icon" className="rounded-2xl bg-[#eef8f9] p-3 text-[#0d96a7]"><Icon size={24} /></div></div><div data-testid="workspace-stage-grid" className="mt-8 grid gap-4 md:grid-cols-2"><div data-testid="workspace-stage-primary-card" className="rounded-2xl border border-[#dbe8ed] bg-[#fbfdfe] p-5"><div className="flex items-center gap-3 text-[#0d96a7]"><ClipboardList size={18} /><span data-testid="workspace-stage-primary-label" className="text-xs font-bold uppercase tracking-[0.14em]">Workspace prompt</span></div><p data-testid="workspace-stage-primary-copy" className="mt-4 text-sm leading-7 text-[#536d7d]">{family ? "What do you need to know before you recommend protection for the Miller family?" : "Start by defining the evidence, questions, and decisions this workspace should hold."}</p><button type="button" data-testid="workspace-stage-primary-action" onClick={() => setStage((stage + 1) % stages.length)} className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#0d96a7]">Continue canvas <ArrowRight size={15} /></button></div><div data-testid="workspace-stage-secondary-card" className="rounded-2xl border border-dashed border-[#b9cbd5] bg-[#f8fbfc] p-5"><div className="flex items-center gap-3 text-[#e0a82d]"><Landmark size={18} /><span data-testid="workspace-stage-secondary-label" className="text-xs font-bold uppercase tracking-[0.14em]">Case data state</span></div><p data-testid="workspace-stage-secondary-copy" className="mt-4 text-sm leading-7 text-[#536d7d]">{family ? "The authoritative Miller facts will appear only when the investigation makes them relevant." : "Empty by design until the official educational source document is supplied."}</p></div></div></div></div></div></section>
-      </main><footer data-testid="section-footer" className="bg-[#08213a] px-5 py-8 text-center text-xs text-white/55 sm:px-8">NUVIA INSTITUTE · Decision Lab</footer>
-    </div>
+      <section id="workspace" data-testid="section-workspace" className="mx-auto max-w-[1480px] scroll-mt-24 px-5 py-16 sm:px-8 lg:px-12">
+        <div data-testid="workspace-heading" className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div><Badge data-testid="workspace-badge" className="border-[#b8e8eb] bg-[#e5fafb] text-[#0d7480]">{family ? "LIVE LEARNING EXPERIENCE" : "INTERACTIVE WORKSPACE"}</Badge><h2 data-testid="workspace-title" className="mt-4 font-heading text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">{family ? "Underwriter’s conversation desk" : `${section.title} workspace`}</h2></div>
+          <p data-testid="workspace-note" className="max-w-md text-sm leading-6 text-[#587084]">{family ? "The Miller case is grounded in the uploaded master document. Facts reveal as you investigate." : "Every tool works and your work saves on this browser. No case figures or facts are shown until the official source material is supplied."}</p>
+        </div>
+
+        {section.slug === "family-claims" && <ClaimsWorkspace image={section.image_url} />}
+        {section.slug === "corporate-underwriting" && <CorporateWorkspace image={section.image_url} />}
+        {section.slug === "captive-management" && <CaptiveWorkspace />}
+        {section.slug === "broking" && <BrokingWorkspace />}
+
+        {family && <div data-testid="workspace-preview-shell" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]">
+          <div className="flex flex-wrap items-center justify-between gap-4 bg-[#0b2846] px-5 py-4 text-white sm:px-7"><div className="flex items-center gap-3"><Icon size={18} className="text-[#65e6e8]" /><span data-testid="workspace-preview-topbar-title" className="font-heading font-semibold">How Level 1 works</span></div><Link to="/miller/discover" data-testid="workspace-enter-level-link" className="rounded-full bg-[#15c5d5] px-3.5 py-1.5 text-xs font-bold text-[#08213a] hover:bg-[#65e6e8]">Enter Level 1</Link></div>
+          <div className="grid lg:grid-cols-[230px_1fr]">
+            <aside className="border-b border-[#d8e5eb] bg-[#f6fafb] p-4 lg:border-b-0 lg:border-r">{FAMILY_STAGES.map((item, index) => <button key={item} type="button" data-testid={`workspace-stage-${index + 1}-button`} onClick={() => setStage(index)} className={`flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left text-sm font-semibold transition-colors duration-200 ${stage === index ? "bg-[#d8f5f6] text-[#0b7280]" : "text-[#5d7485] hover:bg-white"}`}><span className={`grid h-7 w-7 place-items-center rounded-full text-xs ${stage === index ? "bg-[#15c5d5] text-[#08213a]" : "bg-white text-[#7f96a5]"}`}>{index + 1}</span>{item}</button>)}</aside>
+            <div className="min-h-[300px] p-5 sm:p-8">
+              <div data-testid="workspace-stage-overline" className="text-xs font-bold uppercase tracking-[0.16em] text-[#0d96a7]">Step 0{stage + 1}</div>
+              <h3 data-testid="workspace-stage-title" className="mt-2 font-heading text-2xl font-semibold">{FAMILY_STAGES[stage]}</h3>
+              <div className="mt-6 grid gap-4 md:grid-cols-2">
+                <div className="rounded-2xl border border-[#dbe8ed] bg-[#fbfdfe] p-5"><div className="flex items-center gap-3 text-[#0d96a7]"><ClipboardList size={18} /><span className="text-xs font-bold uppercase tracking-[0.14em]">What you do</span></div><p data-testid="workspace-stage-copy" className="mt-4 text-sm leading-7 text-[#536d7d]">{["Meet the Millers and learn what worries them about their home near the River Alba.", "Question Mrs. and Mr. Miller, Emma, Daniel, Sophie or a specialist — in any order you choose.", "Write your protection, prevention and insurance advice and receive a 20-point learning report."][stage]}</p>{stage < 2 ? <button type="button" data-testid="workspace-stage-next" onClick={() => setStage(stage + 1)} className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#0d96a7]">Next step <ArrowRight size={15} /></button> : <Link to="/miller/discover" data-testid="workspace-stage-start" className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-[#0d96a7]">Start Level 1 <ArrowRight size={15} /></Link>}</div>
+                <div className="rounded-2xl border border-dashed border-[#b9cbd5] bg-[#f8fbfc] p-5"><div className="flex items-center gap-3 text-[#e0a82d]"><Landmark size={18} /><span className="text-xs font-bold uppercase tracking-[0.14em]">Source control</span></div><p className="mt-4 text-sm leading-7 text-[#536d7d]">Authoritative Miller facts appear only when your investigation makes them relevant.</p></div>
+              </div>
+            </div>
+          </div>
+        </div>}
+      </section>
+    </main><footer data-testid="section-footer" className="bg-[#08213a] px-5 py-8 text-center text-xs text-white/55 sm:px-8">NUVIA INSTITUTE · Decision Lab</footer></div>
   );
 }

@@ -16,7 +16,8 @@ export default function Home() {
       <BrandHeader />
       <main>
         <section data-testid="home-hero-section" className="relative overflow-hidden bg-[#08213a] text-white">
-          <div className="absolute inset-0 bg-[radial-gradient(circle_at_72%_22%,rgba(21,197,213,0.22),transparent_28%),linear-gradient(110deg,#08213a_14%,rgba(8,33,58,0.85)_50%,rgba(8,33,58,0.36))]" />
+          <img data-testid="home-hero-image" src="https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/be24b7709764a2cd3331312627b12e88f8a00dc65d16261de39a12a32fa20c3a.jpeg" alt="City skyline at dusk beside a river" className="absolute inset-0 h-full w-full object-cover" />
+          <div className="absolute inset-0 bg-[linear-gradient(100deg,#08213a_12%,rgba(8,33,58,0.86)_42%,rgba(8,33,58,0.25)_100%)]" />
           <div className="relative mx-auto grid min-h-[590px] max-w-[1480px] items-center gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:px-12 lg:py-20">
             <div data-testid="home-hero-copy" className="relative z-10 max-w-2xl">
               <div data-testid="home-hero-eyebrow" className="mb-6 flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-[#65e6e8]"><span className="h-px w-10 bg-[#e6b84a]" /> NUVIA INSTITUTE · LEARNING TO THINK ABOUT RISK</div>
@@ -27,16 +28,15 @@ export default function Home() {
                 <Link to="/miller/discover" data-testid="home-start-miller-link" className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white/12">Start Miller Level 1 <Sparkles size={16} className="text-[#e6b84a]" /></Link>
               </div>
             </div>
-            <div data-testid="home-hero-visual" className="relative min-h-[310px] overflow-hidden rounded-[2rem] border border-white/15 bg-white/10 shadow-2xl shadow-black/20 lg:min-h-[430px]">
-              <img data-testid="home-hero-image" src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1600&q=85" alt="Light across a city skyline and water" className="absolute inset-0 h-full w-full object-cover opacity-80" />
-              <div className="absolute inset-0 bg-gradient-to-tr from-[#08213a] via-transparent to-[#15c5d5]/15" />
-              <div data-testid="home-hero-callout" className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4 rounded-2xl border border-white/20 bg-[#08213a]/75 p-5 backdrop-blur-lg sm:bottom-7 sm:left-7 sm:right-7"><div><p className="text-xs font-bold uppercase tracking-[0.18em] text-[#65e6e8]">Five environments</p><p data-testid="home-hero-callout-copy" className="mt-1 text-base font-semibold text-white">One goal: make better decisions.</p></div><Compass data-testid="home-hero-compass-icon" className="text-[#e6b84a]" size={34} /></div>
+            <div data-testid="home-hero-visual" className="relative self-end rounded-[1.6rem] border border-white/20 bg-[#08213a]/55 p-5 shadow-2xl shadow-black/30 backdrop-blur-xl lg:ml-auto lg:w-[420px]">
+              <div className="mb-3 flex items-center justify-between"><p data-testid="home-hero-callout-copy" className="text-xs font-bold uppercase tracking-[0.18em] text-[#65e6e8]">Five environments · one goal</p><Compass data-testid="home-hero-compass-icon" className="text-[#e6b84a]" size={22} /></div>
+              <div data-testid="home-hero-quick-links" className="grid gap-1.5">{sections.map((section, index) => <Link key={section.slug} to={`/sections/${section.slug}`} data-testid={`home-quick-link-${section.slug}`} className="group flex items-center gap-3 rounded-xl px-3 py-2.5 transition-colors duration-200 hover:bg-white/10"><span className="font-mono text-[11px] text-[#e6b84a]">0{index + 1}</span><span className="flex-1 text-sm font-semibold text-white/90">{section.title}</span><ArrowRight size={15} className="text-[#65e6e8] transition-transform duration-200 group-hover:translate-x-1" /></Link>)}</div>
             </div>
           </div>
           <div className="absolute bottom-0 left-0 right-0 h-1 bg-gradient-to-r from-[#e6b84a] via-[#15c5d5] to-[#e6b84a]" />
         </section>
 
-        <section id="modules" data-testid="decision-labs-section" className="mx-auto max-w-[1480px] px-5 py-20 sm:px-8 lg:px-12">
+        <section id="modules" data-testid="decision-labs-section" className="relative overflow-hidden"><img data-testid="decision-labs-bg-image" src="https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/be24b7709764a2cd3331312627b12e88f8a00dc65d16261de39a12a32fa20c3a.jpeg" alt="" className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-[0.09]" /><div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#f5f8fa] via-[#f5f8fa]/70 to-[#f5f8fa]" /><div className="relative mx-auto max-w-[1480px] px-5 py-20 sm:px-8 lg:px-12">
           <div data-testid="decision-labs-intro" className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
             <div><div data-testid="decision-labs-eyebrow" className="text-xs font-bold uppercase tracking-[0.22em] text-[#0d96a7]">Five learning environments</div><h2 data-testid="decision-labs-title" className="mt-3 max-w-2xl font-heading text-4xl font-semibold tracking-[-0.04em] text-[#0b2846] sm:text-5xl">Choose your lens.<br /><span className="text-[#0d96a7]">Follow the question.</span></h2></div>
             <p data-testid="decision-labs-description" className="max-w-md text-sm leading-7 text-[#4a647b]">Each lab gives you a different way to think: conversation, investigation, analysis, strategy, or market comparison.</p>
@@ -48,6 +48,7 @@ export default function Home() {
               <div data-testid={`section-card-${section.slug}-content`} className="relative flex h-full flex-col justify-between p-5 text-white"><div className="flex items-center justify-between"><span data-testid={`section-card-${section.slug}-eyebrow`} className="rounded-full border border-white/20 bg-white/10 px-2.5 py-1 text-[10px] font-bold tracking-[0.16em] text-[#b9f7f7]">{section.eyebrow}</span><span data-testid={`section-card-${section.slug}-number`} className="font-mono text-xs text-white/55">0{index + 1}</span></div><div><h3 data-testid={`section-card-${section.slug}-title`} className="max-w-[190px] font-heading text-2xl font-semibold leading-tight">{section.title}</h3><p data-testid={`section-card-${section.slug}-description`} className="mt-3 text-sm leading-6 text-white/70">{section.description}</p><div data-testid={`section-card-${section.slug}-cta`} className="mt-6 flex items-center gap-2 text-sm font-bold text-[#65e6e8]">Open lab <ArrowRight size={16} className="transition-transform duration-200 group-hover:translate-x-1" /></div></div></div>
             </Link>)}
           </div>
+        </div>
         </section>
 
         <section data-testid="home-principles-section" className="border-y border-[#dbe7ec] bg-white">

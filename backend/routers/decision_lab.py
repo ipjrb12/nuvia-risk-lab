@@ -27,10 +27,10 @@ router = APIRouter()
 
 SECTION_IMAGES = {
     "family-underwriting": "https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/850196a3233cbaca80773d2d1e6d79c227a37f34b4c2c16894c94ebb9c577bdf.jpeg",
-    "family-claims": "https://images.unsplash.com/photo-1567923061072-0153fd896a7e?auto=format&fit=crop&w=1400&q=85",
-    "corporate-underwriting": "https://images.unsplash.com/photo-1576731753569-3e93a228048c?auto=format&fit=crop&w=1400&q=85",
-    "captive-management": "https://images.unsplash.com/photo-1653987679276-34e7022ea234?auto=format&fit=crop&w=1400&q=85",
-    "broking": "https://images.unsplash.com/photo-1598203637341-69d7580a1507?auto=format&fit=crop&w=1400&q=85",
+    "family-claims": "https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/535d2c6d33618a32ae8ee2e6a2f9e7d2a9806e91a10d30b117767ce374fee03a.jpeg",
+    "corporate-underwriting": "https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/b163697779342731e96cece330eb97a36d6a87e74f985d0badaeb18e94b0f377.jpeg",
+    "captive-management": "https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/8a0c2b6f1a58e99460fa47c5dad6878d19dcbbd66b0db79e40779a703c54f101.jpeg",
+    "broking": "https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/fda341286711a9ec3079c50a6c0859e93de94c98c9e5ea2cac1d13f9b6375a40.jpeg",
 }
 
 SECTIONS = [
