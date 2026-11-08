@@ -26,7 +26,7 @@ from models.decision_lab import (
 router = APIRouter()
 
 SECTION_IMAGES = {
-    "family-underwriting": "https://images.unsplash.com/photo-1707169183127-d3093e5721e2?auto=format&fit=crop&w=1400&q=85",
+    "family-underwriting": "https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/850196a3233cbaca80773d2d1e6d79c227a37f34b4c2c16894c94ebb9c577bdf.jpeg",
     "family-claims": "https://images.unsplash.com/photo-1567923061072-0153fd896a7e?auto=format&fit=crop&w=1400&q=85",
     "corporate-underwriting": "https://images.unsplash.com/photo-1576731753569-3e93a228048c?auto=format&fit=crop&w=1400&q=85",
     "captive-management": "https://images.unsplash.com/photo-1653987679276-34e7022ea234?auto=format&fit=crop&w=1400&q=85",
@@ -124,8 +124,12 @@ def _visible_case_context(session: MillerSession) -> str:
 def _prompt(session: MillerSession, question: str, character: str) -> str:
     transcript = "\n".join(f"{message.author}: {message.content}" for message in session.messages[-12:])
     character_name = next((c.name for c in PUBLIC_CASE.characters if c.id == character), "the Miller family")
+    if character == "specialists":
+        persona = "the specialist the student is consulting: Clara Rossi (the family's insurance broker) for insurance, quotations, policies and deductibles; the electrician for electrical matters; the surveyor for roof, flood and property condition. If unclear, ask which specialist they want. Begin your reply with that specialist's name"
+    else:
+        persona = f"{character_name}, speaking in the first person as that family member. Begin your reply with '{character_name}:'. If a question is outside what {character_name} would know, say so and suggest who to ask"
     return f"""You are the NUVIA Decision Lab Game Master for Level 1 — Discover.
-The student is the Miller family's risk adviser. Respond naturally and Socratically as {character_name} or as a relevant specialist.
+The student is the Miller family's risk adviser. Respond naturally and Socratically as {persona}.
 
 {_visible_case_context(session)}
 
@@ -188,9 +192,9 @@ async def stream_miller_message(session_id: str, input: MillerMessageCreate) -> 
     await db.miller_sessions.update_one({"id": session.id}, {"$set": {"messages": [message.model_dump() for message in session.messages], "discovered": session.discovered, "progress": session.progress.model_dump(), "updated_at": now_iso()}})
 
     async def generate() -> AsyncIterator[str]:
-        key = os.environ.get("OPENAI_API_KEY")
+        key = os.environ.get("EMERGENT_LLM_KEY") or os.environ.get("OPENAI_API_KEY")
         if not key:
-            yield _event(MillerStreamEvent(type="error", content="The secure OpenAI key is not configured yet."))
+            yield _event(MillerStreamEvent(type="error", content="The AI key is not configured yet."))
             return
         assistant_text = ""
         try:
@@ -202,7 +206,7 @@ async def stream_miller_message(session_id: str, input: MillerMessageCreate) -> 
                 elif isinstance(item, StreamDone):
                     break
         except Exception as exc:
-            reason = "The OpenAI account linked to this app has no API credits remaining. Add billing credits in OpenAI, then try again — your investigation is saved." if "credits" in str(exc).lower() or "quota" in str(exc).lower() else "The conversation service is unavailable. Your investigation is still saved; please try again."
+            reason = "The AI service has no credits remaining. Please top up the AI balance, then try again — your investigation is saved." if "credits" in str(exc).lower() or "quota" in str(exc).lower() else "The conversation service is unavailable. Your investigation is still saved; please try again."
             yield _event(MillerStreamEvent(type="error", content=reason))
             return
         if not assistant_text:

@@ -17,7 +17,10 @@ Standalone NUVIA Institute learning application for investigating insurance and 
 5. Student submits an independent recommendation and receives a 20-point reasoning report. Practice and Decide are separate accessible level pages and do not auto-advance.
 
 ## Source and safety
-The uploaded NUVIA Game 1 Consolidated Master is the sole Miller source. Locked facts, prices, limits, policy conditions, fictional rules, and assessment criteria are held in `backend/routers/decision_lab.py`. No case figures are shown in the four prototype workspaces. OpenAI is server-side only through `OPENAI_API_KEY`; it is never sent to the frontend.
+The uploaded NUVIA Game 1 Consolidated Master is the sole Miller source. Locked facts, prices, limits, policy conditions, fictional rules, and assessment criteria are held in `backend/routers/decision_lab.py`. No case figures are shown in the four prototype workspaces. OpenAI is server-side only. The backend uses `EMERGENT_LLM_KEY` (Emergent universal key, chosen by the user because their OpenAI account had no credits), falling back to `OPENAI_API_KEY`; neither is sent to the frontend. Model: openai gpt-5.4. The AI speaks as the selected family member, or as Clara Rossi / electrician / surveyor when "Specialists" is selected.
+
+## Visuals
+Header colour #0a2846 matches the logo background; the logo is served as a transparent PNG at `frontend/public/nuvia-logo.png`. AI-generated portraits of the five Millers, a specialists photo, and the riverside house are used on the Miller page and the family section card.
 
 ## Auth
 No authentication or roles are implemented for this educational prototype.

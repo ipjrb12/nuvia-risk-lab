@@ -74,7 +74,7 @@ export interface AssessmentReport {
 }
 
 export const imageForSection: Record<string, string> = {
-  "family-underwriting": "https://images.unsplash.com/photo-1707169183127-d3093e5721e2?auto=format&fit=crop&w=1400&q=85",
+  "family-underwriting": "https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/850196a3233cbaca80773d2d1e6d79c227a37f34b4c2c16894c94ebb9c577bdf.jpeg",
   "family-claims": "https://images.unsplash.com/photo-1567923061072-0153fd896a7e?auto=format&fit=crop&w=1400&q=85",
   "corporate-underwriting": "https://images.unsplash.com/photo-1576731753569-3e93a228048c?auto=format&fit=crop&w=1400&q=85",
   "captive-management": "https://images.unsplash.com/photo-1653987679276-34e7022ea234?auto=format&fit=crop&w=1400&q=85",
