@@ -15,6 +15,7 @@ load_dotenv(ROOT_DIR / '.env')
 from lib.db import client, db, ensure_indexes
 from models.decision_lab import HealthResponse
 from routers.decision_lab import router as decision_lab_router
+from routers.cases import router as cases_router
 
 
 # Startup runs before the yield, shutdown after it. Add your own setup/teardown here.
@@ -36,6 +37,7 @@ api_router = APIRouter(prefix="/api")
 
 
 api_router.include_router(decision_lab_router)
+api_router.include_router(cases_router)
 
 app.add_middleware(
     CORSMiddleware,

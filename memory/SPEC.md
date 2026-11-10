@@ -29,3 +29,10 @@ Header colour #0a2846 matches the logo background; the logo is served as a trans
 
 ## Auth
 No authentication or roles are implemented for this educational prototype.
+## Live cases for Games 2–5 (added)
+- Source docs: /app/memory/sources/game2..5.txt (converted from user uploads). Authoritative data in `backend/cases_data.py` (CASES dict).
+- Cases: claims-l1, claims-l2 (Game 2); corporate-l2 (Game 3 — only Level 2 supplied); captive-l1/l2/l3 (Game 4); broking-l1 (Game 5).
+- Gates: keyword-triggered missions, `requires` enforces story order (no chaining within one message). Facts prefixed "GM:" go to the AI only, never to student notes. Locked mission labels are told to the AI as "still locked".
+- API (routers/cases.py, all on /api): GET /cases?section=, GET /cases/{id}, POST /cases/{id}/sessions, GET /case-sessions/{sid}, POST /case-sessions/{sid}/messages (SSE), POST /case-sessions/{sid}/assessment. Mongo collection `case_sessions`.
+- Assessment: LLM (lib/llm.py `assess`) scores the case's rubric 0–4 ×5 = /20 from transcript evidence. Game 2 and Game 3 use their own rubrics; Games 4 & 5 have none in source, so they use the Game 1 framework. Miller assessment also uses the LLM now, with the old keyword heuristic as fallback.
+- Frontend: `components/CaseConsole.tsx` ("Live case" tab, default, in each of the 4 workspaces; level switcher; initials avatars; missions; discovered facts; recommendation; report). `CaseProfile` replaces old "Not supplied" grids. Session id per case in localStorage `nuvia-case-<caseId>`.

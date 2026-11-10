@@ -59,8 +59,8 @@ export default function Section() {
 
       <section id="workspace" data-testid="section-workspace" className="mx-auto max-w-[1480px] scroll-mt-24 px-5 py-16 sm:px-8 lg:px-12">
         <div data-testid="workspace-heading" className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div><Badge data-testid="workspace-badge" className="border-[#b8e8eb] bg-[#e5fafb] text-[#0d7480]">{family ? "LIVE LEARNING EXPERIENCE" : "INTERACTIVE WORKSPACE"}</Badge><h2 data-testid="workspace-title" className="mt-4 font-heading text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">{family ? "Underwriter’s conversation desk" : `${section.title} workspace`}</h2></div>
-          <p data-testid="workspace-note" className="max-w-md text-sm leading-6 text-[#587084]">{family ? "The Miller case is grounded in the uploaded master document. Facts reveal as you investigate." : "Every tool works and your work saves on this browser. No case figures or facts are shown until the official source material is supplied."}</p>
+          <div><Badge data-testid="workspace-badge" className="border-[#b8e8eb] bg-[#e5fafb] text-[#0d7480]">LIVE LEARNING EXPERIENCE</Badge><h2 data-testid="workspace-title" className="mt-4 font-heading text-3xl font-semibold tracking-[-0.04em] sm:text-4xl">{family ? "Underwriter’s conversation desk" : `${section.title} workspace`}</h2></div>
+          <p data-testid="workspace-note" className="max-w-md text-sm leading-6 text-[#587084]">{family ? "The Miller case is grounded in the uploaded master document. Facts reveal as you investigate." : "Play the live case with AI-voiced characters, then use the analysis tabs to plan your work. Case facts come from the official NUVIA master document and unlock as you investigate."}</p>
         </div>
 
         {section.slug === "family-claims" && <ClaimsWorkspace image={section.image_url} />}

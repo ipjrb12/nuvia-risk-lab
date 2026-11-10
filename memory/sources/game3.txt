@@ -1,0 +1,195 @@
+
+NUVIA DECISION LAB
+GAME 3 — YOU ARE THE INDUSTRIAL PROPERTY UNDERWRITER
+Consolidated master for Ipshita | Level 2: PRACTICE | Student scenes and confidential Game Master instructions
+Scope and source
+This edition consolidates the user-supplied 16-page “Game 3.docx” dialogue. The upload contains the Level 2 underwriting exercise and its epilogue, but NOT the original Level 1 dialogue or a completed Level 3. The supplied sequence also jumps from Chapter 3 to Chapter 6; missing chapters are not reconstructed as verbatim text. Dialogue below is adapted faithfully into a playable teaching script.
+Overview
+Element
+| Description
+Student
+| Margaret Evans, Senior Industrial Property Underwriter, Helvetia International, Zurich
+Support
+| Daniel Weber, underwriting assistant; multidisciplinary specialists
+Client
+| GlobalCem Group, represented by international broker Sophie Laurent
+Goal
+| Assess worldwide property/BI risk, consult experts, offer terms, respond to competition and recognize long-term relationship value
+Learning outcome
+| Professional underwriting judgement need not produce a won account
+PART I — STUDENT-FACING GAME
+Scene 1 — The global submission
+Daniel Weber: “Margaret, GlobalCem invites four insurers to quote for a programme covering eighteen cement plants across six countries. You have the underwriting dossier, engineering studies and five years of claims. What should we examine first?”
+Item
+| Information
+Headquarters
+| Zurich
+Countries
+| Switzerland, Germany, Spain, Brazil, Mexico, India
+Plants
+| 18
+Declared property values
+| $4.5 billion
+Annual turnover
+| $3.2 billion
+Cover
+| Property damage and business interruption
+Programme
+| Local policies plus DIC/DIL master
+Deductible
+| $500,000 per occurrence
+BI indemnity period
+| 24 months
+Renewal
+| Three months
+Year
+| Gross incurred losses
+| Main cause
+1
+| $2.1m
+| Conveyor fire
+2
+| $0.8m
+| Electrical damage
+3
+| $14.5m
+| Kiln breakdown and BI
+4
+| $1.6m
+| Localized flooding
+5
+| $3.2m
+| Mill fire and BI
+Total
+| $22.2m
+| Before deductibles
+The dossier includes engineering photographs, prevention reports, natural catastrophe analyses, alternative-production studies and a proposed central digital risk-monitoring initiative. Historical claims alone do not describe the consequences of a severe natural catastrophe or prolonged breakdown.
+STOP FOR STUDENT: The Game Master must let Margaret decide how to organize the assessment.
+Scene 2 — Organizing the team
+Margaret Evans: “Daniel, distribute the entire submission to all specialists. Invite the captive manager for risk-financing insights and a financial specialist for currency and inflation issues. Arrange an introductory meeting without me, followed by whatever working meetings the team needs. Send me a consolidated report before I call another meeting.”
+Specialist
+| Focus
+Industrial engineer
+| Process, machinery, fire and resilience
+NatCat specialist
+| Earthquake, hurricane, flood and accumulation
+BI specialist
+| Kiln outages, substitute production and costs
+Actuary
+| Loss analysis, simulations, pricing
+International programme
+| Local policies, DIC/DIL, regulation
+Reinsurance
+| Capacity and treaty/facultative needs
+Captive manager
+| Alternative retentions and financing
+Financial specialist
+| Currencies, inflation, local values and settlement
+The Game Master lets specialists challenge each other; management by delegation is deliberate, not an omission.
+Scene 3 — The team’s findings
+Daniel Weber: “We met three times and retained differences of opinion. GlobalCem looks well organized, but we are not ready to offer binding capacity. Let me summarize the unanswered questions.”
+Area
+| Finding
+Risk engineering
+| Controls vary by plant; some recommendations remain open; digital monitoring is promising but not fully implemented.
+NatCat
+| Need credible site-level maximum-loss and accumulation studies.
+BI
+| Critical kilns can stop operations for months; substitution claims require verification.
+Statistics
+| Five years, $22.2m gross losses, insufficient for extreme exposures.
+International
+| Local policy and master structure feasible in principle but needs country-level review.
+Finance
+| Confirm replacement values, local inflation, exchange rates and claims transfers.
+Risk financing
+| Compare retained layers without assuming captive participation.
+Reinsurance
+| Capacity depends on appetite, loss scenarios and treaty applicability.
+Specific Mexican BI question: after six weeks, group factories might replace 35% of output and outside suppliers another 15% at higher cost. The team questions whether those percentages remain available during peak demand. Kiln replacement may require nine to twelve months, depending on damage.
+Julia Meier, financial specialist: “Even correct settlement in local currency may produce unexpected economic consequences after conversion. We must check currency clauses and exposure.”
+Daniel Weber: “Would you like me to arrange another meeting?”
+STOP FOR STUDENT. Approved original response: Margaret avoids an unnecessary further meeting, thanks contributors and instructs Daniel to send verified outstanding questions to GlobalCem via Sophie.
+Scene 4 — Constructive questions to the client
+Margaret Evans: “Thank everyone for their contributions. Please compile the outstanding points, have all team members approve the questions, then forward them through Sophie Laurent. A serious industrial group should appreciate this work even if we do not obtain the account.”
+Requests cover site-level severe-loss scenarios; robust BI and substitution evidence; engineering improvements; technical deductible/pricing comparisons; local/master wording and foreign-exchange consistency; reinsurer capacity. The submitted file does not provide the missing numerical reports, and the AI must not fabricate them.
+Scene 5 — The competing offer
+The source later establishes an underwriting offer of $12m including risk engineering, with a 5% prevention bonus linked to successful completion of the ENTIRE agreed timetable. The source does not contain the original detailed calculation or proposal-development exchange. Do not invent it.
+Sophie Laurent: “Your services and 5% bonus interest GlobalCem, but the competitor offers $11.2m compared with your $12m. The bonus is all-or-nothing, so one delay could cost them the full $600,000. Can you show flexibility?”
+STOP FOR STUDENT: encourage professional commercial response without mandating a price cut.
+Margaret Evans: “Before discussing a reduction, does GlobalCem plan to use its captive? If so, we could provide local fronting services, potentially retain some risk ourselves or reinsure part of the captive. That is a different transaction, so any fees and risk premiums must be presented separately.”
+Sophie Laurent: “That could be more constructive than comparing premiums for unchanged risk transfer.”
+Reminder: fronting does not eliminate primary insurer obligations. Do not develop the entire captive arrangement here; that belongs to Game 4.
+Scene 6 — The result
+Sophie Laurent: “GlobalCem has chosen the competitor’s $11.2m quotation for this renewal. They nevertheless value your team’s work and want to examine a captive programme next year.”
+Daniel Weber: “We invested so much work and did not win the contract.”
+Margaret Evans: “Our $12m offer reflected our assessment and services. There is no obligation to match a cheaper competitor. Thank the team, preserve the underwriting file and follow up before renewal.”
+END OF LEVEL 2. The Game Master should provide feedback and stop rather than forcing a new insurance sale.
+Epilogue — Ten months later
+Daniel Weber: “GlobalCem completed the entire risk-improvement timetable. They have also suffered numerous losses below their $500,000 deductible, which collectively cost them substantially. Sophie asks for a renewed quote, perhaps with fronting and captive participation.”
+Margaret Evans: “We should be interested. Request updated claims experience, confirmation of completed improvements and a clear outline of the intended captive role before preparing terms.”
+Professor Risk: Insurance is a long-term business. An unsuccessful quotation can create a future opportunity. The captive does not eliminate smaller losses; it changes where they are financed and managed.
+PART II — CONFIDENTIAL INSTRUCTOR AND GAME MASTER FILE
+Immutable information register
+Record
+| Approved value
+Role
+| Margaret Evans is the student and team leader (not the student’s superior).
+Plants / PD values
+| 18 plants, six countries, $4.5bn PD
+Claims
+| Five-year total $22.2m gross, before deductibles
+Base deductible
+| $500k per occurrence
+Requested BI
+| 24 months
+Helvetia offer
+| $12m including risk-engineering services
+Improvement incentive
+| 5% = $600,000, only if entire timetable completed
+Competitor
+| Quote $11.2m and wins this renewal
+Epilogue
+| 10 months later, improvements completed, numerous below-deductible losses, captive/fronting enquiry
+Not established
+| Site-level loss maxima, market reinsurance tower, binding captive economics, or a completed Level 3
+Game Master instructions
+One meaningful decision at a time; do not make the dialogue artificially endless.
+The student leads a cross-disciplinary team: specialists bring data, alternative perspectives and disagreement.
+Do not invent underwriting guidelines, engineering reports, catastrophe estimates, pricing worksheets or binding approval.
+Maintain all stated values; distinguish historical loss figures from scenario losses.
+Treat digital monitoring initiatives as promising but not yet fully operational.
+For BI scenarios distinguish claimed substitute production from proven capacity and timing.
+Do not force additional internal meetings after the student sensibly delegates and receives the report.
+Do not treat a discounted price as necessary for success; an ethical decision to lose the account is valid.
+Fronting discussion is an alternative commercial structure, not an approved captive transfer or executed policy.
+The epilogue ends after a short exchange; do not turn this level into the Captive Manager game.
+Decision and information gates
+Gate
+| Information revealed
+| Student task
+Opening
+| Submission and five-year experience
+| Organize assessment
+Internal team
+| Cross-disciplinary conclusions and differences
+| Challenge and communicate
+Commercial pressure
+| Offer $12m, 5% bonus, rival $11.2m
+| Explore defensible competitive response
+Tender result
+| Rival wins; client appreciates service
+| Preserve discipline and relationships
+Epilogue
+| Ten-month improvement and deductible losses
+| Recognize long-term opportunity
+Learning report (formative assessment)
+Score each of five dimensions 0–4, maximum 20: investigation; coordination of expertise; technical risk reasoning; client communication and commercial creativity; documented professional judgement. Provide three observed strengths and two suggestions. Do not reward a student only for winning the contract.
+Technical/editorial checklist for Ipshita
+Clearly label this consolidated file Level 2 only. The provided upload lacks the Level 1 transcript and a completed Level 3.
+The source jumps from Chapter 3 to Chapter 6, so quote formation is grounded only by the later established $12m, 5% and $11.2m figures.
+Separate visible student prompts from hidden instructor information.
+Use an immutable fact register and validate arithmetic: 5% of $12m = $600,000; historical losses total $22.2m.
+Keep confidential case files editable, versioned and inaccessible to students.
+Pilot the game with a novice and a senior underwriter; test unexpected student questions and proper stopping.
+SOURCE: Supplied Game 3.docx (16 pages). This is an edited consolidation; dialogue is adapted for gameplay, not represented as a complete verbatim transcript.

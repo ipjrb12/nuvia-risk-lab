@@ -6,6 +6,7 @@ from fastapi.responses import StreamingResponse
 from emergentintegrations.llm.chat import LlmChat, StreamDone, TextDelta, UserMessage
 
 from lib.db import db
+from lib.llm import assess as llm_assess
 from models.decision_lab import (
     AssessmentDimension,
     AssessmentReport,
@@ -228,6 +229,19 @@ def _score(name: str, score: int, rationale: str) -> AssessmentDimension:
 
 @router.post("/miller/sessions/{session_id}/assessment", response_model=AssessmentReport)
 async def assess_miller_session(session_id: str, input: AssessmentRequest) -> AssessmentReport:
+    session = await _load_session(session_id)
+    rubric = ["Quality of investigation", "Understanding of relevant risks", "Analysis of alternatives", "Professional reasoning", "Quality of final decision"]
+    all_facts = "\n".join(f"- {f}" for item in DISCLOSURES.values() for f in item["facts"]) + "\n" + "\n".join(f"- {r}" for r in LOCKED_RULES)
+    transcript = "\n".join(f"{m.author}: {m.content}" for m in session.messages)
+    ai = await llm_assess(rubric, all_facts, transcript, input.recommendation)
+    if ai:
+        session.recommendation_submitted = True
+        session.status = "complete"
+        session.progress = _progress(session)
+        await db.miller_sessions.update_one({"id": session.id}, {"$set": {"recommendation_submitted": True, "status": "complete", "progress": session.progress.model_dump(), "updated_at": now_iso()}})
+        dims = [AssessmentDimension(name=d["name"], score=d["score"], rationale=d.get("rationale", "")) for d in ai["dimensions"]]
+        return AssessmentReport(dimensions=dims, total=sum(d.score for d in dims), strengths=ai["strengths"], opportunities=ai["opportunities"], learning_points=ai["learning_points"], recommendation=input.recommendation)
+    # Fallback heuristic if the AI assessor is unavailable.
     session = await _load_session(session_id)
     corpus = " ".join(message.content for message in session.messages) + " " + input.recommendation
     lowered = corpus.lower()

@@ -1,0 +1,239 @@
+
+GAME 5 — YOU ARE THE INSURANCE CONSULTANT
+Consolidated playable master with dialogue, commercial decisions and Game Master guidance
+NUVIA DECISION LAB  |  Working master for Ipshita  |  26 October 2026
+Editorial note
+This Word file is an edited consolidation of the accessible Game 5 discussion and user corrections, not a literal transcript. The early working title was “You Are the Insurance Broker”; as the game develops the company and professional role are deliberately described as consultancy, consultants and fees rather than commission-based brokerage. Original characters and substantial exchanges are preserved or closely paraphrased; repetitive AI prompts are reduced.
+Student role and teaching goal
+The student plays Daniel Foster, a senior consultant with Horizon Risk Partners, a boutique-sized consultancy specializing in commercial and industrial risk. The objective is to earn a client’s trust by understanding the business, working with risk and resilience professionals, explaining services and transparent remuneration, and negotiating respectfully. The game ends naturally without forcing a contract signing or merger.
+Characters
+Character
+| Role
+Daniel Foster
+| Student; Horizon senior consultant, exercises delegated initiative
+Caroline Meyer
+| Horizon Managing Director; approves scopes, budgets and commitments
+Markus Baumann
+| CEO of AlpenTech; values loyalty to incumbent adviser
+Claudia Weiss
+| AlpenTech Risk Management and Resilience Officer; main client contact
+Andreas Vogel
+| AlpenTech CFO; financial risk appetite and value for fees
+Sabine Roth
+| AlpenTech Head of Human Resources; Employee Benefits
+Martin Huber
+| AlpenTech Purchasing Director; supplier contracts and guarantees
+Peter Schneider
+| Horizon Property/BI specialist
+Laura Rossi
+| Horizon Liability specialist
+Nadia Keller
+| Horizon Cyber specialist
+Michael Graf
+| Horizon risk-financing specialist
+Hans Keller
+| Incumbent independent broker, 64; contemplating succession
+Sabine Weber
+| Hans’s senior account administrator
+Thomas Meier
+| Hans’s claims specialist
+Lena Fischer
+| Hans’s account executive
+Level 1 — WIN THE CLIENT
+Scene 1 — Preparation, before any client meeting
+Horizon hears of a potential opportunity at privately held AlpenTech. Daniel refuses to meet the CEO cold.
+Caroline Meyer: “AlpenTech is satisfied with a broker of eighteen years. What will you do before meeting Markus?”
+Daniel — student approach: “I will research the company’s history, technology, markets, suppliers, ownership, finances where public, and future plans. I will examine US tariffs and geopolitics, discuss findings with experienced colleagues, and use an AI chatbot to suggest risks and services.”
+Peter Schneider: “Their machinery and supply chain may create prolonged business interruption dependencies.”
+Laura Rossi: “US exports invite product liability and contractual jurisdiction review.”
+Nadia Keller: “Industrial automation and connected machinery introduce cyber/operational technology vulnerabilities.”
+GAME MASTER / EDITOR: Research observations are fictional and preliminary; identify conjecture as conjecture. Do not claim full access to private financial details.
+AlpenTech profile
+| Fictional fact
+Swiss sites
+| 2
+Annual turnover
+| CHF 120m
+Employees
+| 420
+Annual insurance premiums
+| CHF 950k
+Exports
+| 70% of production
+US share of sales
+| approximately 20%
+Supplier concern
+| specialist electronics sourced from Taiwan
+History
+| 52-year-old family-owned precision components manufacturer; CEO Markus second generation
+Scene 2 — Meeting Markus: respect the incumbent
+Daniel meets the CEO, who is loyal to the longstanding broker.
+Markus Baumann: “Why should I spend an hour with you? Our present broker has served us well for nearly twenty years.”
+Daniel — approved student response: “Thank you for your time. I do not have the ambition to replace your broker; I recognize the value of a long relationship. We wonder whether there might be gaps we could help close. AlpenTech is technologically strong, but geopolitics, supply chains, tariffs and changing laws alter business risks.”
+Markus Baumann: “Tariffs are a commercial issue. How can insurance help? One vital electronic part comes from Taiwan; we have six weeks’ inventory and qualification of an alternative would take twelve months.”
+Daniel — approved student response: “Your question shows why it might be worthwhile to review the insurance programme. There is more than one way to skin a cat!”
+GAME MASTER / EDITOR: Do not answer policy coverage without the wording. The goal is an opening for deeper review, not a promised saving.
+Scene 3 — Consult the Risk Manager first
+Markus grants access to Claudia and eventually management; Daniel insists on reviewing policies and risk organisation before approaching CFO.
+Daniel: “I would first review the policies, speak with Claudia about risk management and resilience, and only afterwards consult the CFO with concrete findings.”
+Claudia Weiss: “We assess risk at both sites, but implementation is sometimes delayed. The other plant manager is responsible, assisted by a safety engineer. A CHF 80k temperature-sensor project was postponed because production could not stop.”
+Daniel — approved student response: “I cannot interfere in your chain of command. But insurers may agree to a premium incentive linked to documented improvements. The CFO could evaluate expected loss reduction alongside any verified premium saving.”
+Claudia Weiss: “Property/BI premium is approximately CHF 350k. A hypothetical 5% credit is CHF 17,500, but we would need an insurer commitment and evidence of reduction in risk.”
+GAME MASTER / EDITOR: An illustrative bonus or credit is a proposal, not guaranteed. The broker should never pretend to replace the internal Risk Manager.
+Scene 4 — Review insurance wordings and exclusions
+Daniel asks to examine the full policies and claims experience rather than advise from summaries.
+Claudia Weiss: “Our Taiwan supplier is not named in our contingent BI extension. Would a disruption be covered?”
+Daniel — approved student response: “We need time to examine the full insurance wordings. There may be gaps, but also exclusions and restrictions that insured parties seldom read.”
+Peter Schneider: “The CBI appears limited to named suppliers and insured physical damage. A shutdown caused solely by tariffs or trade restrictions would not automatically be covered.”
+Daniel: “We should determine what is truly insured, uninsured by design, limited or unavailable in the market before recommending any additions.”
+GAME MASTER / EDITOR: Avoid overselling non-damage BI insurance. Distinguish physical-damage CBI, specialized non-damage extensions and operational mitigation.
+Property/BI schedule
+| Existing terms
+Property Damage sum insured
+| CHF 85m
+Business Interruption sum insured
+| CHF 45m
+BI indemnity period
+| 18 months
+Property deductible
+| CHF 100k
+BI waiting period
+| 72 hours
+Machinery breakdown
+| Included with sublimits
+Contingent BI
+| Named suppliers only
+Named suppliers
+| Three European suppliers
+Taiwanese supplier
+| Not named
+Scene 5 — Risk management belongs to the client
+Claudia asks how to choose between prevention, mitigation, retention and transfer.
+Daniel — approved student response: “That classic risk management problem must be addressed by a team. Claudia knows the internal decision makers; our consultants can comment and provide expertise. Retention and transfer depend on the financial position, risk appetite and availability of insurance. In this private company the CFO and CEO decide after examining alternatives.”
+Daniel — additional student question: “What supplier warranties and liability policies exist for defective components? What contractual remedy is actually recoverable?”
+Martin Huber: “Some suppliers offer replacement of defective components but exclude consequential losses. An insurance certificate does not prove that AlpenTech itself is covered.”
+GAME MASTER / EDITOR: Distinguish supplier obligations, liability insurance, recoverability, creditworthiness and AlpenTech’s own cover.
+Scene 6 — Consultancy services and transparent fees
+Claudia asks how Horizon would be compensated and how the existing broker relationship would be handled.
+Daniel — approved student response: “We no longer operate on insurer commissions. We charge transparent professional fees for advising and negotiating insurance programmes. Traditional brokerage commissions might be 15–20% of premium, but their actual incidence must be verified. With CHF 950k premium, that percentage implies CHF 142.5k–190k. Comparable work may be about CHF 100k annually, depending on actual hours. We have funded the exploratory work ourselves; if you want to proceed, we will submit a budget.”
+Claudia Weiss: “Will insurers actually remove the commission from the price?”
+Daniel: “We must request and compare net-of-brokerage premiums, and receive no hidden insurer commissions. No saving can be promised before quotation.”
+Claudia Weiss: “Please prepare a detailed scope and fee budget; discuss it with your colleagues and seek Caroline’s approval before approaching the CFO.”
+GAME MASTER / EDITOR: Fee proposal is not a guaranteed premium saving. No backdated charge for exploratory effort.
+Scene 7 — Preparing the mandate and internal authorization
+Daniel and the Horizon technical team prepare a proposal.
+Daniel — approved student response: “Do not separate a separately chargeable diagnostic. The early review was our investment in winning the client. Replace annual reviews with an ongoing dialogue and formal quarterly meetings. Include Employee Benefits and Accident with HR and Claudia, alternative risk retentions based on appetite, identification of unprotected risks such as patent/IP, and potential insurance-backed performance guarantees.”
+Caroline Meyer: “Define deliverables, estimate specialist effort, disclose fees and obtain approval for material scope overruns. Technical risk engineering or legal work outside the agreed services must be separately authorized.”
+Daniel: “Our client entry door is Claudia, Risk Management and Resilience Officer. I coordinate the Horizon team; specialists work with relevant departments through her.”
+GAME MASTER / EDITOR: User deliberately chooses CONSULTANCY vocabulary, not commission-based brokerage wording.
+Consultancy service
+| Ongoing delivery
+Risk Management and Resilience
+| Continuous exchange with Claudia; advice on mitigation and prevention
+Programme, policy and market
+| Review coverages/exclusions, insurers, claims and renewal negotiations
+Risk financing
+| Alternatives for deductibles and retentions with management appetite
+Employee Benefits and Accident
+| Meet HR in Claudia’s presence; review programme and staff-safety context
+Supply chain and contracts
+| Supplier dependencies, warranties and insurance
+Cyber and industrial technology
+| Insurance and operational risk consultation
+New exposures
+| Potentially insurable IP/patent and other emerging risks
+Contractual guarantees
+| Review surety/insurance-backed alternatives to certain performance guarantees
+Claim consultancy
+| Significant claims and settlement advice
+Engagement management
+| Direct ongoing dialogue, quarterly formal meetings, specialist coordination
+Illustrative annual time allocation
+| Hours
+Coordination and contacts
+| 110
+Insurance programme and markets
+| 130
+Risk / resilience
+| 65
+Employee Benefits / Accident
+| 40
+Claims allowance
+| 45
+Specialists / reports
+| 50
+TOTAL HOURS
+| 440
+Blended illustrative rate
+| CHF 225 / hour
+INDICATIVE ANNUAL FEES
+| CHF 99,000
+Scene 8 — CEO/CFO commercial challenge
+After full internal preparation and Claudia’s review, the proposal reaches CEO and CFO.
+Andreas Vogel, CFO: “We cannot assume the incumbent received a 15–20% commission, or that insurers will lower the premium fully. How do we control your billed hours?”
+Markus Baumann, CEO: “Hans has served us eighteen years, through difficult claims. How do we preserve that relationship?”
+Daniel — approved student response: “Thank you for letting us analyze your situation. I respect Hans and his valuable relationship with AlpenTech. Would you be open to discussing a cooperation in which his historical knowledge and our specialist services could complement each other?”
+Markus Baumann: “I am willing to sound Hans out. You may speak with him directly if he agrees.”
+GAME MASTER / EDITOR: Do not force immediate CFO agreement or misrepresent the incumbent’s commission.
+Scene 9 — The incumbent has independent choices
+Hans’s response is NPC-controlled; student cannot dictate it. The original game explored four possible replies.
+Hans — alternative 1: “I can offer all those services myself.”
+Markus — possible answer: “If so, why haven’t we discussed them before?”
+Hans — alternative 2: “I will become a fee consultant, but not cooperate with another consultancy.”
+Markus — possible answer: “Do you have the specialists and succession plan, given your retirement intentions?”
+Hans — alternative 3 (selected branch): “I would accept cooperation, but Horizon should work through my firm.”
+Markus — possible answer: “Would indirect access and responsibilities offer the same benefits?”
+Hans — alternative 4: “I accept the challenge and would welcome direct cooperation.”
+GAME MASTER / EDITOR: Selected plot is alternative 3. Horizon does NOT work as a subcontractor for other intermediaries. Daniel should firmly reject subcontracting but creatively seek direct discussions with Hans.
+Scene 10 — Daniel negotiates the obstacle
+Daniel returns to Caroline and seeks permission to speak with Hans directly.
+Daniel: “We welcome Hans’s willingness to cooperate, but Horizon cannot act as his subcontractor. May I meet him directly?”
+Markus Baumann: “Certainly; I would prefer you negotiate this without putting me between you.”
+Caroline Meyer: “Explore the possibilities but make no acquisition or employment commitments.”
+GAME MASTER / EDITOR: Avoid prolonging legal debate about intermediary status; keep the practical outcome.
+Scene 11 — A working lunch, with a new succession possibility
+In a quiet restaurant, Daniel learns about Hans’s business and future aspirations.
+Hans Keller: “I have four staff including myself; three employees. I am 64. My wife hopes to travel, but I feel responsible for employees and long-standing clients. I have no proper succession plan.”
+Daniel — approved student response: “I spent time with a large broking company but disliked its bureaucracy. With friends I tried to found a firm, but we found we could not deliver all specialist services. I joined Horizon as a boutique with enough depth and delegated initiative. We may have something worth exploring, even possibly an acquisition, without making promises.”
+Hans Keller: “I would like the team to have a future, maintain personal client service and retire gradually. Would Horizon preserve what is good about my business?”
+GAME MASTER / EDITOR: The educational objective remains solving the client’s problem, not teaching merger valuation. Do not open a detailed M&A simulation.
+Scene 12 — Staff discussion
+Daniel suggests Hans consult his employees before any formal business proposal.
+Daniel — approved student response: “Tell your people you are exploring cooperation with a specialist consultancy; ask how they see their future. One of us could meet them informally.”
+Hans Keller: “Sabine values client continuity, Thomas wants stronger claims resources, Lena hopes for professional development. They are interested.”
+Daniel: “I should first visit their offices myself, without Caroline’s title creating a barrier; I can then describe my personal observations to her.”
+GAME MASTER / EDITOR: Meet at Hans’s premises, peer-to-peer. Do not pretend one visit is sufficient formal due diligence.
+Scene 13 — Daniel describes delegated management
+At Hans’s small office, Daniel meets Sabine Weber, Thomas Meier and Lena Fischer.
+Daniel — approved student response: “Horizon is managed by delegation. Each consultant receives objectives and is free to achieve them through professional judgement, within authority limits. The best evidence is why I am here: I independently approached AlpenTech, listened to its needs, appreciated Hans’s excellent service, and proposed cooperation.”
+Sabine Weber: “I need to know that our client service methods will still be respected.”
+Thomas Meier: “I want specialist access without losing responsibility for important claims.”
+Lena Fischer: “I want to learn and advance.”
+Hans Keller: “The explanation reassures us. I am now willing to meet Caroline.”
+GAME MASTER / EDITOR: Delegation requires accountability and defined authority; not management absence.
+Scene 14 — Honest report to Caroline
+Daniel returns to Horizon.
+Daniel — approved student response: “They have divided work into meaningful jobs, are proud of the results, recognize technical gaps and depend completely on Hans for business development. They liked Horizon’s delegation and technical exchange. Their retention and personal client service are strengths.”
+Caroline Meyer: “Client acquisition matters, but client satisfaction and retention can be equally valuable. Let us meet Hans informally and explore cooperation without premature commitments.”
+GAME MASTER / EDITOR: The decisive virtue is capacity to keep clients happy; the owner’s sales dependence is a vulnerability but not a reason to reject the team.
+Scene 15 — The strategic insight and natural ending
+Hans and Caroline explore cooperation. Daniel explains why clients’ enduring trust matters.
+Daniel — approved student response: “Keeping clients happy is itself selling the firm every day. Horizon needs seasoned professionals who know clients personally. Hans’s people already do that well, and referrals may follow. Our organizations can learn from each other.”
+Caroline Meyer: “We can explore a cooperation period with clear responsibilities; acquisition is a separate future possibility.”
+Hans Keller: “I am willing to explore cooperation. We have made progress.”
+Professor Risk: “End the game here. The task was insurance consultancy and human sales judgement, not a full M&A transaction or an extended teamwork exercise.”
+GAME MASTER / EDITOR: Do NOT make a final legal cooperation scheme, sign a client contract or continue into merger valuation. User explicitly declared the course complete.
+Professor Risk — End-of-game lessons
+Prepare thoroughly by studying client business, ownership, markets, suppliers and financial pressures before the first meeting.
+Never disparage a loyal incumbent simply to gain a mandate.
+Start with the client’s Risk and Resilience function; consultants advise without entering the chain of command.
+Read actual policy wordings and exclusions before offering confident coverage answers.
+Consider overlooked insurable risks, supplier contracts, warranties, guarantee alternatives and Employee Benefits as part of an integrated mandate.
+Define the client risk appetite and finance capacity before recommending deductible changes.
+Describe clear transparent fees and negotiate net premiums without assuming savings.
+Maintain one client and one consultancy contact, with ongoing dialogue and quarterly formal meetings.
+Value client retention, human relationships and delegated initiative.
+Allow third-party characters independent decisions; conclude when learning objectives are achieved.
+Implementation guidance for Ipshita
+Use all chapters as a scene repository, not a mandatory script that students must repeat. The Game Master should play Markus, Claudia, Caroline, Hans, colleagues and employees according to their roles. Student answers can lead to different paths. There is no requirement that every student proposes an acquisition; if that branch emerges, keep it brief and close after a satisfactory professional resolution.
+Offer text-first interactions, state and decision logs, confidential character profiles and scenario facts, and coaching feedback. Mark numerical examples (company and fees) as fictional. For multilingual releases, replace “brokerage” with “consultancy” in the student-facing framing while preserving historically relevant discussion of the incumbent broker and traditional commissions.

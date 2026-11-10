@@ -4,12 +4,13 @@ import { toast } from "sonner";
 import { Bar, BarChart, Cell, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import {
   BarChart3, Building2, Check, ChevronRight, CircleDollarSign, ClipboardCheck, FileImage, FileSearch, FileText, Gavel,
-  Handshake, Landmark, Layers, ListChecks, Network, Plus, RotateCcw, Save, Scale, ShieldCheck, Target, Trash2, TrendingUp, Users, X,
+  Handshake, Landmark, MessageCircle, Layers, ListChecks, Network, Plus, RotateCcw, Save, Scale, ShieldCheck, Target, Trash2, TrendingUp, Users, X,
 } from "lucide-react";
 import { Textarea } from "@/components/ui/textarea";
 import { Input } from "@/components/ui/input";
 import { Checkbox } from "@/components/ui/checkbox";
 import { Button } from "@/components/ui/button";
+import CaseConsole, { CaseProfile } from "@/components/CaseConsole";
 
 /* ---------- shared helpers ---------- */
 
@@ -45,8 +46,8 @@ function Panel({ title, icon, children, id, aside }: { title: string; icon: Reac
   );
 }
 
-function AwaitingNote({ id, text = "Awaiting official case material — no figures or facts have been supplied for this lab yet." }: { id: string; text?: string }) {
-  return <div data-testid={`ws-awaiting-${id}`} className="mb-5 flex items-start gap-2 rounded-xl border border-dashed border-[#e6b84a]/70 bg-[#fffaf0] px-4 py-3 text-xs leading-5 text-[#7a5d1c]"><FileText size={14} className="mt-0.5 shrink-0" />{text}</div>;
+function AwaitingNote({ id }: { id: string; text?: string }) {
+  return <div data-testid={`ws-awaiting-${id}`} className="mb-5 flex items-start gap-2 rounded-xl border border-dashed border-[#e6b84a]/70 bg-[#fffaf0] px-4 py-3 text-xs leading-5 text-[#7a5d1c]"><FileText size={14} className="mt-0.5 shrink-0" />Case facts are revealed in the Live case tab as you investigate. Use this tool to plan and record your own analysis.</div>;
 }
 
 function Notes({ ws, field, label, placeholder, rows = 4 }: { ws: WS; field: string; label: string; placeholder: string; rows?: number }) {
@@ -55,14 +56,6 @@ function Notes({ ws, field, label, placeholder, rows = 4 }: { ws: WS; field: str
       <span data-testid={`ws-notes-${field}-label`} className="mb-1.5 block text-xs font-bold uppercase tracking-[0.12em] text-[#5d7485]">{label}</span>
       <Textarea data-testid={`ws-notes-${field}`} rows={rows} value={ws.get(field, "")} onChange={(e) => ws.set(field, e.target.value)} placeholder={placeholder} className="resize-y border-[#cbdde3] bg-white text-sm" />
     </label>
-  );
-}
-
-function FieldGrid({ id, fields }: { id: string; fields: string[] }) {
-  return (
-    <div data-testid={`ws-fieldgrid-${id}`} className="grid gap-px overflow-hidden rounded-xl border border-[#dbe8ed] bg-[#dbe8ed] sm:grid-cols-2">
-      {fields.map((f) => <div key={f} className="flex items-center justify-between gap-3 bg-white px-4 py-3"><span className="text-sm text-[#5d7485]">{f}</span><span data-testid={`ws-field-${id}-${slugify(f)}`} className="rounded-md bg-[#f1f5f7] px-2 py-0.5 text-xs font-semibold text-[#8aa0ad]">Not supplied</span></div>)}
-    </div>
   );
 }
 
@@ -170,13 +163,14 @@ const CLAIM_DOCS = [
 export function ClaimsWorkspace({ image }: { image: string }) {
   const ws = useWorkspace("family-claims");
   const tabs: Tab[] = [
+    { id: "live", label: "Live case", icon: <MessageCircle size={16} /> },
     { id: "overview", label: "Claim overview", icon: <FileSearch size={16} /> },
     { id: "evidence", label: "Evidence & documents", icon: <FileImage size={16} /> },
     { id: "policy", label: "Policy & coverage", icon: <ShieldCheck size={16} /> },
     { id: "steps", label: "Investigation steps", icon: <ListChecks size={16} /> },
     { id: "decision", label: "Assess & settle", icon: <Scale size={16} /> },
   ];
-  const [tab, setTab] = useState("overview");
+  const [tab, setTab] = useState("live");
   const [doc, setDoc] = useState(CLAIM_DOCS[0].id);
   const activeDoc = CLAIM_DOCS.find((d) => d.id === doc) ?? CLAIM_DOCS[0];
   const coverageQs = ["Is the cause of loss an insured peril?", "Do any exclusions apply?", "Which deductible applies?", "Are the policy limits sufficient?", "Were policy conditions met (notice, mitigation)?"];
@@ -192,11 +186,12 @@ export function ClaimsWorkspace({ image }: { image: string }) {
           </div>
         </aside>
         <div className="min-h-[460px] p-5 sm:p-8">
+          {tab === "live" && <CaseConsole section="family-claims" />}
           {tab === "overview" && <Panel id="overview" title="Claim file" icon={<FileSearch size={19} />}>
             <AwaitingNote id="overview" />
             <div className="grid gap-5 md:grid-cols-[1fr_1.1fr]">
               <img data-testid="ws-claim-image" src={image} alt="Illustrative storm-damaged house" className="h-56 w-full rounded-xl object-cover" />
-              <div><div className="mb-2 text-xs font-bold uppercase tracking-[0.12em] text-[#5d7485]">Key details</div><FieldGrid id="claim" fields={["Date of loss", "Cause", "Claimed loss", "Status"]} /></div>
+              <div><div className="mb-2 text-xs font-bold uppercase tracking-[0.12em] text-[#5d7485]">Key details</div><CaseProfile section="family-claims" /></div>
             </div>
             <div className="mt-5"><Notes ws={ws} field="first-notes" label="First observations" placeholder="What do you need to know first about this claim?" /></div>
           </Panel>}
@@ -232,6 +227,7 @@ const RISK_AREAS = ["Property damage", "Business interruption", "Liability", "Su
 export function CorporateWorkspace({ image }: { image: string }) {
   const ws = useWorkspace("corporate-underwriting");
   const tabs: Tab[] = [
+    { id: "live", label: "Live case", icon: <MessageCircle size={16} /> },
     { id: "profile", label: "Company profile", icon: <Building2 size={15} /> },
     { id: "operations", label: "Operations", icon: <Layers size={15} /> },
     { id: "risk", label: "Risk assessment", icon: <Target size={15} /> },
@@ -239,7 +235,7 @@ export function CorporateWorkspace({ image }: { image: string }) {
     { id: "exposure", label: "Exposure analysis", icon: <BarChart3 size={15} /> },
     { id: "terms", label: "Terms & decision", icon: <Gavel size={15} /> },
   ];
-  const [tab, setTab] = useState("profile");
+  const [tab, setTab] = useState("live");
   const chart = RISK_AREAS.map((r) => ({ name: r, rating: ws.get<number>(`risk-${slugify(r)}`, 0) }));
   return (
     <div data-testid="ws-corporate" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]">
@@ -248,9 +244,10 @@ export function CorporateWorkspace({ image }: { image: string }) {
         {tabs.map((t) => <button key={t.id} type="button" data-testid={`ws-tab-${t.id}`} onClick={() => setTab(t.id)} className={`flex shrink-0 items-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors duration-200 ${tab === t.id ? "bg-[#0b2846] text-white" : "text-[#5d7485] hover:bg-white"}`}>{t.icon}{t.label}</button>)}
       </div>
       <div className="min-h-[460px] p-5 sm:p-8">
+          {tab === "live" && <CaseConsole section="corporate-underwriting" />}
         {tab === "profile" && <Panel id="profile" title="Company overview" icon={<Building2 size={19} />}>
           <AwaitingNote id="profile" />
-          <div className="grid gap-5 lg:grid-cols-[1fr_1.2fr]"><img data-testid="ws-company-image" src={image} alt="Illustrative corporate facility" className="h-56 w-full rounded-xl object-cover" /><FieldGrid id="company" fields={["Business", "Industry", "Annual revenue", "Locations", "Employees", "Loss history"]} /></div>
+          <div className="grid gap-5 lg:grid-cols-[1fr_1.2fr]"><img data-testid="ws-company-image" src={image} alt="Illustrative corporate facility" className="h-56 w-full rounded-xl object-cover" /><CaseProfile section="corporate-underwriting" /></div>
           <div className="mt-5"><Notes ws={ws} field="profile-questions" label="Questions for the client" placeholder="What would you ask before assessing this business?" /></div>
         </Panel>}
         {tab === "operations" && <Panel id="operations" title="Business operations" icon={<Layers size={19} />}>
@@ -295,6 +292,7 @@ const STRUCTURES = [
 export function CaptiveWorkspace() {
   const ws = useWorkspace("captive-management");
   const tabs: Tab[] = [
+    { id: "live", label: "Live case", icon: <MessageCircle size={16} /> },
     { id: "profile", label: "Risk profile", icon: <Target size={18} /> },
     { id: "mix", label: "Retention & transfer", icon: <Layers size={18} /> },
     { id: "structure", label: "Captive structure", icon: <Network size={18} /> },
@@ -302,7 +300,7 @@ export function CaptiveWorkspace() {
     { id: "scenario", label: "Scenarios", icon: <TrendingUp size={18} /> },
     { id: "recommend", label: "Recommendation", icon: <Gavel size={18} /> },
   ];
-  const [tab, setTab] = useState("profile");
+  const [tab, setTab] = useState("live");
   const mix = MIX.map((m) => ({ ...m, value: ws.get<number>(`mix-${m.key}`, 25) }));
   const total = mix.reduce((a, b) => a + b.value, 0) || 1;
   let acc = 0;
@@ -314,11 +312,12 @@ export function CaptiveWorkspace() {
     <div data-testid="ws-captive" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]">
       <TopBar title="Captive Management — Simulation" ws={ws}><Network size={18} className="text-[#65e6e8]" /></TopBar>
       <div data-testid="ws-nav" className="relative bg-[radial-gradient(circle_at_center,#e9f8f9,#f6fafb_70%)] px-4 py-6">
-        <div className="mx-auto grid max-w-4xl grid-cols-3 gap-3 sm:grid-cols-6">
+        <div className="mx-auto grid max-w-5xl grid-cols-4 gap-3 sm:grid-cols-7">
           {tabs.map((t, i) => <button key={t.id} type="button" data-testid={`ws-tab-${t.id}`} onClick={() => setTab(t.id)} className="group flex flex-col items-center gap-2 text-center"><span className={`grid h-14 w-14 place-items-center rounded-full border-2 transition-[background-color,border-color,transform] duration-200 group-hover:scale-105 ${tab === t.id ? "border-[#e6b84a] bg-[#0b2846] text-[#65e6e8]" : "border-[#cfe0e6] bg-white text-[#0d8190]"}`}>{t.icon}</span><span className={`text-[11px] font-bold leading-tight ${tab === t.id ? "text-[#0b2846]" : "text-[#6b8291]"}`}><span className="block font-mono text-[10px] text-[#e0a82d]">0{i + 1}</span>{t.label}</span></button>)}
         </div>
       </div>
       <div className="min-h-[440px] border-t border-[#d8e5eb] p-5 sm:p-8">
+          {tab === "live" && <CaseConsole section="captive-management" />}
         {tab === "profile" && <Panel id="profile" title="Risk profile" icon={<Target size={19} />}>
           <AwaitingNote id="profile" />
           <ListBuilder ws={ws} field="risks" placeholder="Add a risk the organisation faces…" tags={["Frequency", "Severity", "Emerging"]} />
@@ -363,6 +362,7 @@ const EMPTY_QUOTES: Quote[] = [0, 1, 2].map(() => ({ insurer: "", coverage: "", 
 export function BrokingWorkspace() {
   const ws = useWorkspace("broking");
   const tabs: Tab[] = [
+    { id: "live", label: "Live case", icon: <MessageCircle size={16} /> },
     { id: "brief", label: "Client brief", icon: <Users size={16} /> },
     { id: "requirements", label: "Requirements", icon: <ClipboardCheck size={16} /> },
     { id: "market", label: "Market quotations", icon: <BarChart3 size={16} /> },
@@ -370,7 +370,7 @@ export function BrokingWorkspace() {
     { id: "negotiation", label: "Negotiation", icon: <Handshake size={16} /> },
     { id: "placement", label: "Placement", icon: <Gavel size={16} /> },
   ];
-  const [tab, setTab] = useState("brief");
+  const [tab, setTab] = useState("live");
   const quotes = ws.get<Quote[]>("quotes", EMPTY_QUOTES);
   const named = quotes.filter((q) => q.insurer.trim());
   const fav = ws.get("favourite", "");
@@ -380,6 +380,7 @@ export function BrokingWorkspace() {
       <TopBar title="Broking — Simulation" ws={ws}><Handshake size={18} className="text-[#65e6e8]" /></TopBar>
       <div className="grid lg:grid-cols-[1fr_250px]">
         <div className="order-2 min-h-[460px] p-5 sm:p-8 lg:order-1">
+          {tab === "live" && <CaseConsole section="broking" />}
           {tab === "brief" && <Panel id="brief" title="Client brief" icon={<Users size={19} />}>
             <AwaitingNote id="brief" text="No client case has been supplied. Draft the brief you would prepare after meeting a client." />
             <div className="grid gap-4 md:grid-cols-2"><Notes ws={ws} field="client" label="Client & business" placeholder="Who is the client, and what do they do?" rows={3} /><Notes ws={ws} field="concerns" label="Key concerns" placeholder="What is the client most worried about?" rows={3} /><Notes ws={ws} field="appetite" label="Risk appetite & budget approach" placeholder="How much risk is the client willing to retain?" rows={3} /><Notes ws={ws} field="current" label="Current insurance arrangements" placeholder="What would you ask about their existing cover?" rows={3} /></div>

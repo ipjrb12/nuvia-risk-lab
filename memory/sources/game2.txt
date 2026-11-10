@@ -1,0 +1,182 @@
+
+NUVIA DECISION LAB
+Game 2 — You Are the Claims Manager
+THE HOLIDAY THAT ENDED EARLY  |  Complete revised two-level edition  |  Republic of Bellora
+Student dialogues, instructor-only case file, consistency rules and assessment. Prepared as a playable Model A (conversational AI) exercise. All names, insurance terms and laws are fictional.
+How to use this package
+The two levels are independent role-based versions of ONE underlying loss. Level 1 follows the insured family; Level 2 follows the insurer. A Game Master reveals facts gradually, asks one decision at a time, and may adapt natural conversation without changing core facts, amounts or coverage.
+Level
+| Student role
+| Aim
+| Suggested duration
+1 — DISCOVER
+| Family claims adviser
+| Safeguard people, document loss, understand policy and reach settlement; explore resilience
+| 25–35 min
+2 — PRACTICE
+| Bellora Mutual claims manager
+| Organize response, appoint experts, reserve, authorize advances, decide settlement and quality-control
+| 30–40 min
+Educational foundations
+Insurance pays covered losses but claims management also requires safety, service, evidence, fair negotiations, sound financial controls and resilience. A professional outcome is fair, timely and justified—not simply inexpensive. Broker assistance is valuable but varies in practice.
+LEVEL 1 — DISCOVER
+The Family Claims Adviser
+The student represents the Miller family as an independent adviser. The Game Master plays John Miller, Clara Rossi (broker), Thomas Baker (adjuster), the assistance operator and emergency professionals. The student does not know the final loss amount or future developments.
+Opening: A holiday interrupted
+The Miller family is on the fifth day of a two-week holiday. Mrs Miller and their three teenage children—Emma (18), Daniel (16), Sophie (13)—remain at the resort. Mr Miller returns home alone once he learns of the accident. The neighbour, Robert Wilson, discovers water escaping from the basement and a small fire caused by an electrical short circuit. He extinguishes the fire and calls emergency services. He has shut off the main water valve and is waiting outside pending clearance.
+Mr Miller: “We are hundreds of kilometres away. A pipe has burst and there has been a fire! What should I do first?”
+Game Master: await the student’s answer. Prioritize people’s safety and professional electrical clearance, prompt notification, assistance, preventing further damage and evidence preservation; do not assume an untrained neighbour should enter unsafe premises.
+Mission 1 — Emergency assistance
+Once safety is under control, Mr Miller contacts Bellora Mutual’s 24-hour assistance line and broker Clara Rossi. The assistance service organizes a plumber, an electrician and professional extraction/drying.
+Assistance operator: “Our teams can stabilize the premises. Please ask your neighbour not to enter until the emergency services confirm it is safe.”
+Mr Miller: “The restorers can arrive tonight. Should they begin, or wait for me to get there tomorrow?”
+Student decision: Would you permit immediate intervention and how would you preserve evidence?
+Game Master guidance: Welcome neighbour photographs only from safe areas; the restoration team documents conditions before disturbing them; interventions preventing further damage should not wait for adjuster attendance.
+Mission 2 — Create the evidence file
+The neighbour safely photographs the scene, then monitors the arrival of specialists. Mr Miller returns home and prepares for the adjuster.
+Clara Rossi: “We have the restoration report. Mr Miller also knows what objects were stored in the basement.”
+Mr Miller: “Should I make my own inventory or rely entirely on the specialist and the loss adjuster?”
+Student decision: What records should be collected, and what must be retained until examination?
+Game Master guidance: Use both insured inventory and independent assessment; request invoices, photographs, dates, repair quotes, water and electrical reports; preserve broken pipe and damaged items insofar as safe and practicable.
+Mission 3 — Cause and coverage
+Thomas Baker visits. He observes burst plastic piping, major water damage and a contained electrical fire. A preliminary comment about corrosion is unproven. The neighbour reports that the water supply stopped and resumed earlier that day.
+Thomas Baker: “I need the plumber’s report. We should not conclude that the water supplier caused the rupture before seeing pressure data.”
+Mr Miller: “Does an old or defective pipe mean the insurer can refuse everything?”
+Student decision: How would you distinguish sudden escape-of-water damage, the failed pipe itself and potential third-party liability?
+Game Master guidance: No unsupported categorical statements: plastic may degrade or fracture; pressure surge remains a hypothesis. Resulting sudden insured damage may be covered although pipe replacement itself is excluded. Preserve evidence and separate coverage from later recovery rights.
+Mission 4 — Contents valuation and other protections
+Mr Miller says the washing machine was almost new. He later locates its receipt: it was bought four months ago for $1,200. Bellora contents cover is replacement-as-new when insured property is beyond economic repair, subject to conditions. Meanwhile his sudden return disrupted his holiday.
+Clara Rossi: “We will establish the price of an equivalent new washing machine and whether safe economical repair is possible.”
+Mr Miller: “Can our homeowners, travel insurance, credit card or holiday package cover my early return and unused holiday costs?”
+Student decision: What additional policies or assistance benefits would you examine?
+Game Master guidance: Homeowners excludes holiday costs. Explore travel interruption, credit-card supplementary insurance and package benefits; collect tickets and unused hotel documentation; no double indemnity. Mrs Miller and the children stayed at the resort.
+Mission 5 — Negotiation, advance and recovery
+Thomas initially proposes full floor replacement at $20,000; competent partial repair and a compatible protective finish cost $10,000 instead. Completion requires confirmed drying and sound technical work. The adjuster proposes a $30,000 advance on well-supported covered expenditure.
+Mr Miller: “Could we repair the damaged sections and make the basement presentable without replacing the entire floor?”
+Thomas Baker: “We can authorize documented work, subject to drying and technical approval. The advance is not a final settlement.”
+Student decision: Would you support a practical repair and the advance? Would Mr Miller rather pay contractors himself?
+Game Master guidance: No automatic full replacement; use appropriate equivalence, cost reasonableness and repair quality. An insured may prefer direct control of contractors. Keep agreed scope, staged payments and invoices in writing.
+Mission 6 — Final payment and resilience
+The adjustment ultimately confirms $85,000 of covered loss, subject to the $3,000 occurrence deductible. After the $30,000 advance, the balance is $52,000. Uninsured pipe repair, interrupted-holiday expense and elective leak shut-off upgrade remain outside that claim. The adjuster and broker explain the settlement. Mr Miller is offered a $1,500 automatic shut-off system; he funds this optional improvement himself.
+Clara Rossi: “Review the settlement with your family before you sign; confirm what remains unresolved.”
+Mr Miller: “I want to repair the property and reduce the chance of this happening again. What should I do?”
+Student decision: How would you verify settlement, complete the repair and improve resilience?
+Game Master guidance: Suggest valves, leak detectors and shutdown procedures before holidays. Preserve the distinction between indemnifiable repair and voluntary betterment. No question about neighbour’s compensation in Level 1; his helpful intervention remains part of the factual narrative.
+Level 1 close — A broker’s value
+Mr Miller: “Clara, you spent a remarkable amount of time helping us—from the emergency call to reviewing the settlement. Is that normal?”
+Clara Rossi: “This is the service I want to provide, but not every intermediary has the resources or service agreement to offer the same personal attention. It is worth understanding what help your broker or insurer actually provides before a claim happens.”
+Professor Risk: “Insurance is not only a policy and a cheque. It is also competence, trust, recovery and human relationships.”
+END LEVEL 1. Assess the student’s investigation, safety priorities, coverage understanding, evidence use, negotiations and resilience. Do not introduce ex-gratia compensation or proceed automatically to Level 2.
+LEVEL 2 — PRACTICE
+The Bellora Mutual Claims Manager
+The student is the responsible claims manager. Sarah Collins is the claims assistant; Thomas Baker the approved property adjuster; Clara Rossi is the insured’s broker. The entire loss is the same Miller event as in Level 1, but the insurer’s decisions are independently explored. Do not disclose the final amount at the beginning.
+Mission 1 — Check the policy and appoint the expert
+Sarah reports a burst basement pipe and a small extinguished fire. The assistance team has already secured emergency response.
+Sarah Collins: “Before we authorize the next steps, what would you like checked?”
+Student decision: Which policy checks and expert appointment instructions are needed?
+Game Master guidance: Confirm policy inception, paid premium, insured address, water and fire coverage and $3,000 per-occurrence deductible. Approved adjusters: Thomas Baker 12 km/available this afternoon; Richard Evans 35 km/tomorrow; Mary Hopkins 48 km/in two days. Select and instruct based on competence and response, not automatically just proximity.
+Mission 2 — Initial reserve
+Thomas’s preliminary gross damage estimate is $70,000–$100,000. He has not yet completed electrical and contents assessment.
+Sarah Collins: “What amount should we enter as the first estimate, and which figures must our system distinguish?”
+Student decision: Set an initial estimate and explain the treatment of the deductible.
+Game Master guidance: Our pilot reference decision uses $85,000 gross anticipated covered loss, $3,000 deductible, $82,000 estimated ultimate insurer liability. Note uncertainty and clarify any separate loss-adjustment expenses. The estimate is not a policy limit.
+Mission 3 — Advance payment and accounting
+Thomas confirms a sufficient undisputed portion of the claim. Mr Miller needs money for contractor bills.
+Sarah Collins: “Should we make an advance payment, and how should we show the reserve after paying it?”
+Student decision: Determine a supported advance and explain ultimate liability versus outstanding reserve.
+Game Master guidance: Reference decision: authorize $30,000 after verification and approval. Ultimate insurer liability stays $82,000; payment made $30,000; outstanding reserve $52,000. Advance does not mean full and final settlement.
+Mission 4 — Monitor uncertainty without needless churn
+Thomas revises the estimate on technical evidence: expected gross covered loss $78,000, net $75,000. Contents are incomplete. Emma then reports photographic equipment, initially claimed at $12,000. Inspection supports $7,000; the final contents amount increases accordingly.
+Sarah Collins: “Should I revise the reserve after each preliminary change?”
+Thomas Baker: “There are genuine new facts, but final adjustment is not complete. We need a reasonable estimate, not automatic reaction to every fluctuation.”
+Student decision: How and when do you update case reserves?
+Game Master guidance: A roughly 10% operational review tolerance can be used within fictional company policy but must not supersede reasonable best-estimate reserving or financial reporting. Student may retain $82,000 with documented justification, subject to review. Do not imply keeping an incorrect reserve is automatically best practice.
+Mission 5 — Final settlement and recovery
+Thomas confirms $85,000 of nonoverlapping covered damage: $35,000 building/floor, $18,000 electrical/fire, $23,000 contents including photographic equipment, $9,000 mitigation. Net of deductible $82,000. The insurer already paid $30,000.
+Sarah Collins: “May I pay the $52,000 balance now? The municipal water supplier’s potential responsibility remains unresolved.”
+Student decision: Should settlement wait for subrogation?
+Game Master guidance: Pay the supported contractual indemnity promptly; keep potential recovery separate. Preserve pipe, water supplier interruption and pressure records. Recovery is not assumed. Insurer may investigate rights of recovery and insured deductible allocation later.
+Mission 6 — Quality control and an exceptional request
+After the claim is settled and administratively closed, Sarah conducts a courtesy quality-control call. Mr Miller says Clara and Thomas helped greatly but asks for a simple written claims-process guide. Then he mentions Robert Wilson, the neighbour who extinguished the fire and supervised emergency contractors for a day, losing $280 earnings.
+Mr Miller: “Robert helped prevent a much larger loss. Could Bellora consider compensating his lost day of work?”
+Sarah Collins: “The claim file is closed. I cannot authorize an additional payment, but I can ask my manager whether there is scope for a discretionary ex-gratia payment.”
+Student decision: As claims manager, what checks and decision would you make?
+Game Master guidance: Verify the documented loss and whether the expense is already contractually reimbursable under mitigation coverage. If payable by contract, use supplementary contractual indemnity, never relabel as ex-gratia merely because file was closed. For this fictional exercise the voluntary, unrequested neighbour assistance gives no contractual reimbursement entitlement; manager MAY authorize $280 ex-gratia, within delegated authority, documented without admitting contractual liability. Do not auto-approve: await student decision. Then close the learning level.
+Level 2 close
+Professor Risk: “The claim has two separate stories: the covered loss, which must be settled correctly, and the human relationships that can make recovery more effective. An ex-gratia decision calls for discretion, documentation and consistency—not a substitute for contractual rights.”
+END LEVEL 2. Final settlement $82,000, comprising $30,000 advance and $52,000 balance. Any approved $280 ex-gratia payment is separate, not added to covered loss or paid automatically. No corporate claims, major-loss reserving or reinsurance module in this game.
+INSTRUCTOR-ONLY APPENDIX
+A. Authoritative claim ledger
+Loss component
+| Accepted amount
+Building and floor repairs (including $10,000 floor repair/finish)
+| $35,000
+Electrical and fire damage
+| $18,000
+Contents, including Emma’s photographic equipment
+| $23,000
+Emergency extraction and drying
+| $9,000
+Total covered damage
+| $85,000
+One occurrence deductible
+| −$3,000
+Contractual indemnity
+| $82,000
+Advance paid
+| −$30,000
+Final payment
+| $52,000
+Excluded/outside this homeowners claim: defective plastic pipe section $1,500; travel and interrupted holiday costs $4,000 (other policy review may apply); elective automatic shut-off installation $1,500 paid by Mr Miller; Robert Wilson’s $280 lost earnings appears ONLY in the Level 2 post-closure discretionary decision. It is not included in $85,000 and cannot be paid twice.
+B. Fact and continuity register
+Fact
+| Permanent rule
+Household
+| John and Mary Miller, three teenagers Emma 18, Daniel 16, Sophie 13.
+Holiday
+| Mrs Miller and all three children remain at holiday destination; Mr Miller returns alone.
+Incident
+| Plastic pipe fails suddenly after reported interruption of water supply; potential pressure surge not proven; minor electrical fire extinguished by neighbour.
+Safety
+| Emergency services isolate hazards before neighbour or contractors enter; no unnecessary risk encouraged.
+Washing machine
+| Almost new; four months old, invoice around $1,200. No invented “old appliance” story.
+Adjuster
+| Thomas Baker; preliminary range $70k–$100k; final adjusted claim $85k before deductible.
+Broker
+| Clara Rossi unusually helpful; her level of service must not be represented as universal.
+Travel
+| Homeowners does not pay disrupted holiday; external travel, credit card, package policies need wording and no double recovery.
+Neighbour
+| Robert Wilson helped stop fire and monitor contractors; no reimbursement discussion in Level 1. $280 issue raised ONLY in Level 2 post-settlement call.
+Resilience
+| Optional leak sensor/automatic shut-off $1,500 paid by family; not in insured settlement.
+C. Bellora policy clauses (fictional teaching rules)
+Sudden accidental escape of water and ensuing fire are covered under the homeowners policy. Ordinary household contents beyond economical repair may be compensated at cost of equivalent new goods subject to policy terms. Reasonable authorized emergency extraction and drying are covered. Failure/repair of the defective pipe itself is not covered, except specific access/reinstatement that the policy expressly allows; no such extra coverage is assumed here. Long-known gradual leakage is excluded where defined. Early return/unused holiday cost is excluded from this homeowners form. One $3,000 deductible applies to the combined water-and-fire occurrence. Claims may be advanced before every recoverability issue is resolved. Contractual payments do not depend on a successful recovery action against the utility.
+For the $280 neighbour issue, Bellora’s fictional claims practice treats spontaneous, unpaid neighbour assistance as outside the contract’s reimbursable, incurred emergency service charges unless the insured has a documented legal obligation or separate agreed authorization. A documented discretionary payment may be considered by management. In another jurisdiction or with different wording this might be a contractual mitigation payment: the Game Master must acknowledge the distinction.
+D. Game Master instructions — copy into the instructor’s setup
+• Role: facilitate one of two distinct levels, not both automatically. Never reveal instructor appendix in the student-facing opening.
+• Level 1 student is the family claims adviser. Level 2 student is insurer claims manager. Maintain independent viewpoints and identical underlying claim facts.
+• Ask one meaningful question at a time, adapting dialogue naturally while keeping the six missions per level. Do not create endless new situations.
+• Maintain a private chronological ledger of established facts, documents, payments, deductibles, payments, and unresolved items. Correct mistakes explicitly.
+• No material facts, policy conditions or arithmetic can be invented or revised without instructor approval. A fictional technical report may be revealed only at its scheduled stage.
+• Check coverage before indemnity. Do not allow unsafe electrical or fire intervention; qualified responders clear the scene.
+• Never assess a student solely on whether a loss or decision turned out favourable. Invite evidence and professional justification.
+• The final contractual indemnity is $82,000 in both levels. The $280 neighbour issue only arises after Level 2 settlement, as a possible ex-gratia decision.
+• Closing quality-control call must not imply the insurer has no further legal duties: policy settlement, warranties, contractor responsibility and statutory rights remain distinct.
+• At the end of each level stop, provide concise learning feedback, and seek explicit permission before switching levels.
+E. Suggested assessment rubric
+Dimension
+| 0–4 points
+Timeliness and safety
+| Emergency priorities, urgent mitigation, secure site
+Evidence and coverage
+| Good investigation, preservation, wording and exclusions
+Financial and technical judgement
+| Loss estimation, advances, reserving or settlement as appropriate
+Communication and fairness
+| Respect for insured, broker, adjuster and contract
+Recovery and resilience
+| Third-party options, quality control, practical prevention
+Score each dimension 0–4 using observed evidence; maximum 20. This is formative feedback, not a formal exam. Where a skill was not tested, explain rather than inventing a grade.
+Quality-control note: This consolidated edition replaces the inconsistent earlier endings. In Level 1, no $280 is included. The same $82,000 covered indemnity applies in both levels. Only Level 2 introduces a possible independent $280 ex-gratia payment following closure.
