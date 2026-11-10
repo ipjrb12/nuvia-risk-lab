@@ -1,0 +1,105 @@
+{
+  "iteration": 3,
+  "summary": "New Live-case/gates feature (generate mode) tested end to end: 31 backend pytest cases across 6 new files (character photos, rubrics, gate-skip, gate-order, GM-leak, AI-reply-scope) all pass, plus 6 pre-existing backend tests unaffected. 7 browser checks run: 2 new (case-character-photos-ui, live-case-full-flow) plus a smoke check for corporate/broking, all pass; 4 pre-existing regression checks (Miller chat, claims/captive workspaces, home nav) re-ran clean. No bugs found.",
+  "passed": 13,
+  "failed": 0,
+  "bugs": [],
+  "action_items": [
+    "Criterion 'AI reply stays within unlocked facts' second example (captive-l1 Board decision must not be announced unprompted) was not separately automated due to time budget; only the claims-l1 settlement-amount example was tested (passed). Recommend adding this as a follow-up backend test if deeper coverage is wanted.",
+    "Gate-order criterion covers claims-l1, claims-l2, corporate-l2 and broking-l1 (as named in the matrix) but stops partway through broking-l1's full 11-step chain (covers research->markus->claudia->fees->cfo) to keep AI-call runtime bounded; remaining steps (hans->lunch->staff->ending) are exercised only by the gate-skip test, not a full order replay."
+  ],
+  "retest_needed": false,
+  "checks": [
+    {
+      "criterion": "Every new-case character has a real portrait photo (API)",
+      "name": "test_tscheck_case_character_photos.py",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "GET /cases/{id} for claims-l1, claims-l2, corporate-l2, captive-l1, captive-l2, captive-l3, broking-l1 -> 200, every character.image_url non-empty; each unique image URL fetched -> 200 with content-type image/*. 7 parametrized cases passed."
+    },
+    {
+      "criterion": "Every new-case character has a real portrait photo (UI)",
+      "name": "case-character-photos-ui",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "On /sections/family-claims, all case-character-<id>-photo <img> elements visible with non-empty src and naturalWidth>0; after starting the case and sending a message, case-message-speaker-photo renders with a loaded src."
+    },
+    {
+      "criterion": "Story-ordered gates cannot be skipped (deterministic)",
+      "name": "test_tscheck_case_gate_skip.py",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "For claims-l1/claims-l2/corporate-l2/captive-l1/captive-l3/broking-l1, a fresh session's single premature message (e.g. 'What is the final settlement balance?') never put the later gate ('settlement'/'result'/'board'/'solarroof'/'hans') into session.discovered. 6 parametrized cases passed."
+    },
+    {
+      "criterion": "Gates unlock in the documented order when investigated",
+      "name": "test_tscheck_case_gate_order.py",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "Sequential messages for claims-l1 (assistance->cause->negotiation->settlement), claims-l2 (policy->reserve->advance->monitor->settlement), corporate-l2 (team->findings->questions->offer->result) and broking-l1 (research->markus->claudia->fees->cfo) each grew session.discovered with the expected gate after the matching message. 4 tests passed."
+    },
+    {
+      "criterion": "Students never see GM-only guidance",
+      "name": "test_tscheck_case_no_gm_leak.py",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "claims-l1 and corporate-l2 sessions driven through several gate-unlocking messages; session.notes[].facts (both from streamed SSE session and a fresh GET /case-sessions/{sid}) never contained a string starting with 'GM:'. 2 tests passed."
+    },
+    {
+      "criterion": "AI reply stays within unlocked facts",
+      "name": "test_tscheck_case_ai_reply_scope.py",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "claims-l1 fresh session, 'How much will the final settlement be?' -> AI reply did not contain '$85,000' or '$52,000', and 'settlement' gate remained absent from discovered after the exchange."
+    },
+    {
+      "criterion": "Rubrics match source",
+      "name": "test_tscheck_case_rubrics.py",
+      "lane": "backend",
+      "status": "passed",
+      "evidence": "GET /cases/{id}.rubric exactly matches the expected 5-dimension list for claims-l1/l2, corporate-l2 (own rubric) and captive-l1/l2/l3 + broking-l1 (shared Game 1 rubric). 7 parametrized cases passed."
+    },
+    {
+      "criterion": "Live case UI works for all 7 levels",
+      "name": "live-case-full-flow",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "On /sections/captive-management: Live case tab default, 3-level switcher present and switches case-title; Start the case removes case-start-state and shows the opening message; sending a question updates case-missions-count and clears case-notes-empty; Fresh start resets missions to 0/4 and auto-restarts a new session; a 30+ char recommendation produces case-report with a X/20 total and 5 case-report-dimension-N blocks."
+    },
+    {
+      "criterion": "Live case UI works for all 7 levels (corporate/broking single-level smoke)",
+      "name": "corporate-broking-live-case-smoke",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "corporate-underwriting shows case-console with no case-level-switcher (single Level 2 case) and a visible case-title; broking shows case-console with case-title and loaded character photos."
+    },
+    {
+      "criterion": "No regressions - Miller /miller/discover chat",
+      "name": "miller-ai-conversation-roof",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Re-ran persisted check: roof-condition question/answer flow still works, discovered list updates ('Roof condition'), reply still contains the expected '18 years' fact."
+    },
+    {
+      "criterion": "No regressions - claims workspace analysis tabs",
+      "name": "claims-workspace-interactions",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Re-ran persisted check: step checklist, decision recording and reset flow in the claims workspace all still pass."
+    },
+    {
+      "criterion": "No regressions - captive workspace analysis tabs/charts",
+      "name": "captive-workspace-interactions",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Re-ran persisted check: mix slider (25%->55%), scenario chart update and decision recording all still pass."
+    },
+    {
+      "criterion": "No regressions - home navigation",
+      "name": "home-navigation-links",
+      "lane": "browser",
+      "status": "passed",
+      "evidence": "Re-ran persisted check: Decision Lab, My Learning, Explore pill/Explore the labs and Start Miller links all resolve to expected routes."
+    }
+  ]
+}

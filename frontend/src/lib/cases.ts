@@ -1,7 +1,7 @@
 import type { MillerMessage } from "@/lib/decisionLab";
 
 // Mirrors backend/models/cases.py
-export interface CaseCharacter { id: string; name: string; role: string }
+export interface CaseCharacter { id: string; name: string; role: string; image_url: string }
 export interface CaseMission { key: string; label: string }
 export interface CaseSummary { id: string; section: string; level: number; level_name: string; title: string }
 export interface CaseInfo extends CaseSummary {

@@ -10,6 +10,7 @@ class CaseCharacter(BaseModel):
     id: str
     name: str
     role: str
+    image_url: str = ""
 
 
 class CaseMission(BaseModel):

@@ -3,7 +3,7 @@ from typing import AsyncIterator
 from fastapi import APIRouter, HTTPException
 from fastapi.responses import StreamingResponse
 
-from cases_data import CASES
+from cases_data import CASES, PHOTOS
 from lib.db import db
 from lib.llm import assess, friendly_error, stream_reply
 from models.cases import CaseCharacter, CaseInfo, CaseMessageCreate, CaseMission, CaseSession, CaseStreamEvent, CaseSummary, RevealedNote
@@ -26,7 +26,7 @@ def _summary(case_id: str, c: dict) -> CaseSummary:
 def _info(case_id: str, c: dict) -> CaseInfo:
     return CaseInfo(
         **_summary(case_id, c).model_dump(), student_role=c["student_role"], intro=c["intro"],
-        characters=[CaseCharacter(**x) for x in c["characters"]], opening_facts=c["opening_facts"], profile=c["profile"],
+        characters=[CaseCharacter(**x, image_url=PHOTOS.get(x["id"], "")) for x in c["characters"]], opening_facts=c["opening_facts"], profile=c["profile"],
         missions=[CaseMission(key=g["key"], label=g["label"]) for g in c["gates"]], rubric=c["rubric"],
     )
 
