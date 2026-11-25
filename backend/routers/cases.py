@@ -174,4 +174,6 @@ async def assess_session(session_id: str, input: AssessmentRequest) -> Assessmen
     session.recommendation_submitted = True
     session.status = "complete"
     await _save(session)
-    return AssessmentReport(dimensions=dims, total=sum(d.score for d in dims), strengths=result["strengths"], opportunities=result["opportunities"], learning_points=result["learning_points"], recommendation=input.recommendation)
+    ns, no = case.get("debrief_counts", [3, 2])
+    learning = case.get("fixed_learning_points") or result["learning_points"]
+    return AssessmentReport(dimensions=dims, total=sum(d.score for d in dims), strengths=result["strengths"][:ns], opportunities=result["opportunities"][:no], learning_points=learning, recommendation=input.recommendation)

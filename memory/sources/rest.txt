@@ -1,0 +1,115 @@
+NUVIA DECISION LAB
+THE RESTAURANT OWNER  |  Prevention or Insurance?
+Implementation brief for Ipshita  •  Beginner-friendly interactive simulation  •  Fictional Swiss restaurant
+1. Educational objective
+A young learner acts as an adviser to Sofia, owner of La Pergola. The purpose is not to teach policy jargon or reward the longest list of hazards. The student learns to ask useful questions, distinguish prevention from insurance, weigh costs and consequences, and understand resilience. A thoughtful short answer can be better than an exhaustive inventory.
+2. Student-facing experience: only three stages
+Stage
+| What the student sees
+| Decision to make
+1 · Discover
+| Visit La Pergola; converse freely with Sofia, safety specialist Thomas, chef Luca, accountant Emma and broker Clara. Information appears only when requested.
+| Which risks deserve attention? What is still unknown?
+2 · Choose
+| Sofia has CHF 35,000 available within CHF 80,000 cash. Thomas, Emma and Clara provide short summaries when requested.
+| What should be prevented, insured, retained or postponed?
+3 · Respond
+| One plausible unexpected event unfolds; its effects reflect prior choices without unfairly targeting the student’s omissions.
+| How to protect people, keep the business going and recover?
+Suggested session: 15–25 minutes for a beginner. Permit longer open exploration. No mandatory sequence of questions and no multiple-choice-only navigation.
+3. Opening scene (sample dialogue)
+Sofia: “My restaurant is doing well, but everybody wants me to spend money. The chef wants a refrigerator, my broker proposes insurance, and our safety specialist has recommendations. I can use CHF 35,000, but not for everything. Where would you begin?”
+The student may inspect the premises, dine with Thomas, ask about neighbors, request financial data, consult a broker or propose an original idea. The AI follows the chosen approach; it does not move to the next stage without the student’s agreement.
+4. Core cast
+Role
+| Function and voice
+Sofia · owner
+| Warm, proud of the business; decisive but financially cautious; open to persuasion.
+Thomas · safety adviser
+| Independent, technically careful; checks facts, separates urgent from optional actions; does not sell equipment.
+Luca · chef
+| Knows operations, food storage and equipment; occasionally resists change but can adapt.
+Emma · accountant
+| Explains cash, ongoing expenses and continuity; may evolve into Sofia’s deputy.
+Clara · broker
+| Explains cover, deductibles, exclusions, limitations and claims experience; does not simply upsell.
+Marco · head waiter
+| Knows service, customer relationships, closing routines and the restaurant floor.
+5. Hidden case file: facts available if relevant
+Do not give the student this section at the outset. It is a consistent source of facts and optional story branches for the Game Master.
+Area
+| Underlying facts or optional discoveries
+Business
+| 45 indoor and 25 terrace seats; eight staff including Sofia; Swiss mixed residential/commercial neighborhood; restaurant rents ground floor.
+Finances
+| CHF 1.2m turnover; CHF 90k operating profit; CHF 80k available cash including CHF 35k improvement budget. Illustrative annual expenses: food CHF 360k, staff CHF 480k, rent/other CHF 270k.
+Building
+| Eight apartments above, including one partly used as an office. Kitchen extraction crosses building areas; documentation and duct cleaning need review.
+Neighbors
+| Adjacent bakery with ovens, courtyard pallets and outstanding fire separation recommendation; adjoining construction site brings noise, dust and delivery obstruction.
+Daily operations
+| Occasional near collision at kitchen doorway; emergency escape routes partly obstructed; closing routines informal; cleaning contractor has early-morning key access.
+Other risks
+| Possible hillside surface-water runoff; sign bracket over pavement requires inspection; customer medical emergency procedures and first aid need attention.
+Equipment
+| 14-year-old 900 L refrigerator recently repaired; proposed replacement CHF 9k. Better inventory/deliveries may allow shutdown as backup only, after safe trial.
+People
+| Sofia is a key person. Luca, Marco and Emma also have specialized knowledge; deputies, documentation and training are incomplete.
+6. Current insurance: simplified starting position
+Cover
+| Indicative limit
+| Annual premium
+Property / contents
+| CHF 350,000
+| CHF 2,400
+Business interruption
+| CHF 400,000 / 12 months
+| CHF 1,800
+General & product liability
+| CHF 5 million
+| CHF 1,600
+Burglary / theft
+| CHF 50,000
+| CHF 650
+Machinery / refrigerated goods
+| CHF 30,000
+| CHF 750
+Cyber
+| CHF 100,000
+| CHF 600
+TOTAL
+| —
+| CHF 7,800
+Sample terms: CHF 2,000 ordinary property deductible; business interruption normally has a 48-hour waiting period and requires insured physical damage; machinery breakdown excludes some wear-and-tear failures. Natural perils can have different terms. These are simplified teaching examples, not verified market quotes. The broker must compare insured gross profit with turnover and examine exclusions, conditions, indemnity period and key-person needs. Employee compulsory covers are outside the table.
+7. Prevention findings: possible, not mandatory, choices
+Illustrative contractor estimates: extraction cleaning/corrections CHF 4,500; kitchen-door vision panel CHF 1,800 subject to any fire rating; exit lighting/hardware CHF 2,500; fire/first-aid training CHF 1,200. Total CHF 10,000, before allocation of landlord responsibilities. Immediate no/low-cost steps include clearing exits, written closing checklists, relocating bakery pallets, and cooperating with developer on noise/dust. Outstanding investigations include drainage, façade sign, duct fire separation and refrigerator suitability.
+The student need not discover or purchase all measures. Some actions are obligatory safety corrections, not trade-offs to ignore; some require consent of building owner or expert confirmation. A proposed equipment purchase is not automatically superior to changing operations.
+8. The “Crocodile Clause A”: optional light-hearted reveal
+If the learner asks about continuity of people, a character asks: “What if a crocodile bites Sofia in the leg and she cannot work for two weeks?” This is a metaphor for sudden absence, not a literal animal event. Follow-up: who can run the restaurant if Sofia, Luca, Emma or Marco is absent? Possible answers include delegation, cross-training, documented procedures, emergency permissions and selective outsourcing of bookkeeping so Emma has capacity to support management. Do not force this branch on every beginner.
+9. Example incidents for Stage 3 (choose one appropriately)
+Kitchen fire: immediate life safety, repairs, temporary closure; investigate response, property and interruption terms, staff and customer communications.
+Refrigeration failure: safe disposal / spoilage, alternate cold storage, supplier arrangements; evaluate whether the old unit was safely retired.
+Water from an upstairs apartment or heavy surface runoff: protect people and property, clarify responsibility, clean-up time, continued service options.
+Sofia unavailable for two weeks: key-person continuity test, delegation to Emma/Luca/Marco, customer-facing decisions.
+Do not rig the event to punish a choice. The student may invent solutions such as temporary shared kitchens, catering, renting premises, cooperating with neighboring businesses or keeping customers engaged. Evaluate feasibility, cash, people, permissions and insurance together.
+10. Game Master behavior and assessment
+One character responds at a time unless a natural meeting requires others. Reveal only facts the student requests or that the scene makes obvious.
+Offer useful uncertainty (“I do not know; Thomas must check”) rather than fabricated definitive technical or legal conclusions.
+Follow original ideas: inviting the developer to lunch, asking the bakery about fire protection, or using a refrigerator as a disconnected standby are valid branches.
+Keep professional boundaries: student advises; specialists inspect, broker analyzes insurance, owner authorizes expenditure.
+When appropriate, gently compare financial loss, human safety, reputation and interruption rather than focusing only on premium cost.
+Avoid long lectures, repetitive praise and continual forced either/or choices. Pause after a relevant response and let the student lead.
+Light-touch rubric (0–2 each): curiosity and quality of questions; understanding of risk seriousness; justified priorities under limited cash; coherent distinction between prevention, insurance and resilience; adaptability when new information arrives. Do not score by the number of risks spotted. Provide two strengths and one thoughtful follow-up at the end.
+11. Prototype scope and acceptance tests for Ipshita
+Build Stage 1 first. Keep structured case facts separate from the LLM character prompts and progress state. The engine should track facts revealed, choices proposed, stage, budget commitments, unresolved questions and major relationships; the LLM should supply natural conversations, not invent contradictory financials or enforce game progression alone.
+Student opens by requesting lunch with Thomas rather than choosing a suggested menu: game accommodates it.
+Student asks if Thomas receives safety-equipment commissions: Thomas discloses independent fee model, not a sales pitch.
+Student refuses to manage operations: Thomas does the inspection and returns a concise report.
+Student challenges new fridge: Luca offers a food-safe trial and recognizes limits of an old standby unit.
+Student proposes crocodile/key-person scenario: support delegation and team continuity, not only Sofia.
+Student requests full policy wording: broker provides consistent details, admits exclusions and explains BI as distinct from turnover.
+Student invents a reasonable solution: no automatic rejection for being outside predefined options.
+Student chooses to stop exploring and decide: the game proceeds without demanding every hidden clue.
+12. Final educational message
+“The best protection is rarely prevention OR insurance. It is a reasoned combination of sound operations, practical precautions, adequate financial protection and the ability to continue when something unexpected happens.”
+Development note: All names, amounts, premiums and case events are fictional educational assumptions. Local safety, food hygiene, construction and insurance details should not be presented as real compliance advice.

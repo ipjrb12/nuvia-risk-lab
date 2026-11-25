@@ -9,6 +9,7 @@ const GROUPS = [
   { id: "A", title: "A. Professional Courses", copy: "Insurance practice — underwriting, claims, captives and broking." },
   { id: "B", title: "B. Leadership & Governance", copy: "Boardroom, underwriting appetite and investment committee decisions." },
   { id: "C", title: "C. Career Decisions", copy: "Personal choices under uncertainty." },
+  { id: "D", title: "D. Business Cases", copy: "Small-business risk, prevention and continuity." },
 ];
 
 const fetchSections = () => apiGet<SectionInfo[]>("/sections");
@@ -35,7 +36,7 @@ export default function Home() {
               </div>
             </div>
             <div data-testid="home-hero-visual" className="relative self-end rounded-[1.6rem] border border-white/20 bg-[#08213a]/55 p-5 shadow-2xl shadow-black/30 backdrop-blur-xl lg:ml-auto lg:w-[420px]">
-              <div className="mb-3 flex items-center justify-between"><p data-testid="home-hero-callout-copy" className="text-xs font-bold uppercase tracking-[0.18em] text-[#65e6e8]">Eleven labs · three pathways</p><Compass data-testid="home-hero-compass-icon" className="text-[#e6b84a]" size={22} /></div>
+              <div className="mb-3 flex items-center justify-between"><p data-testid="home-hero-callout-copy" className="text-xs font-bold uppercase tracking-[0.18em] text-[#65e6e8]">Thirteen labs · four pathways</p><Compass data-testid="home-hero-compass-icon" className="text-[#e6b84a]" size={22} /></div>
               <div data-testid="home-hero-quick-links" className="grid gap-1.5">{GROUPS.map((g) => <a key={g.id} href={`#group-${g.id}`} data-testid={`home-quick-link-group-${g.id.toLowerCase()}`} className="group flex items-center gap-3 rounded-xl px-3 py-3 transition-colors duration-200 hover:bg-white/10"><span className="grid h-7 w-7 place-items-center rounded-lg bg-[#e6b84a]/15 font-mono text-xs font-bold text-[#e6b84a]">{g.id}</span><span className="flex-1"><span className="block text-sm font-semibold text-white/90">{g.title.slice(3)}</span><span className="block text-[11px] text-white/55">{sections.filter((x) => x.group === g.id).length} labs</span></span><ArrowRight size={15} className="text-[#65e6e8] transition-transform duration-200 group-hover:translate-x-1" /></a>)}</div>
             </div>
           </div>
@@ -44,7 +45,7 @@ export default function Home() {
 
         <section id="modules" data-testid="decision-labs-section" className="relative overflow-hidden"><img data-testid="decision-labs-bg-image" src="https://static.prod-images.emergentagent.com/jobs/22908908-6bba-4480-8447-44176f0b6e4e/images/be24b7709764a2cd3331312627b12e88f8a00dc65d16261de39a12a32fa20c3a.jpeg" alt="" className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-[0.09]" /><div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#f5f8fa] via-[#f5f8fa]/70 to-[#f5f8fa]" /><div className="relative mx-auto max-w-[1480px] px-5 py-20 sm:px-8 lg:px-12">
           <div data-testid="decision-labs-intro" className="mb-10 flex flex-col justify-between gap-5 md:flex-row md:items-end">
-            <div><div data-testid="decision-labs-eyebrow" className="text-xs font-bold uppercase tracking-[0.22em] text-[#0d96a7]">Eleven learning environments</div><h2 data-testid="decision-labs-title" className="mt-3 max-w-2xl font-heading text-4xl font-semibold tracking-[-0.04em] text-[#0b2846] sm:text-5xl">Choose your lens.<br /><span className="text-[#0d96a7]">Follow the question.</span></h2></div>
+            <div><div data-testid="decision-labs-eyebrow" className="text-xs font-bold uppercase tracking-[0.22em] text-[#0d96a7]">Thirteen learning environments</div><h2 data-testid="decision-labs-title" className="mt-3 max-w-2xl font-heading text-4xl font-semibold tracking-[-0.04em] text-[#0b2846] sm:text-5xl">Choose your lens.<br /><span className="text-[#0d96a7]">Follow the question.</span></h2></div>
             <p data-testid="decision-labs-description" className="max-w-md text-sm leading-7 text-[#4a647b]">Each lab gives you a different way to think: conversation, investigation, analysis, strategy, or market comparison.</p>
           </div>
           <div data-testid="decision-labs-grid" className="space-y-14">{GROUPS.map((g) => <div key={g.id} id={`group-${g.id}`} data-testid={`lab-group-${g.id.toLowerCase()}`} className="scroll-mt-24"><div className="mb-5 flex flex-wrap items-end justify-between gap-3 border-b border-[#d8e5eb] pb-3"><h3 data-testid={`lab-group-${g.id.toLowerCase()}-title`} className="font-heading text-xl font-semibold uppercase tracking-[0.08em] text-[#0b2846]">{g.title}</h3><p className="text-sm text-[#587084]">{g.copy}</p></div><div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-5">{sections.filter((x) => x.group === g.id).map((section) => { const index = sections.indexOf(section); return <Link to={`/sections/${section.slug}`} key={section.slug} data-testid={`section-card-${section.slug}`} className={`group relative min-h-[340px] overflow-hidden rounded-[1.45rem] border border-[#d8e5eb] bg-[#0b2846] shadow-[0_18px_45px_rgba(11,40,70,0.10)] transition-transform duration-300 hover:-translate-y-1 ${""}`}>

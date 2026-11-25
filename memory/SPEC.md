@@ -43,3 +43,6 @@ No authentication or roles are implemented for this educational prototype.
 - Cases in `backend/cases_data2.py` (merged into CASES in routers/cases.py): ined (11 unit gates, assessment_mode "certificate" → static Unit 12 checklist, no LLM, no score), ic-a / ic-b / ic-c (shared Bellora cast Anna/Emma/Marco/Sarah/Daniel, ids ic_*), career. IC & career use assessment_mode "debrief" (AI feedback per brief's dimensions; scores hidden in UI). Deterministic numbers precomputed in code: EQUITY_TABLE (Game A 30% shock), BOND_PRICES (Game C two-year bond).
 - 07 Appetite of Insurer: NO source document → landing page only; CaseConsole shows "Live case not yet configured" (no invented data).
 - Non-A sections render a generic "lab-shell" wrapping CaseConsole (no separate analysis tabs).
+
+## D. Business Cases (12–13, added)
+- Sections restaurant-owner (12) and restaurant-cyber (13), group "D". Cases `restaurant` (12 gates: 10 discover areas + Stage 2 Choose [requires business] + Stage 3 Respond [requires choose]) and `restaurant-cyber` (5 stages; lunch/customers/ransom require hotline; resilience requires ransom). Both debrief mode with `debrief_counts` [2 strengths, 1 improvement] and `fixed_learning_points` from the briefs. Sources: /app/memory/sources/rest.txt, cyber.txt. Clara reuses clara_rossi portrait; Sofia/Emma shared ids rest_sofia/rest_emma across both.

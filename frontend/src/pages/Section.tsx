@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, Briefcase, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, LineChart, MessageCircle, Network, Scale, SlidersHorizontal, Target, Users } from "lucide-react";
+import { ArrowLeft, ArrowRight, Briefcase, ChefHat, ShieldAlert, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, LineChart, MessageCircle, Network, Scale, SlidersHorizontal, Target, Users } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { apiGet } from "@/lib/api";
 import BrandHeader from "@/components/BrandHeader";
@@ -9,7 +9,7 @@ import { BrokingWorkspace, CaptiveWorkspace, ClaimsWorkspace, CorporateWorkspace
 import CaseConsole from "@/components/CaseConsole";
 import { fallbackSections, type SectionInfo } from "@/lib/decisionLab";
 
-const ICONS = { conversation: MessageCircle, investigation: FileSearch, analytical: SlidersHorizontal, strategy: Network, comparison: GitCompareArrows, board: Users, negotiation: Scale, committee: LineChart, career: Briefcase };
+const ICONS = { conversation: MessageCircle, investigation: FileSearch, analytical: SlidersHorizontal, strategy: Network, comparison: GitCompareArrows, board: Users, negotiation: Scale, committee: LineChart, career: Briefcase, business: ChefHat, cyber: ShieldAlert };
 
 const OBJECTIVES: Record<string, string[]> = {
   "family-underwriting": ["Identify and analyse household risks", "Evaluate prevention and retention options", "Compare insurance terms and coverage", "Make and justify a recommendation"],
@@ -22,6 +22,8 @@ const OBJECTIVES: Record<string, string[]> = {
   "ic-catastrophe": ["Separate gross loss, net loss and liquidity", "Plan claims payments and their timing", "Use reinsurance recoveries and credit facilities", "Keep the insurer able to pay claims when it matters"],
   "ic-interest-rates": ["Separate market valuation from cash income", "Understand duration, maturities and coupons", "Distinguish interest-rate, credit and liquidity risk", "Start from liabilities, not market headlines"],
   "career-decision": ["Examine strategy, financial strength and culture", "Weigh family considerations and personal priorities", "Test key assumptions before committing", "Decide what to ask, negotiate or walk away from"],
+  "restaurant-owner": ["Spot overlooked property, liability and people risks", "Distinguish prevention, insurance and resilience", "Set justified priorities with a limited budget", "Keep the restaurant operating after a setback"],
+  "restaurant-cyber": ["Prioritise the first critical steps in an incident", "Use the insurer's specialist assistance", "Communicate with customers accurately and calmly", "Keep essential services running safely"],
   broking: ["Understand the client's needs and risk profile", "Compare insurer options and terms", "Negotiate terms, coverage and price", "Recommend and justify the placement"],
 };
 
