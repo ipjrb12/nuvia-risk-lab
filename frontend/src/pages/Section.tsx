@@ -1,20 +1,27 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, MessageCircle, Network, SlidersHorizontal, Target } from "lucide-react";
+import { ArrowLeft, ArrowRight, Briefcase, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, LineChart, MessageCircle, Network, Scale, SlidersHorizontal, Target, Users } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { apiGet } from "@/lib/api";
 import BrandHeader from "@/components/BrandHeader";
 import { Badge } from "@/components/ui/badge";
 import { BrokingWorkspace, CaptiveWorkspace, ClaimsWorkspace, CorporateWorkspace } from "@/components/Workspaces";
+import CaseConsole from "@/components/CaseConsole";
 import { fallbackSections, type SectionInfo } from "@/lib/decisionLab";
 
-const ICONS = { conversation: MessageCircle, investigation: FileSearch, analytical: SlidersHorizontal, strategy: Network, comparison: GitCompareArrows };
+const ICONS = { conversation: MessageCircle, investigation: FileSearch, analytical: SlidersHorizontal, strategy: Network, comparison: GitCompareArrows, board: Users, negotiation: Scale, committee: LineChart, career: Briefcase };
 
 const OBJECTIVES: Record<string, string[]> = {
   "family-underwriting": ["Identify and analyse household risks", "Evaluate prevention and retention options", "Compare insurance terms and coverage", "Make and justify a recommendation"],
   "family-claims": ["Understand the claim and its circumstances", "Assess policy coverage and exclusions", "Evaluate the loss and supporting evidence", "Decide on settlement and next steps"],
   "corporate-underwriting": ["Understand the business and its operations", "Identify and assess key risks", "Evaluate risk improvements and controls", "Decide on underwriting terms and conditions"],
   "captive-management": ["Assess the organisation's risk profile", "Evaluate the captive option and structure", "Analyse capital, financing and cost", "Recommend a captive strategy and conditions"],
+  ined: ["Understand how a captive creates value for its shareholder", "Ask relevant questions and challenge proposals constructively", "Distinguish board oversight from operational management", "Recognise when specialist advice is needed"],
+  "insurer-appetite": ["Examine underwriting appetite, capacity and pricing", "Weigh prevention, coinsurance and reinsurance", "Balance a broker's expectations with insurer discipline", "Defend what terms the insurer can responsibly offer"],
+  "ic-market-fall": ["Understand equity volatility and investment policy", "Assess concentration, liquidity and solvency", "Separate market losses from permanent impairment", "Defend a coherent response rather than guess the market"],
+  "ic-catastrophe": ["Separate gross loss, net loss and liquidity", "Plan claims payments and their timing", "Use reinsurance recoveries and credit facilities", "Keep the insurer able to pay claims when it matters"],
+  "ic-interest-rates": ["Separate market valuation from cash income", "Understand duration, maturities and coupons", "Distinguish interest-rate, credit and liquidity risk", "Start from liabilities, not market headlines"],
+  "career-decision": ["Examine strategy, financial strength and culture", "Weigh family considerations and personal priorities", "Test key assumptions before committing", "Decide what to ask, negotiate or walk away from"],
   broking: ["Understand the client's needs and risk profile", "Compare insurer options and terms", "Negotiate terms, coverage and price", "Recommend and justify the placement"],
 };
 
@@ -67,6 +74,7 @@ export default function Section() {
         {section.slug === "corporate-underwriting" && <CorporateWorkspace image={section.image_url} />}
         {section.slug === "captive-management" && <CaptiveWorkspace />}
         {section.slug === "broking" && <BrokingWorkspace />}
+        {section.group !== "A" && <div data-testid="lab-shell" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]"><div className="flex items-center gap-3 bg-[#0b2846] px-5 py-4 text-white sm:px-7"><Icon size={18} className="text-[#65e6e8]" /><span data-testid="lab-shell-title" className="font-heading font-semibold">{section.title} — Live simulation</span></div><div className="p-4 sm:p-7"><CaseConsole section={section.slug} /></div></div>}
 
         {family && <div data-testid="workspace-preview-shell" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]">
           <div className="flex flex-wrap items-center justify-between gap-4 bg-[#0b2846] px-5 py-4 text-white sm:px-7"><div className="flex items-center gap-3"><Icon size={18} className="text-[#65e6e8]" /><span data-testid="workspace-preview-topbar-title" className="font-heading font-semibold">How Level 1 works</span></div><Link to="/miller/discover" data-testid="workspace-enter-level-link" className="rounded-full bg-[#15c5d5] px-3.5 py-1.5 text-xs font-bold text-[#08213a] hover:bg-[#65e6e8]">Enter Level 1</Link></div>

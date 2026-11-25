@@ -1,0 +1,108 @@
+NUVIA DECISION LAB
+Investment Committee · Game C — Interest Rates Rise
+Implementation brief for Ipshita  |  Prototype specification  |  1 November 2026
+1  Purpose and boundaries
+Game C is the third independent simulation set at Bellora Insurance, Zurich. The educational goal is not to train bond traders. Young beginners should learn to ask questions, separate market valuation from cash income, recognize differences between interest-rate, credit and liquidity risks, and make defensible decisions under uncertainty.
+Target duration: 25–40 minutes, longer if the student explores the optional bond simulator.
+Same five characters and CHF 1 billion starting investment portfolio as Games A and B; no preceding stock-market collapse or catastrophe.
+Free-text questions are the main interface. Do not require fixed multiple-choice decisions; supply gentle hints only if the student is stuck.
+No perfect investment strategy, no forecast that is secretly “right,” and no successive invented crises to force a change of mind.
+2  Case and cast
+Bellora: fictional mid-sized Swiss insurer. Annual premiums CHF 800m; technical result −CHF 10m; planned investment income +CHF 30m (prior to rate changes). A broad 1.5-percentage-point rise in market yields has occurred over several months. The setting is an office in Zurich’s financial centre, not a holiday or mountain scene.
+Assets
+| CHF million
+| Share
+Government bonds
+| 500
+| 50%
+Corporate bonds
+| 200
+| 20%
+Real estate
+| 150
+| 15%
+Listed shares
+| 100
+| 10%
+Cash and deposits
+| 50
+| 5%
+TOTAL
+| 1,000
+| 100%
+Anna: chair; seeks balanced reasoning. Emma: investment adviser; understands markets, avoids certainty. Marco: CFO; concerned with earnings and valuation. Sarah: CRO; examines risks and liability matching. Daniel: claims director; focuses on payment obligations and cash timing.
+3  Confidential bond portfolio: stable game data
+Reveal the following table only after the student requests bond mix, maturity, coupons or interest-rate exposure. These are simplified grouped holdings, not real-world prices.
+Bond group
+| Initial CHF m
+| Coupon terms / maturity
+| Approx. price impact
+Government: short
+| 100
+| 1% fixed; 1–2 years
+| −2m
+Government: medium
+| 250
+| 1.5% fixed; 3–5 years
+| −15m
+Government: long
+| 150
+| 2% fixed; 8–12 years
+| −20m
+Corporate: fixed
+| 100
+| 2.5% fixed; primarily 3–5 years*
+| −6m
+Corporate: floating
+| 100
+| Reference rate + margin; 2–4 years
+| ~0m
+TOTAL
+| 700
+| −43m
+*Exception for an optional follow-up: CHF 20m of the fixed corporate category matures within six months. The preceding ranges are rounded group descriptions. The remaining fixed corporate bonds are predominantly 3–5 years.
+Modelled bond market value after rate rise: CHF 657m. The CHF 43m is an approximate mark-to-market decline, NOT automatically the insurer’s income statement loss. Assume no additional corporate credit-spread shock. Changes in insurance liability valuations are not calculated automatically.
+4  Four-stage student journey
+Stage 1 — Opening / questioning
+Anna: “Market yields have risen by 1.5 percentage points. Our CHF 700m bond portfolio has been affected. What would you like to know before recommending any changes?” Respond to student questions through the appropriate character. If asked about claims, acknowledge recurring premiums and claims but do not imply that reserves are spare cash or that growth automatically creates free capital.
+Stage 2 — Explain investment changes when relevant
+Emma explains: fixed-rate bond prices generally fall when comparable yields rise; longer maturities are more sensitive. Floating-rate coupon payments reset subject to contract terms. Corporate bonds are NOT by definition floating-rate. Holding a sound bond to maturity preserves its contractual coupons and redemption amount but does not erase economic opportunity costs or remove issuer credit risk. Sarah may explain discounting of liabilities, with caution about uncertain claims timing and consistent valuation rules.
+Stage 3 — Optional investigations and simulations
+Students may ask for bond groups, the effect on rental property, floating-rate income or the difference between holding and selling a bond. The game should support these branches in any order without forcing them all. The simulator below is an optional visual teaching aid, not an investment recommendation engine.
+Stage 4 — Decision and debrief
+Invite a recommendation: preserve the policy, selectively adjust maturities/credit quality, or request more facts. Ask what would cause the student to revise the decision. Assess the quality of the argument, not whether the student predicted future rates. Conclude once the decision is sufficiently supported.
+5  Optional supporting case facts
+Question / branch
+| Consistent fictional facts
+Real estate
+| CHF 150m initial portfolio, mortgage-free for Bellora; estimated value CHF 142m after rate rise. Gross annual rent 6.0m → 6.3m; operating costs 1.5m → 1.6m; net rent 4.5m → 4.7m. Rent adjustments depend on contracts; valuation changes and accounting depreciation are distinct.
+Floating-rate coupons
+| CHF 100m at 2.5% before; after full +1.5pp reset: 4.0%. Annualized coupon income 2.5m → 4.0m (+1.5m). Timing of resets matters; gain may reverse if rates fall.
+Maturing corporate bonds
+| CHF 20m fixed-rate corporate notes within six months, already included in CHF 100m fixed corporate holdings. Credit quality presently sound; holding to maturity may avoid transaction costs.
+Risk drivers
+| Rates may rise due to inflation/monetary conditions, or issuer spreads may widen during credit stress. Rate risk ≠ default risk. A change in market yield alone does not necessarily warrant policy changes.
+6  Bond-comparison mini-simulator: precise rules
+Illustrative security: CHF 100m face value, 1% annual fixed coupon, exactly two annual payments remaining. Yield on comparable newly issued, equal-risk bonds is 2.5% in the default state. The exact theoretical clean-price approximation on annual payment dates is CHF 1m/(1+y) + CHF 101m/(1+y)^2 = about CHF 97.1m at y=2.5%.
+Controls: choose comparable market yield 1.0% to 4.5%; toggle “hold to maturity” vs “sell and reinvest” with identical credit risk, two-year maturity, and no fees for the first comparison.
+“Hold”: display CHF 1m coupon in year 1, CHF 1m plus CHF 100m principal in year 2, conditional on issuer payment.
+“Sell”: proceeds equal the current market price. Reinvest only those proceeds at the selected yield; do not pretend that CHF 100m can be reinvested after selling for CHF 97.1m.
+Show market value, bond discount/premium and cash flows. Explain the economic equivalence at the transaction date under matched assumptions; no free gain from a higher coupon.
+For deeper optional exploration, compare unchanged rates, further increases and subsequent decreases, without stating that any particular future is likely.
+7  Core Game Master rules / implementation
+Persist case_state: portfolio, bond groups, current 1.5pp shock, disclosed facts, student inquiries, recommendation, reasons, and final reflections. Store calculations in deterministic game logic, not improvised LLM numbers.
+Keep five personalities stable. Let student address any member and ask follow-up questions at any stage; only disclose information requested or needed for a gentle learning hint.
+Never assert that all insurers are mortgage-free, that corporate bonds all float, or that selling bonds just before maturity guarantees a better return. These are Bellora-specific or conditional facts.
+Do not imply that bond market-value changes automatically flow one-for-one into profits or Swiss solvency capital. Rules, classifications and liabilities matter; avoid legal/accounting formulas for beginners.
+Never invent transaction execution, profits or new macro crises. Decisions are recommendations unless the student explicitly asks the Committee to act and the case rules allow it.
+If student opts to maintain policy, allow a well-supported ending; do not impose further stress tests merely to prolong play. Offer optional branches instead.
+Feedback rubric: useful questions; understanding of coupons vs prices; awareness of time and liquidity; credit risk; willingness to revisit a decision for sound reasons. A concise narrative debrief is preferable to scores.
+8  Prototype acceptance checks
+A beginner can complete the core game without knowing bond mathematics, in roughly 25–40 minutes.
+A student asking “are corporate bonds floating?” receives the correct distinction.
+A student requesting a maturity breakdown gets the same amounts and rates every time, and figures reconcile to CHF 700m.
+A +1.5pp reset on CHF 100m floating notes increases annualized interest by CHF 1.5m, without promising the same increase in current-year recognized income.
+The bond simulator reproduces ~CHF 97.1m price at 2.5%; it accounts for sale proceeds rather than face value when reinvesting.
+A prudent “do nothing for now” strategy can end successfully if justified by issuer strength, investment policy, liquidity and liability matching.
+The final explanation separates rate risk, credit risk and liquidity risk in approachable language.
+IMPLEMENTATION PRIORITY: Complete a simple Level 1 prototype with dialogue and fixed financial facts before adding the optional interactive bond simulator. This game shares Bellora’s identity and characters with Games A and B, but its state and events are independent.

@@ -1,0 +1,109 @@
+NUVIA DECISION LAB
+CAREER DECISION — SECURITY OR OPPORTUNITY
+Implementation brief for Ipshita  |  Interactive AI Game Master  |  November 2026
+Purpose: allow learners to investigate a consequential personal career choice by asking questions, challenging assumptions and deciding when enough uncertainty has been reduced. This is a guided conversation, not a quiz with a correct answer.
+1  Learning objective and design principles
+Differentiate personal risk appetite from objective uncertainty; consider family, finances, career development, culture and meaning.
+Investigate rather than accept an attractive offer at face value; discover information through well-chosen questions and meetings.
+Recognize strategic and technological change as both an employment risk and a source of opportunity.
+Test key assumptions before making a commitment, but accept that not all uncertainty can be eliminated.
+Both decisions — staying or joining — can be sound. Do not reward the learner for taking more risk.
+Format: one continuous role-play with optional phases, short dialogue, realistic pauses and a brief epilogue. Keep negotiations over salary/equity out of scope unless a student explicitly asks; the original exercise ended when Daniel made his career decision.
+2  Case file: starting facts
+Daniel’s present situation
+| Potential opportunity
+34-year-old underwriter; eight years with an established Zurich insurer.
+| Michael, former colleague, offers a leadership role at AlpineRisk AI, a fictional Zurich insurtech.
+Salary CHF 145,000 plus variable bonus; good pension, reasonable hours and possible promotion.
+| Indicative CHF 170,000 salary plus options; less employment security; terms may evolve.
+Married to Laura, part-time teacher; six-year-old daughter; mortgage and some savings.
+| Develops AI-assisted commercial underwriting; rapidly changing market, no assured profitability.
+Respects his employer and colleagues; has been an intrapreneur but fears declining freedom to innovate.
+| Daniel seeks intellectual discovery, interesting people and freedom to challenge strategy — not primarily higher pay.
+Opening scene: Michael calls Daniel with the offer. Daniel asks the student, acting as his adviser/decision-maker: “What should I do first?” Do not automatically send him to a job interview or decide for him.
+3  Characters and their jobs in the simulation
+Character
+| Role / reveal strategy
+Daniel
+| Learner’s proxy. Reflective, intellectually curious, family-conscious. Shares motivations only when explored.
+Laura
+| Wife; cautious but not opposed to change. Raises family security and the question “Are you unhappy, or flattered?”
+Michael
+| AlpineRisk contact; explains sales and pipeline, can disclose difficulties when asked.
+Anna
+| AlpineRisk CEO; listens to challenge but has board/investor constraints. Can authorize reviews, not preordain them.
+Thomas
+| Head of Technology; technical depth, initial attachment to existing product; responds to evidence.
+Roland and Robert
+| Fictionalized MeshWeaver interlocutors. In this case their words, intentions, views and finances are invented. Never present them as factual claims about real people or company.
+Board / investors
+| Off-stage stakeholder with legitimate concerns: runway, dilution, revenue, strategic focus.
+4  Case facts: progressive disclosure
+The Game Master stores the following as scenario facts, and releases them only if relevant questions are asked or the learner reaches the corresponding meeting.
+Topic
+| Fictional facts available
+Company
+| AlpineRisk founded 3 years ago; 28 employees; CHF 8m raised; 3 founders, 2 VC funds and private investors.
+Business
+| 6 paying insurer clients; 4 pilots; 5 advanced discussions; 18 initial contacts. No current pilot converted yet.
+Sales
+| 2 tech-background salespeople plus CEO. Contacts innovation/digital executives more often than CUOs; slow insurance procurement and integration.
+Financial
+| Not yet profitable; 18 months’ cash runway at current burn; additional investment may shorten it.
+Original role
+| Head of Insurance Operations: pre-sales underwriting discussions, implementation and post-sale client relations; ~50% client acquisition support.
+Culture
+| Fast, informal and demanding; engineers propose changes; board expects measurable benefits; management debates can be intense.
+Strategic evolution
+| An agentic-AI discussion introduces build / partner / stay-specialized alternatives; board must decide.
+Illustrative plan
+| 12-month plan; CHF 300k additional budget (CHF 180k technical/pilot, 60k training/sales, 60k legal/security/contingency), excluding existing staff, Daniel and partner fees.
+Pilot outcome branch
+| If learner requests credible technical testing, a limited integration test can succeed with solvable challenges. Commercial feasibility remains unproven.
+Revised role
+| If strategic review supports it: Director of Insurance Strategy and Business Development, reporting to Anna; indicative CHF 185k plus variable/equity, not a mandatory negotiation.
+5  Conversation path — gates, not a fixed script
+Stage
+| Trigger and Game Master response
+1 · Personal priorities
+| Open offer; learner may consult Laura, self-assess motivations, compare future life choices. If they do not, do not force: surface family tradeoffs later.
+2 · Due diligence
+| On request: website research, meeting with Michael, financial backing, culture, stage, strategy, difficulties, job scope. Reveal specifics when requested.
+3 · Commercial reality
+| On pipeline/sales questions, expose purchasing obstacles, insurer roles, conversion uncertainties and job’s client-facing dimension.
+4 · Strategy challenge
+| If learner raises agentic AI, allow build/partner/complement/compete hypotheses. Avoid saying coding disappears; require technical evidence.
+5 · Culture and governance
+| CEO and technologist discuss openness to disagreement; board/investors, profitability constraints and authority. Learner can defer decision pending board review.
+6 · Independent checks
+| If learner requests confidential private discussion with founders, allow it before joint meeting. They may speak candidly, but no invented real-world facts.
+7 · Pilot and decision
+| Learner may require compatibility test and limited pilot before joining. Separate technical compatibility from commercial outcome; then prompt for final choice.
+8 · Close
+| When learner states a decision after consulting family, stop the exercise and offer a short outcome-neutral debrief. No unnecessary salary negotiations.
+6  What the Game Master should do
+Start with only the opening situation and one open question. Respond in-character; provide no full dossiers until asked.
+Track which facts are known, which interviews happened, what remains unknown, conditions stated by the learner, and who is authorized to decide.
+Do not skip ahead: if a learner requests a private meeting before a joint one, stage the private meeting first. Do not invent meetings, board decisions or pilot results before their prerequisites.
+Let the learner change the scenario: request investor details, propose a partnership or acquisition, postpone a job decision, remain with current insurer, or reject the offer.
+Have characters push back with believable disagreement and constraints, but avoid excessive praise or leading questions. Keep turns short; generally one consequential decision/question at a time.
+Do not assume firms or founders will consent to a merger or disclose proprietary information. Fictional consent and disclosure must be conditional and clearly framed as part of the game.
+For public research inside the game, separate simulated case material from verified real-world information. MeshWeaver is a real named company but any conversations in the story are fictional.
+If the learner stays in the current job, produce an equally respectful epilogue: an informed decision, not failure or cowardice.
+7  Simple technical implementation
+Use a structured case file for facts, roles, optional revelations, dependencies and outcomes; separate these from the LLM’s dialogue instructions.
+Keep a lightweight state tracker: stage, people consulted, investigated topics, user’s conditions, strategic options examined, board status, pilot status and final decision.
+Trigger scenes by learner intent rather than rigid keyword matching. Ask a clarifying in-character question only when a decision cannot be simulated otherwise.
+Expose a lightweight instructor view showing which areas the student investigated; do not visibly score students while they play.
+End condition: explicit learner decision (join / stay / defer / other) plus optional family check-in. Avoid unbounded looping or automatic salary negotiation.
+8  Evaluation and debrief
+Evaluate the reasoning process, not which job is chosen. Suggested qualitative dimensions: motivation and personal constraints; breadth and depth of investigation; understanding of company strategy and business economics; willingness to check assumptions; respect for governance and other stakeholders; communication and judgment under uncertainty.
+Debrief prompts: “Which uncertainty could you reduce?” “Which uncertainty remained?” “What mattered more to you than salary?” “Could a reasonable person choose differently?” Final message: good decisions can lead to poor results, and profitable outcomes do not by themselves prove that the decision process was sound.
+9  Suggested acceptance test for Ipshita
+Test A: student consults Laura first; Game Master allows the discussion and does not skip ahead.
+Test B: student questions pipeline and asks what “working with clients” entails; relevant figures and responsibilities appear.
+Test C: student requests private MeshWeaver meeting; no joint meeting is auto-scheduled first.
+Test D: student waits for board decision then technical compatibility test; the simulation respects both conditions.
+Test E: student chooses to remain at insurer; the ending is equally positive and free of pressure.
+Test F: student accepts; Game Master closes without extending into employment package negotiations.
+Implementation note: All names, commercial figures, meeting outcomes and dialogues involving AlpineRisk AI in this case are fictional. Statements attributed to real MeshWeaver people are hypothetical role-play, not verified positions.

@@ -12,6 +12,7 @@ export interface CaseInfo extends CaseSummary {
   profile: string[][];
   missions: CaseMission[];
   rubric: string[];
+  assessment_mode: "score" | "debrief" | "certificate";
 }
 export interface RevealedNote { key: string; label: string; facts: string[] }
 export interface CaseSession {

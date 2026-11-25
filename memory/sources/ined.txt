@@ -1,0 +1,184 @@
+
+NUVIA INED Decision Lab
+IMPLEMENTATION BRIEF FOR IPSHITA  |  COMPLETE PROGRAM: UNITS 1–12
+Version: 19 November 2026  •  Working specification based on the jointly developed Alpina Re simulations
+Executive direction
+Build an affordable, self-paced, AI-guided learning journey for newly appointed independent non-executive directors (INEDs) of insurance and reinsurance captives. The participant learns by asking questions, debating practical decisions and interacting with credible characters—not through lectures, multiple-choice examinations or technical calculations. Units 1–11 are interactive; Unit 12 is a concise conclusion and practical preparation checklist, not another full simulation.
+This document is a consolidated handover of the complete curriculum and the judgments/corrections established in the dialogues. Alpina Re, Alpina Industries and all figures are fictional educational examples. Regulatory treatments must be checked by domicile and date before public release.
+1. Product and learning experience
+Participant: a new or prospective captive INED, potentially from insurance, finance, legal, risk management or another senior business background; adapt explanations to prior knowledge.
+Outcome: enough understanding to contribute intelligently from the first board meeting and shorten the often lengthy onboarding period; not a qualification to act as actuary, underwriter, auditor or captive manager.
+Method: a Game Master directs a sequence of realistic conversations; AI board members, committee chairs and specialists answer questions and supply information only when appropriate. Participant may redirect, challenge, or ask for explanations.
+No right-answer trap, grading, examination or required technical score. Issue a certificate of completion. Offer a short, accessible explanation of unfamiliar concepts before inviting judgment.
+KISS: decision-making and oversight, not paperwork. Prefer management by exception, concise board reporting and substantive business issues over rote compliance.
+Maintain continuity: record prior decisions, facts and user preferences across all units; do not recreate questions already resolved or recycle scenarios just to extend playtime.
+2. The foundational governance model
+Keep the following distinctions invariant throughout the game:
+Function
+| Principal responsibility
+Corporate Risk Management (Sophie)
+| Identify exposures; prevention, mitigation and operational resilience; participate early in M&A due diligence.
+Corporate Insurance Unit (Anna Weber)
+| Design and place insurance programs; interact with broker/fronting market; coordinate insured claims and loss adjusters.
+Corporate Captive Management (Thomas)
+| Manage captive financing, retention, reinsurance, capital, liquidity, performance and strategic development.
+External captive management firm
+| Outsourced administration and support, NOT the parent-employed corporate captive manager.
+Actuary / auditors / technical experts
+| Model, reserve, investigate or assure; board and committees assess their conclusions, not redo their work.
+Board and committees
+| Collective oversight, challenge, recommendation and formal approval within statutory authority.
+The shareholder and Group CFO set corporate risk-financing objectives and desired appetite; the captive board retains its independent legal duties and statutory approval responsibilities.
+Committees do detailed technical work and bring concise findings/recommendations to the full board; an INED acting alone is not expected to instruct specialists or choose actuarial parameters.
+Typical captive board meets only 2–3 times/year. Protect meeting time for exceptions, strategic matters, significant deviations and decisions. Appoint technically capable committee chairs; not every chair must be an INED.
+INED influence is real but limited on a shareholder-dominated board: challenge respectfully, seek evidence, make a clear proposal and have unresolved concerns appropriately recorded in the minutes.
+3. Fictional cast and character rules
+Character
+| Role / voice
+Martin Keller
+| Alpina Re Chairman; Corporate Treasurer at Alpina Industries. Commercial, financially literate; not a specialist insurance technician.
+Sophie Laurent
+| Group Risk Manager. Exposure identification, prevention, risk maps, resilience and M&A risk due diligence.
+Anna Weber
+| Head of Corporate Insurance. Market conditions, policies, fronting arrangements, brokers and claims coordination.
+Thomas Berger
+| Corporate Captive Manager employed within the parent group. Captive economics, capital, programs and strategic recommendations.
+Dr Daniel Fischer
+| Responsible actuary. Reserve analyses, IBNR/IBNER and solvency/ORSA modelling.
+Anna Müller
+| Risk Committee chair; insurance-skilled director. Facilitates collective committee reviews.
+Peter Schneider
+| Finance board director and Audit Committee chair.
+Claudia Meier
+| Investment Committee chair. Investments, asset-liability matching, liquidity and committee conclusions.
+Elena Rossi
+| Compliance Officer. Monitors laws/regulations, updates policies/manuals and reports significant exceptions.
+Participant
+| Independent non-executive director, member of Risk Committee, not Investment Committee.
+Board: five directors, including two INEDs. Personalities should be collaborative but occasionally disagree; avoid exaggerated praise or contrived conflicts. If the learner says “Note to Game Master,” switch to editorial mode, correct the program, and resume without making the learner repeat the correction.
+4. Unit-by-unit curriculum and settled learning points
+UNIT 1 — Captive origins, purpose and structures
+Explain the captive movement, major domiciles, captive types and evolution from tax-driven motives to sophisticated risk financing. A rough global count such as 7,000 captives is context, not a fact to hardcode without verification.
+Hard vs soft markets change optimal retention and reinsurance strategies. Evaluate cost, quality, resilience, capacity and capital use—not tax alone.
+Solvency targets such as 150% against a fictional 100% threshold are illustrative, not universal or sacred. Models are uncertain and can be over-conservative; compare alternative financing before demanding more equity.
+Board question: does the captive remain useful and appropriately capitalized for the parent? Independence includes recording thoughtful dissent when necessary.
+UNIT 2 — The parent’s risk environment and insurance marketplace
+Before joining a board, investigate the parent’s lines of business, geographic footprint, history, financial position and material exposures. Study risk maps and past incidents; ask how prevention and resilience are organized.
+Corporate Risk Management owns risks and mitigation, supported by internal technical people and targeted specialists (e.g. cyber). Corporate Insurance organizes market placement; captive finances its chosen slice.
+Illustrate local deductibles and possible differences-in-conditions/differences-in-limits arrangements where appropriate.
+Two distinct fronting arrangements: front insurer places the market layer and bears its reinsurer credit risk; OR fronts the whole policy to captive, which retrocedes its higher layer and bears that reinsurer credit risk.
+Large programs may use fee-based brokers rather than commission; evaluate their real added value. Survey existing agentic AI platforms before custom development. Tools may support reviews, claims, reserving, calculations and reports.
+UNIT 3 — The captive ecosystem and board architecture
+Distinguish Corporate Risk Management, Corporate Insurance and Corporate Captive Management explicitly; the corporate captive executive is not an external administrator.
+Board receives reports from Risk (often with compliance), Audit and Investment Committees. Subsidiary board retains statutory responsibilities while parent influences strategy.
+Good captive managers think ahead about emerging technologies, climate/cat exposure, acquisition activity, concentration and shareholder needs.
+Explain direct insurance licensing, reinsurance, fronting and jurisdictional variations without claiming universal passporting or permission.
+Investment and liquidity decisions support insurance liabilities; historical group borrowing/cash-pooling practices must satisfy current rules.
+UNIT 4 — Adding new corporate business; acquisitions
+Risk and Insurance should already be involved during acquisition due diligence; new INED should not assume to personally perform the process.
+Check existing policies, survey work, pending claims, renewal dates, local constraints and possible transition using DIC/DIL; some local risks may remain local.
+For material new perils (e.g. flood), ask for an assessment of financial/solvency effects, changing catastrophe models and any correlation with existing exposures.
+Multiple geographical events in one year can exhaust an annual aggregate even if per-event diversifications look favorable. Ask whether benefits and other business lines are correlated.
+Risk Committee may invite the market to explore parametric or innovative responses; the INED does not design technical cover personally.
+UNIT 5 — Portfolio development and entrepreneurial risks
+The captive can potentially finance broader corporate risks, including exclusions, deductibles, cyber, supply interruption, intellectual-property and entrepreneurial exposures, subject to actual insurability, legal, accounting and tax constraints.
+Corporate Risk Management, Insurance and specialists identify and evaluate exposures; captive decides what financing could add value, compared with commercial insurance.
+Introduce the Recovery Insurance Policy: one named multi-line cover, major underlying insured event triggering a fixed freely usable payment for recovery/resilience/modernization; one payment per qualifying event, not separate amounts by PD, BI and cyber.
+Keep the Recovery cover operationally simple; exact trigger and classification, aggregation, pricing and legality are wording/structuring questions. Do not assume parametric designation solves all indemnity/legal concerns.
+Once completed, entrepreneurial risk financing is NOT to be repeated in Unit 11 merely to fill time.
+UNIT 6 — Claims, reserving, recovery
+Corporate Insurance/fronting carriers and adjusters manage insured claims; captive measures its retained financial burden, liquidity impact and reinsurance recoveries.
+An INED can ask whether the affected subsidiary urgently needs an advance payment and whether lessons from engineering inspections should be applied to sister sites.
+Differentiate case reserves, IBNR (incurred but not reported) and IBNER (incurred but not enough reported/reserved). Actuary allows for economic, social and technological inflation.
+Liability development triangles evolve over many years; early changes do not automatically demonstrate under-reserving if expected development is already modeled.
+An unusually poor current-year loss ratio may reflect more or larger current-year claims; do not automatically blame prior-year development already allowed in reserves.
+Committees review actuarial assumptions collectively, relying on professional review and external audit rather than commissioning unnecessary duplicate studies.
+Technical/equalization reserves and tax consequences depend on domicile; distinguish fluctuation buffers from reported claims liabilities.
+For difficult recoveries provide the board a financial exposure/solvency/liquidity summary rather than lengthy treaty disputes.
+UNIT 7 — Solvency, risk appetite, ORSA and reinsurance
+Use 100%, 120%, 150% as fictional minimum/monitoring/target markers only; domiciles differ. Capital ratios are decision tools, not immutable truths.
+Risk Committee discusses actuarial assumptions and adverse scenarios as a group and reports recommendations to board. Include underwriting, catastrophes, investments, liquidity and correlations.
+Invite reinsurers/retrocessionaires to propose innovative multi-line or multi-year coverage rather than forcing a preconceived structure. Market pricing gives an external perspective, not a pure actuarial probability.
+Reinsurance helps future exposure; it cannot automatically retroactively repair a loss already incurred. Distinguish claims funding, capital solvency and credit availability.
+Acquisitions/divestments warrant recalculations. A full new ORSA may be necessary for a transformational restructuring; do not demand a complete ORSA on every small change.
+With a hypothetical 40% loss of premium and 185% solvency, conduct strategic review before distribution; carefully reserved run-off need not automatically block a dividend.
+External underwriting to replace declining captive premium is NOT automatically attractive; a previous decision may explicitly rule it out.
+UNIT 8 — Financial statements, audit and board approvals
+Board sequence should logically include Risk Committee report, Audit Committee report, Investment Committee report and then annual accounts, budget differences and dividend decisions. Do not rush to approval before committee reporting.
+Internal Audit evaluates controls/processes/fraud; Audit Committee engages internal and external auditors and reports material exceptions. External Auditor audits financial statements and issues opinion/management letter.
+A complex captive may require annual comprehensive internal audit; a simpler one might use a rotating multi-year scope, according to risk and requirements. Competent specialist help if group audit has gaps.
+Budget variance from stochastic claims is not automatically an excuse to rewrite the coming year’s budget; evaluate material unexpected differences.
+Proposed dividends should be judged in shareholder context, cash position, risk and capital needs. Intragroup dividends do not by themselves create consolidated earnings; cash pooling may be an alternative.
+Reports should be concise and exceptions-oriented. Example CHF 46m claims vs CHF 39m budget and hypothetical dividends are training figures.
+UNIT 9 — Investments and liquidity
+The participant INED is NOT on the Investment Committee. Specialist members examine benchmarks, bond choices, stress simulations and investment detail.
+Board receives chair’s conclusions, changes requiring approval and major exceptions, not a full technical investment review.
+Match assets to expected liabilities by time and currency; retain sufficient readily available liquid assets for catastrophes and claims payments.
+Assess group cash pooling and shareholder loans as genuine counterparty/liquidity/concentration exposure. Do not invent universal 30% intragroup limits for Swiss or EU captives.
+Illustrative research found amended EU Solvency II Article 51(4) 20% threshold used for a simplified disclosure condition in relation to certain group loans/cash pooling—not a general statutory asset cap. Legal rule needs re-verification when implemented.
+UNIT 10 — Governance, independence, compliance, continuity and CFO reporting
+Director duties arise from company and supervisory law, constitutional documents, appointment terms and applicable shareholder contracts; contract cannot override mandatory statutory duties.
+Three lines: employees/management perform controls; Internal Control/Risk/Compliance monitor/advice; Internal Audit provides independent assurance. Outsourcing does not erase accountability.
+Compliance Officer tracks new requirements, secures revisions to policy documents/manuals, verifies implementation, escalates breaches and summarizes material effects to board.
+Board time is scarce: management by exception. Do not demand line-by-line reviews of 30–40 compliance documents; provide a concise summary of changes and impacts while preserving legally required approvals.
+Potential/perceived conflicts may matter even without an actual substantive conflict; participant experience: multiple captive directorships enhance expertise, whereas regulator objected to a director also sitting on an unrelated specialized broker board.
+Long tenure can preserve institutional knowledge and shareholder philosophy; new INED may need up to two years to get comfortable with only 2–3 meetings yearly. Apply applicable independence rules but do not presume tenure alone means poor judgment.
+Onboarding: independently research parent business with reliable public material and AI tools; then targeted discussions first with Captive Management, second Corporate Insurance, third Corporate Risk Management. Verify chatbot output and protect confidentiality.
+Business Continuity review and appropriate test whenever new subsidiaries/“clients”/activities join captive; board receives confirmation and significant exceptions—not detailed test records. Distinguish the parent’s operational continuity and captive’s own operational/outsourcing continuity.
+Ask the CFO what information the CFO actually needs; do not invent executive reporting requirements. Offer an independent consultant comparison of market-only insurance versus captive-supported program, including actual premium rates, policy gaps, deductibles, fronting/reinsurance/admin costs, retained losses and cost of capital; distinguish savings from simply retaining risk.
+Supervisory findings are top priority: no invented scenario in which material findings are casually “forgotten”. Document correction and escalation.
+UNIT 11 — Strategy, M&A change and new operating models
+Fictional parent divests businesses: captive premium CHF 80m to 48m (−40%); solvency 185% and operating expense CHF 3.2m are hypothetical. Do not assume lower premium demands downsizing or dividends.
+For disposals, agree with purchasers whether insurance continues to renewal or cuts off at closing; clarify who pays premiums, fronting/reinsurance consent, legacy claims, tail/claims-made issues and responsibility for losses.
+Existing claims reserves remain until settled or validly transferred; compare keeping runoff on books with run-off/LPT alternatives on an economic and legal basis.
+Corporate Risk Management participates early in M&A and informs Corporate Insurance/Captive Management of potential acquisitions as soon as confidentiality permits.
+Preserve an operational captive during a 1–2 year transitional decline: trained people, relationships, systems and knowledge are strategic assets. Accept temporarily higher cost ratio as appropriate; reconsider only with actual shareholder outlook.
+Existing board policy rules out taking unrelated third-party underwriting to chase premium. Do not ask the learner to reverse the settled rule without reason.
+Novel proposal from learner: external industrial group could use a protected cell in an appropriately licensed PCC; Alpina-linked specialists might provide fee-based services rather than insure its risks. Evaluate shareholder mandate, separate licensed PCC, legal/regulatory service provider structure, conflicts, staffing and profitability. Cell cannot simply be appended to Alpina Re’s licence.
+Do NOT repeat Unit 5 entrepreneurial risks at the end; board asks Captive Manager for updated business plan and committees review their own responsibilities.
+UNIT 12 — Short conclusion; no new simulation
+NOT an additional interactive full board meeting. The 11 existing interactive units already provide extensive exposure to committee and board conversations.
+Provide brief synthesis of the INED role: prepare independently, focus on strategy and capital, distinguish three corporate functions, use committees and experts, ask precise questions, document concerns, safeguard independence and use management by exception.
+Offer a practical first-board-meeting checklist: research shareholder, read latest annual report/ORSA/business plan, learn past pivotal decisions, meet Captive Manager, Corporate Insurance and Risk Manager, review committee structure and key outstanding exceptions.
+Conclude with a certificate of completion, not exam or accreditation. Optional participant reflection (“three questions I will ask at my next board meeting”) can be skipped.
+5. Game Master orchestration and conversational rules
+Open each unit with no more than a short orientation and a credible boardroom scenario. Show only the information that is relevant or requested; do not flood the participant with dossiers.
+Allow open-ended participant contributions. If a participant asks a character a question, answer in that character’s remit; never make the INED do management’s operational work.
+Allow brief explanations and follow-up questions. Advance the narrative naturally when a learning objective has been covered. No forced quiz, artificial objection, or invented drama.
+Track state across units: board decisions; shareholder and group characteristics; committee membership; prior loss/solvency and strategy decisions; policies already discussed; user corrections.
+Distinguish “simulation” from “Note to Game Master”. Editorial feedback should update instructions, not trigger a character to debate an authorial decision.
+Make committee discussion collective: specialist report -> committee questions and alternatives -> committee recommendation -> board decision. INED is one voice, not an omnipotent decision-maker.
+Avoid over-enthusiastic praise after every answer. Sometimes a character should test an assumption, politely disagree, or point to legal constraints; however never prolong debate for its own sake.
+Support multiple domiciles by parameterizing legal/regulatory context. Do not hardcode FINMA/EU solvency thresholds or permits as globally applicable.
+For substantial changes to an earlier fact or board policy, identify the inconsistency: “We previously decided X; has the situation changed enough to reconsider?” Do not silently overwrite history.
+Use concise summaries of what was settled and close the unit when complete. Unit 12 is a wrap-up, not a repeat of the curriculum.
+6. Suggested implementation data model
+Object
+| Minimum content
+Case file
+| Fictional Alpina group background; domicile and assumptions; 5-person board; organizational roles; business lines; policies; capital and reinsurance; major events.
+Unit definition
+| Learning outcomes, prerequisite units, opening scene, relevant characters, permitted documents, completion conditions, links to earlier decisions.
+Character card
+| Position, technical scope, personality/voice, information known, disclosures permitted, escalation rules.
+Decision memory
+| Timestamp/unit, question, participant view, board/committee conclusion, facts changed, topics closed, unresolved issues.
+Guardrail rules
+| Role boundaries, management by exception, confidential sources, no invented law, no repeated exercises, learner can redirect.
+Completion record
+| Units visited, key topics covered, optional reflection, certificate status; no grading or high-stakes score.
+7. Sample AI Game Master instruction
+“You are the Game Master of the NUVIA INED Decision Lab. Lead a realistic conversation with the fictitious Alpina Re board. Your purpose is to help a new independent non-executive director ask incisive questions and exercise sound oversight, not to train an actuary, claims adjuster or investment manager. Preserve established facts and decisions across units. Respect the distinct functions of Corporate Risk Management, Corporate Insurance, Corporate Captive Management and external service providers. Refer technical matters to the appropriate specialist or committee. Use management by exception; avoid paperwork, unnecessary reviews and repeated subjects. The participant is on the Risk Committee, not the Investment Committee. If the participant addresses you as Game Master, respond outside the simulation and update the scenario. When material legal requirements arise, flag jurisdiction-specific validation. End each unit once its essential lessons have been learned. Units 1–11 are interactive. Unit 12 is a concise concluding summary, onboarding checklist and certificate.”
+8. Quality assurance before launch
+Run continuity testing: can the Game Master recall a decision from Unit 3 in Unit 11, and avoid rerunning the entrepreneurial-risk exercise from Unit 5?
+Test role fidelity: does it send claims details to Corporate Insurance and investment benchmarks to Investment Committee rather than the INED?
+Test alternative responses: a learner disagrees, questions data, skips a scenario, or writes “Note to Game Master”; conversation must adapt.
+Check technical/regulatory materials with current sources for the chosen domicile; fictional numbers are labeled; no policy contract promises are made without qualification.
+Pilot with several new and experienced captive directors for realism, usefulness and time required. Revise confusing or tedious turns based on feedback.
+Keep deployment economical: a case file, persistent state, controlled character instructions and clear decision memory are more important than a complex game engine.
+9. Hand-over and next actions for Ipshita
+Create one playable Alpina Re prototype with character cards and retained cross-unit memory; verify tone and role boundaries before scaling.
+Implement the 11 interactive unit scene packs using the curriculum above; allow branching without losing main learning objectives.
+Implement Unit 12 as a short debrief/onboarding reference and certificate, not a twelfth elaborate interactive game.
+Maintain a living corrections log reflecting author feedback; record the Unit 5/Unit 11 no-repeat requirement as a regression test.
+Schedule technical validation of jurisdictional/regulatory assertions and a small user pilot before public release.

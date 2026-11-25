@@ -19,6 +19,7 @@ class SectionInfo(BaseModel):
     eyebrow: str
     description: str
     pattern: str
+    group: str = "A"
     image_url: str
 
 

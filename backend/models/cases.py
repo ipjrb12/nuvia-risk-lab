@@ -34,6 +34,7 @@ class CaseInfo(CaseSummary):
     profile: list[list[str]]
     missions: list[CaseMission]
     rubric: list[str]
+    assessment_mode: str = "score"
 
 
 class RevealedNote(BaseModel):

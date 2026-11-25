@@ -4,6 +4,10 @@ from fastapi import APIRouter, HTTPException
 from fastapi.responses import StreamingResponse
 
 from cases_data import CASES, PHOTOS
+from cases_data2 import CASES2, PHOTOS2
+
+CASES.update(CASES2)
+PHOTOS.update(PHOTOS2)
 from lib.db import db
 from lib.llm import assess, friendly_error, stream_reply
 from models.cases import CaseCharacter, CaseInfo, CaseMessageCreate, CaseMission, CaseSession, CaseStreamEvent, CaseSummary, RevealedNote
@@ -27,7 +31,7 @@ def _info(case_id: str, c: dict) -> CaseInfo:
     return CaseInfo(
         **_summary(case_id, c).model_dump(), student_role=c["student_role"], intro=c["intro"],
         characters=[CaseCharacter(**x, image_url=PHOTOS.get(x["id"], "")) for x in c["characters"]], opening_facts=c["opening_facts"], profile=c["profile"],
-        missions=[CaseMission(key=g["key"], label=g["label"]) for g in c["gates"]], rubric=c["rubric"],
+        missions=[CaseMission(key=g["key"], label=g["label"]) for g in c["gates"]], rubric=c["rubric"], assessment_mode=c.get("assessment_mode", "score"),
     )
 
 
@@ -152,6 +156,15 @@ async def send_message(session_id: str, input: CaseMessageCreate) -> StreamingRe
 @router.post("/case-sessions/{session_id}/assessment", response_model=AssessmentReport)
 async def assess_session(session_id: str, input: AssessmentRequest) -> AssessmentReport:
     session, case = await _load(session_id)
+    if case.get("assessment_mode") == "certificate":
+        visited = [g["label"] for g in case["gates"] if g["key"] in session.discovered]
+        session.recommendation_submitted = True
+        session.status = "complete"
+        await _save(session)
+        return AssessmentReport(dimensions=[], total=0, recommendation=input.recommendation,
+            strengths=visited or ["Orientation conversation with the board"],
+            opportunities=["Prepare independently, focus on strategy and capital, and distinguish Corporate Risk Management, Corporate Insurance and Corporate Captive Management.", "Use committees and experts, ask precise questions, document concerns, safeguard independence and apply management by exception."],
+            learning_points=["Research the shareholder and its business.", "Read the latest annual report, ORSA and business plan.", "Learn the past pivotal board decisions.", "Meet the Captive Manager, Corporate Insurance and the Risk Manager.", "Review the committee structure and key outstanding exceptions."])
     all_keys = [g["key"] for g in case["gates"]]
     transcript = "\n".join(f"{m.author}: {m.content}" for m in session.messages)
     result = await assess(case["rubric"], _context(case, all_keys), transcript, input.recommendation)

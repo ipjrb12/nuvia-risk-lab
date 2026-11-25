@@ -4,6 +4,7 @@ export interface SectionInfo {
   eyebrow: string;
   description: string;
   pattern: string;
+  group: string;
   image_url: string;
 }
 
@@ -82,9 +83,9 @@ export const imageForSection: Record<string, string> = {
 };
 
 export const fallbackSections: SectionInfo[] = [
-  { slug: "family-underwriting", title: "Underwriting for a Family", eyebrow: "CONVERSATION LAB", description: "Investigate a family’s risks, separate prevention from protection, and defend a thoughtful recommendation.", pattern: "conversation", image_url: imageForSection["family-underwriting"] },
-  { slug: "family-claims", title: "Claims Management for a Family", eyebrow: "INVESTIGATION LAB", description: "Trace the evidence, examine coverage, and practise a fair claims decision without a pre-filled case file.", pattern: "investigation", image_url: imageForSection["family-claims"] },
-  { slug: "corporate-underwriting", title: "Underwriting for Corporate Business", eyebrow: "ANALYTICS LAB", description: "Explore a structured corporate underwriting workflow with room for operations, exposures, and terms.", pattern: "analytical", image_url: imageForSection["corporate-underwriting"] },
-  { slug: "captive-management", title: "Captive Management", eyebrow: "STRATEGY LAB", description: "Map the decisions behind risk retention, transfer, structure, capital, and governance.", pattern: "strategy", image_url: imageForSection["captive-management"] },
-  { slug: "broking", title: "Broking", eyebrow: "MARKET LAB", description: "Shape a client brief, compare the market, negotiate trade-offs, and record a placement recommendation.", pattern: "comparison", image_url: imageForSection.broking },
+  { slug: "family-underwriting", title: "Underwriting for a Family", eyebrow: "CONVERSATION LAB", description: "Investigate a family’s risks, separate prevention from protection, and defend a thoughtful recommendation.", pattern: "conversation", group: "A", image_url: imageForSection["family-underwriting"] },
+  { slug: "family-claims", title: "Claims Management for a Family", eyebrow: "INVESTIGATION LAB", description: "Trace the evidence, examine coverage, and practise a fair claims decision without a pre-filled case file.", pattern: "investigation", group: "A", image_url: imageForSection["family-claims"] },
+  { slug: "corporate-underwriting", title: "Underwriting for Corporate Business", eyebrow: "ANALYTICS LAB", description: "Explore a structured corporate underwriting workflow with room for operations, exposures, and terms.", pattern: "analytical", group: "A", image_url: imageForSection["corporate-underwriting"] },
+  { slug: "captive-management", title: "Captive Management", eyebrow: "STRATEGY LAB", description: "Map the decisions behind risk retention, transfer, structure, capital, and governance.", pattern: "strategy", group: "A", image_url: imageForSection["captive-management"] },
+  { slug: "broking", title: "Broking", eyebrow: "MARKET LAB", description: "Shape a client brief, compare the market, negotiate trade-offs, and record a placement recommendation.", pattern: "comparison", group: "A", image_url: imageForSection.broking },
 ];

@@ -1,0 +1,84 @@
+Decision Lab — Game B: The Catastrophe
+Implementation brief for Ipshita  |  Bellora Insurance Investment Committee  |  Version 1.0 · November 2026
+Purpose. Build a guided but open-ended AI simulation for young people with little or no insurance or investment knowledge. The objective is not to train claims specialists: it is to show how sound risk decisions require investigation, timing, contingency planning and coordination. Approximate playtime: 30–40 minutes; advanced inquiry optional.
+1  Relationship to Game A
+Reuse the Zurich financial-centre boardroom, five committee members, CHF 1 billion portfolio and narrative engine from Game A. Game B is independent: begin from the original portfolio, not from the stock-market crisis. The approved hail-damaged red car image may be used as a branded-neutral visual; do not display visible car-maker logos.
+Character
+| Role in conversation
+Anna — Chair
+| Keeps decisions focused; asks for explanations, never imposes a preferred solution.
+Daniel — Claims Director
+| Explains urgent protection, loss adjustment, motor settlement and payment timing.
+Sarah — Chief Risk Officer
+| Explains covered event, reinsurance retention/recovery, capital and contingencies.
+Marco — CFO
+| Provides liquidity forecasts, treasury policy, bank credit and earnings implications.
+Emma — Investment Adviser
+| Compares cash, bond sales and borrowing; stresses trade-offs and asset liquidity.
+2  Student-facing opening
+An exceptional July hailstorm damages buildings, vehicles and businesses across several Swiss regions. Bellora estimates CHF 200 million gross insured losses. Anna calls an extraordinary Investment Committee meeting. She explains that paying policyholders is the first priority and invites the junior member (student) to ask questions. The Game Master must NOT disclose the entire reinsurance structure or all liquidity facts without appropriate inquiry.
+3  Confidential fixed case file (Game Master only)
+Baseline
+| CHF million / conditions
+Investment portfolio
+| Government bonds 500; corporate bonds 200; real estate 150; listed equities 100; cash/deposits 50. Total 1,000.
+Normal annual business
+| Premiums 800; claims + expenses 810; technical result −10; investment income +30; simplified expected profit +20 (before other adjustments).
+Gross catastrophe estimate
+| Property damage 110; motor own-damage/Casco 70; business interruption 20. Total 200. Initial estimate, subject to revision.
+Catastrophe treaty
+| Combined property + eligible BI + motor own-damage, one qualifying event; CHF 275m excess of CHF 25m per event. Assume all listed losses qualify.
+Expected net effect
+| Gross 200 − reinsurance recovery 175 = net 25. If gross drops to 180, recovery 155 and net remains 25.
+Liquidity
+| Cash 50; internal minimum operating liquidity 30; undrawn committed revolving bank facility 40 (conditional on facility terms); current SST ratio 190%, before loss update.
+Reinsurance cash call
+| Potential initial cash call 20, NOT guaranteed or instant. Treaty requires supporting documentation for paid/imminently due claims; only credit receipt when confirmed.
+Important: CHF 30m is an internal liquidity policy, not a Swiss legal minimum. CHF 150% was a fictional internal Board solvency target in Game A, while 100% is the regulatory SST threshold. Do not calculate a new SST ratio by simply subtracting losses.
+4  Game sequence and branching
+Stage 1 — Discover the real exposure
+Anna asks: “What must we know before touching the investments?” Let the student question Sarah and Daniel. Relevant questions uncover class-by-class loss estimates; one-event combined reinsurance rather than three separate retentions; CHF 25m net loss; claims uncertainty; event definitions and treaty limits. If the student immediately proposes selling assets, characters ask how much Bellora ultimately retains and when cash is needed.
+Stage 2 — Estimate the timing of payments
+Daniel discusses a plausible staged claims sequence: building emergency mitigation (roof tarpaulins, safety measures), insured photos where feasible, loss assessment, repair quotes, progress checks, final adjustment and settlement. Allow sensible advances before final repairs; do not insist that claimants wait years for all invoices. Motor: deploy adjusters nationally, examine repair cost vs policy-specific vehicle value and salvage, including dealer fleets. BI: advance when coverage and expected losses are sufficiently supported to help clients pay ongoing expenses.
+Provisional early funding need
+| CHF m
+| Timing / caution
+Buildings: urgent protection and advances
+| 11
+| Early; ~10% of initial property estimate as planning assumption.
+Motor settlements
+| 50
+| Substantial amounts around days 30–45; remaining motor claims may run into month 3.
+BI advances
+| 10
+| 50% of CHF 20m estimated BI (corrected figure); around month 1 if justified.
+Total early requirement
+| 71
+| Aggregate working assumption; NOT all necessarily due on the same day.
+A dynamic weekly cash-flow schedule should track: opening cash + operating inflows + actual reinsurance receipts + credit drawn − claims payments − normal cash outflows. Claim payments may precede reinsurer transfers. Give a rough schedule when requested, invite the student to improve it, and never manufacture precision.
+Stage 3 — Decide on contingency financing
+When asked, Marco discloses cash 50, minimum liquidity cushion 30 and undrawn committed bank facility 40. Sarah explains cash calls and their timing uncertainty. Emma explains that government bonds may be liquid but need not be sold immediately; selling can incur price costs, while bank drawing entails interest and conditions.
+Key teaching arithmetic: If CHF 71m claims are eventually paid and a CHF 20m reinsurer advance is received, net cash use is CHF 51m. Against CHF 50m initial cash, that is a CHF 1m negative cash position absent other flows—but preserving the CHF 30m internal minimum requires ~CHF 31m additional funding, not CHF 1m. A CHF 40m facility could cover this illustrative difference if available and drawn when needed. If the advance is late, timing may require other sources or payment sequencing. Never conflate “facility prepared” with “loan drawn.”
+Let the student recommend preparing a facility without using it, seeking a reinsurer advance, retaining investments, selling short-term bonds, or a reasoned combination. If conditions support prompt cash call, Sarah may later confirm receipt of CHF 20m; it is scenario progression, not a guaranteed industry standard.
+Stage 4 — Review results, reserves and investment discipline
+Daniel provides an illustrative revised gross loss estimate of CHF 180m; under the fixed treaty assumptions Bellora still retains 25 and reinsurers recover 155. Marco explains simplified expected profit +20 reduced by net cat loss 25 = −5 (before tax, other adjustments, reserve releases and other catastrophe effects). Shareholders may accept a well-explained rare catastrophe loss. Do not treat favorable claim development as a reason to under-reserve.
+Student may discuss adverse-development protection (optional advanced branch): it can mitigate uncertain claims development but may be expensive and unnecessary for a well-capitalized insurer. No imperative to purchase it. Emma should challenge any proposal to chase higher investment returns to “make back” underwriting losses.
+5  Hidden facts, conversation rules and limits
+Reveal information progressively when questions are relevant; avoid rigid correct-question lists. Anna can invite the student to consult colleagues but must not give the answer away.
+Respect unknown facts: answer “we need to check” rather than fabricate precise policy provisions, customer obligations, treaty payment dates, bond market prices, or bank terms.
+Track distinct variables: gross loss estimate; reinsurance recovery; net retained loss; cash paid to claimants; actual cash received from reinsurers; cash balance; financing facility available/drawn; reserve estimates.
+Regard claim reserves as estimates of expected obligations, not cash on hand. Promptly adjust estimates based on evidence; never reward deliberate under-reserving or cosmetic earnings changes.
+Claims settlements follow policy terms. The total-loss basis for motor vehicles varies with contract; dealer-fleet settlements depend on valuation and salvage arrangements. Do not assume exports of salvaged cars as a fixed outcome.
+Allow the student to challenge the committee, alter decisions and pursue reasonable alternate approaches. Never add endless catastrophes to force a different answer.
+Keep technical explanations brief and in plain language. When a young learner asks about retention, cash call, reserve, liquidity or solvency, explain it using Bellora figures.
+6  Suggested AI assessment
+Close after a coherent decision rather than a surprise fourth crisis. Ask the learner: “What is Bellora’s ultimate loss?”, “When does it actually need money?”, and “What fallback exists if the reinsurance payment arrives late?” Provide short individualized feedback on: questioning; separation of gross/net loss and liquidity; claims sequencing; reinsurance service; contingency planning; avoiding panic sales or earnings manipulation. Judge reasoning, not luck or a single preferred financing source.
+7  Build and quality-assurance checklist for Ipshita
+Same characters, company setting and base portfolio as Game A; distinct independent case state for Game B.
+Structured case data (facts and permitted reveal conditions) separate from LLM character dialogue; arithmetic and event state handled deterministically outside the model.
+Record student questions, discoveries, proposed actions, changes of mind and final rationale; avoid excessive scoring or technical exam questions.
+Test mistaken assumptions: “CHF 200m must be paid today”; “reinsurance immediately sends CHF 175m”; “cash 50 means we can spend 50”; “prepared bank loan means already drawn”; “reserve reduction creates cash.”
+Test revised gross claims 200 → 180 while net retention stays 25; correct BI advance 10 = 50% of BI 20; verify liquidity arithmetic and payment date ordering.
+Run at least five beginner playtests and check that each reaches a clear decision without prior knowledge; advanced insurance users should be allowed to ask deeper treaty and claims questions.
+One-sentence message to students
+“An insurance catastrophe creates losses, but careful claims planning, reinsurance cash calls and alternative funding determine whether it also becomes a liquidity crisis.”
