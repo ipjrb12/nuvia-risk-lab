@@ -41,7 +41,7 @@ No authentication or roles are implemented for this educational prototype.
 ## Labs 06–11 (added) — home grouped A/B/C
 - SectionInfo has `group` (A Professional Courses: 01–05; B Leadership & Governance: 06 ined, 07 insurer-appetite, 08 ic-market-fall, 09 ic-catastrophe, 10 ic-interest-rates; C Career Decisions: 11 career-decision). Home shows grouped headings; hero quick links jump to #group-A/B/C.
 - Cases in `backend/cases_data2.py` (merged into CASES in routers/cases.py): ined (11 unit gates, assessment_mode "certificate" → static Unit 12 checklist, no LLM, no score), ic-a / ic-b / ic-c (shared Bellora cast Anna/Emma/Marco/Sarah/Daniel, ids ic_*), career. IC & career use assessment_mode "debrief" (AI feedback per brief's dimensions; scores hidden in UI). Deterministic numbers precomputed in code: EQUITY_TABLE (Game A 30% shock), BOND_PRICES (Game C two-year bond).
-- 07 Appetite of Insurer: NO source document → landing page only; CaseConsole shows "Live case not yet configured" (no invented data).
+- 07 Appetite of Insurer: live case `appetite` (source memory/sources/appetite.txt). Bellora Executive Committee, 6 characters (Anna, Clara, David, Sarah, Robert, Marco), gates A–E (broker, classes, history, groups, stress, prevention, solvency, structure, pricing); fixed illustrative SST scenarios only; debrief report.
 - Non-A sections render a generic "lab-shell" wrapping CaseConsole (no separate analysis tabs).
 
 ## D. Business Cases (12–13, added)

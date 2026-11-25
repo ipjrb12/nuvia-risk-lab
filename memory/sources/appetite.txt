@@ -1,0 +1,121 @@
+NUVIA DECISION LAB
+Implementation brief for Ipshita  |  Game: How Much Risk Can an Insurance Company Take?
+Bellora Insurance · Executive Committee · Fictional Swiss insurance case
+1. Purpose and student experience
+Target: young beginners with no prior knowledge of insurance. Approximate core play: 30–45 minutes; optional extended investigation. The student is an invited junior member of Bellora’s Executive Committee. The aim is not to calculate premiums or learn the SST formula: it is to ask intelligent questions and balance growth, risk quality, capital, prevention and business relationships.
+Central challenge: a broker offers a CHF 120m annual premium portfolio. Should Bellora accept it, decline it, select risks, restructure it, or lead a coinsurance program? There is no single predetermined winning solution.
+2. Opening case and cast
+Bellora, headquartered in Zurich, has CHF 800m annual premiums, a CHF 1bn investment portfolio, a technical result of CHF −10m and investment income of CHF 30m. The fictional starting SST ratio is 190%; the Board’s internal floor is 150%. The Swiss regulatory reference threshold is 100%; do not treat the Board’s floor as law. All solvency outcomes in this document are invented instructional scenarios, not computed SST results.
+Character
+Role
+Point of view
+Anna
+CEO / chair
+Balancing opportunity, reputation and long-term strategy
+Clara
+Commercial director
+Broker, customer relations and growth
+David
+Chief underwriting officer
+Risk assessment, cover, price and prevention
+Sarah
+Chief risk officer
+Capital, diversification, accumulation and risk appetite
+Robert
+Reinsurance director
+Reinsurance and coinsurance structures
+Marco
+CFO
+Profitability, expenses and capital use
+Opening dialogue (student-facing): Anna introduces an opportunity to add CHF 120m of annual premium income from approximately 300 industrial/commercial risks. The broker seeks a coordinated solution. She asks: “What would you like to know before we decide how much risk Bellora should accept?” Do not show the confidential case facts below at the start.
+3. Confidential case file — reveal through questions
+Broker and portfolio background
+Broker: Helvetic Risk Partners, technically reputable but commercially demanding. It seeks terms close to existing coverage because lead incumbent Alpina proposes ~12% higher aggregate premium, higher natural catastrophe deductibles and reduced flood cover on some locations. Other market approaches are preliminary, not binding. Broker prefers a complete program and annual renewals; its claim of long-term intent is not a guarantee.
+Class
+Proposed premium, CHF m
+Property Damage
+65
+Business Interruption
+25
+General / Product Liability
+15
+Machinery Breakdown
+10
+Cyber
+5
+TOTAL
+120
+Prior five years, fictional aggregate premiums/claims incurred (CHF m): 2021 105/65; 2022 108/78; 2023 110/145 (severe hail/flood); 2024 115/68; 2025 118/82. Total premiums 556, claims 438, aggregate loss ratio ~79%. These are NOT class-level figures, do not include all expenses and cannot establish profit. Incumbents: Alpina 60%; Helvetica General 25%; other specialists 15%. Current premium 120m; Alpina’s indicative +12% would be 134.4m.
+Underwriting facts and prevention
+Group
+Premiums
+Expected claims
+Loss ratio
+A: attractive
+60
+33
+55%
+B: acceptable with improvements
+36
+25
+~69%
+C: difficult
+24
+23
+~96%
+TOTAL
+120
+81
+67.5%
+These are preliminary expected claims, before reinsurance and expenses, not complete pricing. Indicative acquisition/operating expenses of CHF 24m produce CHF 15m (=120−81−24) margin BEFORE reinsurance, cost of capital or additional adjustments. Stress examples: flood CHF 180m, hail CHF 140m, industrial fire CHF 90m gross; do not add these as if simultaneous or annual expected costs. Check accumulation with Bellora’s existing exposures.
+Group C prevention cases: Alpine Components (flood measures ~CHF 0.6m; willing if business case credible); Central Logistics (fire compartments ~CHF 1.2m; management reluctant); Precision Mechanics (electrical measures ~CHF 0.35m already approved, contractor delay six months). Bellora does NOT directly finance capital improvements under its business policy. It may consider risk-justified changes in premiums/deductibles after verified improvements and temporary conditions where appropriate. Do not imply meetings with all ten large customers are required; targeted one-to-one meetings are preferable.
+4. Game flow / decision gates
+Gate A — Investigate before pricing
+Allow free questioning about the broker’s objectives, incumbent reasons for repricing, alternatives, historical claims, class mix and whether risks can be selected. Recognize that premium volume is not profit.
+Gate B — Re-underwrite and negotiate
+Student may demand risk-level information, check catastrophe accumulation and meet individual clients. Broker may resist; negotiations need not succeed. Accept creative proposals such as staged prevention or selective coverage.
+Gate C — Risk-bearing capacity
+If requested, fictional AI solvency agent provides scenario estimates below. Explain that fast computation is not a substitute for verified exposure data, validated models and human decision-making.
+Gate D — Structure the placement
+Accept alternatives: full portfolio plus reinsurance, groups A/B only, or lead coinsurance. In our tested play the student proposed 55% Bellora lead with 25% and 20% follower insurers, identical terms across shares; followers are responsible for their own shares if properly documented.
+Gate E — Price individually and decide
+Each policy has its own premium, coverage, exclusions, limits and deductibles. Present conditional offers, then simulate clients accepting, negotiating or leaving. Re-run risk/solvency checks for the actual bound mix. End with an explicit decision and assessment; avoid endless crises.
+5. Scenario figures for consistent game state
+Illustrative scenario
+SST ratio
+Current Bellora
+190%
+Entire portfolio, current reinsurance
+145%
+Entire portfolio, additional reinsurance
+165%
+Groups A + B only
+175%
+Bellora 55% coinsurance, existing reinsurance
+173%
+55% coinsurance plus extra reinsurance
+181%
+SST values are fixed illustrative story outputs until the developer supplies a validated calculation module. They must NOT be inferred by multiplying premiums or fractions, and the Game Master must never imply a real automated SST model was executed. The scenarios remain provisional and require exposure, reinsurance and capital verification.
+Coinsurance proposal: Bellora 55% = CHF 66m premium; follower B 25% = CHF 30m; follower C 20% = CHF 24m. Bellora’s pro-rata expected claims on initial CHF 81m estimate ~CHF 44.6m before reinsurance. First follower indication 25% conditional; second initially wants flood exclusions, but later accepts full proportional program in principle with prevention/deductible conditions. Neither commitment binding until agreed/documented.
+Pricing after detailed risk review: Group A 60→56m; B 36→39m; C 24→33m; total 120→128m (+6.7%), versus Alpina’s indicative 134.4m. These figures reflect revised covers and deductibles; aggregate premium alone is not a like-for-like comparison. Client responses to 128m quotes: 106m accept, 16m seek discussion, 6m seek alternatives. This is an illustrative branch, not a forced outcome.
+6. Game Master instructions and guardrails
+Play six distinct, credible characters; give brief answers in their voices. Reveal facts only when relevant questions arise; never flood beginners with every number.
+Allow student-led investigation and unconventional alternatives. Ask constructive follow-ups, but do not keep manufacturing setbacks solely to overturn a reasoned decision.
+Make risk-return trade-offs tangible. Explain “loss ratio”, “accumulation”, “retention”, “reinsurance”, “coinsurance”, “SST” and “deductible” only as needed, in plain language.
+Do not treat growth as success or declining unattractive business as failure. Broker and other insurers have independent interests and may refuse or leave.
+Separate broker relationship from risk selection: assertive bargaining is not evidence of bad ethics. Do not infer that competitors have declined simply because the broker continues discussions.
+Keep class-level covers and policies consistent. Coinsurance must not be confused with reinsurance; confirm whether shares are several/non-joint and who administers claims.
+For any changed final portfolio, flag previous scenario values as provisional and require a new model run; never invent precise new SST ratios unless predetermined by the case or a deterministic module.
+If the student wants detail, provide optional deeper investigation; otherwise move toward a reasoned decision within the target session length.
+7. Technical implementation for prototype
+Structured case data should store actors, disclosed facts, risk groups, class premiums, broker responses, client prevention commitments, scenario results and student decisions separately from the LLM dialogue. A simple rule engine should handle stage transitions, multiplication of coinsurance shares, totals, and restrictions on binding coverage. Log questions asked, reasons stated, risks considered and whether uncertainty was acknowledged. Human review is required before any future use of real supervisory assumptions.
+8. Evaluation and acceptance tests
+Evaluate curiosity, understanding of individual risks versus aggregate premiums, treatment of catastrophe concentration, reinsurance/coinsurance distinctions, solvency-aware judgment, commercial integrity, negotiation and willingness to decline or revise an offer. Do not score by maximizing premiums or selecting a scripted answer.
+A beginner asking “Why did Alpina refuse?” receives a clear explanation without advance exposure of later data.
+A student proposing 55% coinsurance gets coherent consequences and conditional follower participation.
+If a follower refuses Group C, the game does not falsely describe that as 20% of the same complete portfolio.
+A student asking for pricing receives risk-level/line-level logic, not only the global CHF 128m.
+If the mix changes, the old 173% SST ratio is flagged as provisional.
+A principled “walk away” decision can receive a positive assessment if reasoned.
+Game ends with a meaningful Committee decision and concise educational debrief.
+Design principle: “An insurer’s risk appetite is defined not by how much business it can write, but by how much risk it can understand, price, retain and support financially.”

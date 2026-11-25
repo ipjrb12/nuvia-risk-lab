@@ -1,5 +1,5 @@
 """Cases for Leadership & Governance (06, 08–10) and Career Decisions (11). Source: /app/memory/sources/{ined,icA,icB,icC,career}.txt
-Lab 07 (Appetite of Insurer) has no source document yet, so it has no case.
+Lab 07 (Appetite of Insurer) source: /app/memory/sources/appetite.txt
 """
 from cases_data import ch, gate
 
@@ -368,4 +368,90 @@ CASES2["restaurant-cyber"] = {
     ],
     "rules": ["Never give the full answer before the student has had a chance to advise. Ask one decision question at a time; reveal only facts relevant to the question.", "Treat the student as a thoughtful adviser, not a technical expert; accept more than one reasonable solution. No shaming or “incorrect answer” responses — if the student proposes immediate notification or ransom payment, Sofia asks whether to consult the insurer's lawyers and specialists first.", "Never imply an independent phone line guarantees card-terminal safety without verification. Keep facts consistent: two office computers, booking platform operational, ~48-hour restoration.", "After a good decision, move the case forward; do not repeat resolved questions or use technical jargon. Clara is not a substitute for the emergency hotline."],
     "rubric": ["Recognise and respond", "Keep the business running", "Protect customers", "Extortion and recovery", "Simple resilience"],
+}
+
+# ---------------- 07 Appetite of Insurer ----------------
+PHOTOS2.update({k: _R + v + ".jpeg" for k, v in {
+    "app_clara": "f0d1708f308729a1422f633c16f6f2574dd2353b1069d7f29c5637486651dcdd",
+    "app_david": "d6e61a255d6883b28dc082a0910bb4fcc193e96794980a1473bb4d09a7e7e7ff",
+    "app_robert": "6ef308f3b2b59761f742a4639a47fc2df5845514b92906e55c7cf0ea1cdf9248",
+}.items()})
+PHOTOS2["app_anna"] = PHOTOS2["ic_anna"]
+PHOTOS2["app_sarah"] = PHOTOS2["ic_sarah"]
+PHOTOS2["app_marco"] = PHOTOS2["ic_marco"]
+
+# deterministic arithmetic from the brief (kept out of the LLM)
+_COINS = {"Bellora": 55, "Follower B": 25, "Follower C": 20}
+COINS_TEXT = "; ".join(f"{k} {v}% = CHF {120 * v / 100:g}m premium" for k, v in _COINS.items())
+
+CASES2["appetite"] = {
+    "section": "insurer-appetite", "level": 1, "level_name": "How Much Risk?",
+    "title": "Bellora — The CHF 120m Portfolio",
+    "student_role": "an invited junior member of Bellora Insurance's Executive Committee",
+    "intro": "A broker offers Bellora a CHF 120m annual premium portfolio of about 300 industrial and commercial risks. Accept, decline, select risks, restructure, or lead a coinsurance programme? There is no single winning answer — ask intelligent questions and balance growth, risk quality, capital, prevention and relationships.",
+    "characters": [
+        ch("app_anna", "Anna", "CEO / chair"), ch("app_clara", "Clara", "Commercial director"),
+        ch("app_david", "David", "Chief underwriting officer"), ch("app_sarah", "Sarah", "Chief risk officer"),
+        ch("app_robert", "Robert", "Reinsurance director"), ch("app_marco", "Marco", "CFO"),
+    ],
+    "opening_facts": [
+        "Bellora (fictional), headquartered in Zurich: CHF 800m annual premiums, CHF 1bn investment portfolio, technical result CHF −10m, investment income CHF 30m.",
+        "Fictional starting SST ratio 190%; the Board's internal floor is 150%. The Swiss regulatory reference threshold is 100% — the Board's floor is not law. All solvency outcomes are invented instructional scenarios, not computed SST results.",
+        "Opportunity: CHF 120m of annual premium income from approximately 300 industrial/commercial risks. The broker seeks a coordinated solution.",
+    ],
+    "profile": [["Insurer", "Bellora Insurance (fictional), Zurich"], ["Annual premiums", "CHF 800m"], ["Investment portfolio", "CHF 1bn"], ["Technical result", "CHF −10m"], ["Investment income", "CHF 30m"], ["SST ratio (fictional)", "190% · Board floor 150%"], ["Offer", "CHF 120m · ~300 risks"], ["Your role", "Junior Executive Committee member"]],
+    "opening_message": "Anna, CEO: “We have an opportunity to add CHF 120m of annual premium income from approximately 300 industrial and commercial risks. The broker seeks a coordinated solution. What would you like to know before we decide how much risk Bellora should accept?”",
+    "assessment_mode": "debrief",
+    "gates": [
+        gate("broker", "Gate A · Broker and incumbents", ["broker", "why", "alpina", "refus", "incumbent", "reprice", "repricing", "who", "helvetic", "alternative", "market", "competitor", "objective", "renewal"], [
+            "Broker: Helvetic Risk Partners, technically reputable but commercially demanding. It seeks terms close to existing coverage because lead incumbent Alpina proposes ~12% higher aggregate premium, higher natural catastrophe deductibles and reduced flood cover on some locations.",
+            "Other market approaches are preliminary, not binding. The broker prefers a complete program and annual renewals; its claim of long-term intent is not a guarantee.",
+            "Incumbents: Alpina 60%; Helvetica General 25%; other specialists 15%. Current premium 120m; Alpina's indicative +12% would be 134.4m.",
+            "GM: Assertive bargaining is not evidence of bad ethics. Do not infer that competitors have declined simply because the broker continues discussions.",
+        ]),
+        gate("classes", "Gate A · Class mix", ["class", "mix", "line", "property", "interruption", "liability", "machinery", "cyber", "breakdown", "composition", "what kind"], [
+            "Proposed premium by class (CHF m): Property Damage 65; Business Interruption 25; General / Product Liability 15; Machinery Breakdown 10; Cyber 5. TOTAL 120.",
+        ]),
+        gate("history", "Gate A · Claims history", ["history", "histor", "past", "claims", "loss ratio", "previous", "five years", "2023", "experience", "profit"], [
+            "Prior five years, fictional aggregate premiums/claims incurred (CHF m): 2021 105/65; 2022 108/78; 2023 110/145 (severe hail/flood); 2024 115/68; 2025 118/82. Total premiums 556, claims 438, aggregate loss ratio ~79%.",
+            "These are NOT class-level figures, do not include all expenses and cannot establish profit. Premium volume is not profit.",
+        ]),
+        gate("groups", "Gate B · Risk groups (re-underwriting)", ["select", "individual", "risk-level", "risk level", "group", "attractive", "difficult", "quality", "underwrit", "david", "expected claims", "detail", "split", "segment"], [
+            "Preliminary expected claims by group (premiums · expected claims · loss ratio, CHF m): A attractive 60 · 33 · 55%; B acceptable with improvements 36 · 25 · ~69%; C difficult 24 · 23 · ~96%. TOTAL 120 · 81 · 67.5%.",
+            "These are preliminary expected claims, before reinsurance and expenses, not complete pricing. Indicative acquisition/operating expenses of CHF 24m produce CHF 15m (=120−81−24) margin BEFORE reinsurance, cost of capital or additional adjustments.",
+            "GM: The student may demand risk-level information and meet individual clients. The broker may resist; negotiations need not succeed. Accept creative proposals such as staged prevention or selective coverage.",
+        ], ["history"]),
+        gate("stress", "Gate B · Catastrophe accumulation", ["accumulat", "catastroph", "flood", "hail", "fire", "stress", "concentrat", "worst", "scenario", "exposure", "nat cat"], [
+            "Stress examples (gross): flood CHF 180m, hail CHF 140m, industrial fire CHF 90m. Do not add these as if simultaneous or annual expected costs. Check accumulation with Bellora's existing exposures.",
+        ]),
+        gate("prevention", "Gate B · Group C prevention cases", ["prevent", "group c", "improv", "client", "meet", "alpine components", "central logistics", "precision", "measure", "visit"], [
+            "Group C prevention cases: Alpine Components (flood measures ~CHF 0.6m; willing if business case credible); Central Logistics (fire compartments ~CHF 1.2m; management reluctant); Precision Mechanics (electrical measures ~CHF 0.35m already approved, contractor delay six months).",
+            "Bellora does NOT directly finance capital improvements under its business policy. It may consider risk-justified changes in premiums/deductibles after verified improvements and temporary conditions where appropriate.",
+            "GM: Do not imply meetings with all ten large customers are required; targeted one-to-one meetings are preferable.",
+        ], ["groups"]),
+        gate("solvency", "Gate C · Risk-bearing capacity", ["solvency", "sst", "capital", "capacity", "ratio", "can we afford", "sarah", "risk appetite", "how much risk", "model"], [
+            "Fictional AI solvency agent — fixed illustrative scenario SST ratios: Current Bellora 190%; Entire portfolio, current reinsurance 145%; Entire portfolio, additional reinsurance 165%; Groups A + B only 175%; Bellora 55% coinsurance, existing reinsurance 173%; 55% coinsurance plus extra reinsurance 181%.",
+            "These are fixed illustrative story outputs, not inferred by multiplying premiums or fractions; no real automated SST model was executed. They remain provisional and require exposure, reinsurance and capital verification. Fast computation is not a substitute for verified exposure data, validated models and human decision-making.",
+        ]),
+        gate("structure", "Gate D · Structure the placement", ["reinsur", "coinsur", "lead", "share", "follower", "structure", "robert", "55", "placement", "a and b", "a + b", "only"], [
+            "Accepted alternatives: full portfolio plus reinsurance, groups A/B only, or lead coinsurance. Coinsurance is not reinsurance: coinsurers each insure a direct share; confirm whether shares are several/non-joint and who administers claims.",
+            "Tested coinsurance proposal: " + COINS_TEXT + ". Identical terms across shares; followers are responsible for their own shares if properly documented. Bellora's pro-rata expected claims on the initial CHF 81m estimate ~CHF 44.6m before reinsurance.",
+            "Follower indications: first follower 25% conditional; second initially wants flood exclusions, but later accepts full proportional program in principle with prevention/deductible conditions. Neither commitment binding until agreed/documented.",
+            "GM: If a follower refuses Group C, do not describe that as 20% of the same complete portfolio.",
+        ]),
+        gate("pricing", "Gate E · Price individually and decide", ["price", "pricing", "premium", "quote", "offer", "terms", "deductible", "128", "decide", "decision", "marco", "bind"], [
+            "Pricing after detailed risk review: Group A 60→56m; B 36→39m; C 24→33m; total 120→128m (+6.7%), versus Alpina's indicative 134.4m. These reflect revised covers and deductibles; aggregate premium alone is not a like-for-like comparison. Each policy has its own premium, coverage, exclusions, limits and deductibles.",
+            "Client responses to 128m quotes (illustrative branch, not a forced outcome): 106m accept, 16m seek discussion, 6m seek alternatives.",
+            "GM: Re-run risk/solvency checks for the actual bound mix; if the mix changes, flag previous scenario values (e.g. 173%) as provisional and require a new model run — never invent new SST ratios. End with an explicit Committee decision and concise debrief; avoid endless crises.",
+        ], ["groups"]),
+    ],
+    "rules": [
+        "Play six distinct, credible characters; give brief answers in their voices. Reveal facts only when relevant questions arise; never flood beginners with every number.",
+        "Allow student-led investigation and unconventional alternatives. Ask constructive follow-ups, but do not keep manufacturing setbacks solely to overturn a reasoned decision.",
+        "Explain “loss ratio”, “accumulation”, “retention”, “reinsurance”, “coinsurance”, “SST” and “deductible” only as needed, in plain language. The aim is not to calculate premiums or learn the SST formula.",
+        "Do not treat growth as success or declining unattractive business as failure. The broker and other insurers have independent interests and may refuse or leave. A principled walk-away can be a good decision.",
+        "Keep class-level covers and policies consistent. Never invent precise new SST ratios beyond the fixed scenarios. A beginner asking “Why did Alpina refuse?” gets a clear explanation without later data.",
+        "If the student wants detail, provide optional deeper investigation; otherwise move toward a reasoned decision within roughly 30–45 minutes.",
+    ],
+    "rubric": ["Curiosity", "Individual risks versus aggregate premiums", "Catastrophe concentration", "Reinsurance versus coinsurance", "Solvency-aware judgment", "Commercial integrity and negotiation", "Willingness to decline or revise"],
 }
