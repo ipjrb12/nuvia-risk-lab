@@ -5,9 +5,12 @@ from fastapi.responses import StreamingResponse
 
 from cases_data import CASES, PHOTOS
 from cases_data2 import CASES2, PHOTOS2
+from cases_data3 import CASES3, PHOTOS3
 
 CASES.update(CASES2)
+CASES.update(CASES3)
 PHOTOS.update(PHOTOS2)
+PHOTOS.update(PHOTOS3)
 from lib.db import db
 from lib.llm import assess, friendly_error, stream_reply
 from models.cases import CaseCharacter, CaseInfo, CaseMessageCreate, CaseMission, CaseSession, CaseStreamEvent, CaseSummary, RevealedNote
@@ -71,7 +74,7 @@ def _context(case: dict, discovered: list[str]) -> str:
 
 def _prompt(case: dict, session: CaseSession, question: str, character: str) -> str:
     who = next((c for c in case["characters"] if c["id"] == character), None)
-    persona = f"{who['name']} ({who['role']}), speaking in the first person. Begin your reply with '{who['name']}:'. If the question is outside what {who['name']} would know, say so and suggest who to ask" if who else "the Game Master, voicing whichever character is most relevant and naming them. Only these characters exist: " + "; ".join(f"{c['name']} ({c['role']})" for c in case["characters"]) + ". Never invent any other person, name or title"
+    persona = f"{who['name']} ({who['role']}), speaking in the first person. Begin your reply with '{who['name']}:'. If the question is outside what {who['name']} would know, say so and suggest who to ask" if who else "the Game Master, voicing whichever character is most relevant and naming them. Only these characters exist: " + "; ".join(f"{c['name']} ({c['role']})" for c in case["characters"]) + ". Other people may appear only if they are named in the case material; never invent any other person, name or title"
     transcript = "\n".join(f"{m.author}: {m.content}" for m in session.messages[-12:])
     return f"""You are the NUVIA Decision Lab Game Master for "{case['title']}" — Level {case['level']}: {case['level_name']}.
 The student plays: {case['student_role']}. Respond naturally as {persona}.

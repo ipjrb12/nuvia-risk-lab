@@ -46,3 +46,9 @@ No authentication or roles are implemented for this educational prototype.
 
 ## D. Business Cases (12–13, added)
 - Sections restaurant-owner (12) and restaurant-cyber (13), group "D". Cases `restaurant` (12 gates: 10 discover areas + Stage 2 Choose [requires business] + Stage 3 Respond [requires choose]) and `restaurant-cyber` (5 stages; lunch/customers/ransom require hotline; resilience requires ransom). Both debrief mode with `debrief_counts` [2 strengths, 1 improvement] and `fixed_learning_points` from the briefs. Sources: /app/memory/sources/rest.txt, cyber.txt. Clara reuses clara_rossi portrait; Sofia/Emma shared ids rest_sofia/rest_emma across both.
+
+## November 2026 catalogue alignment (19 labs, 5 groups)
+- Sections renamed/reordered exactly per memory/sources/catalogue.txt; home numbers 01–19 follow list order. Group E = Entrepreneurship, Innovation & Corporate Strategy.
+- New live cases in backend/cases_data3.py: `crm` (06 Corporate Risk Manager, section corporate-risk-manager), `brazil` (13 International Assignment, international-assignment), `lossadj` (16 Claims Management – International Expansion, claims-expansion), `inspection` (17 Risk Inspection, risk-inspection), `mga` (19 NOVENTIS, noventis-mga). All debrief mode; sources crm/brazil/lossadj/inspect/mga.txt.
+- 18 Reimagining the Insurance Company (reimagining-insurer): landing page only, no master document → CaseConsole "not yet configured".
+- Section page shows CaseConsole for every slug except the 5 original workspace labs (family-underwriting, family-claims, corporate-underwriting, captive-management, broking).

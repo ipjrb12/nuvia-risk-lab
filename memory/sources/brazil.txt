@@ -1,0 +1,147 @@
+The International Assignment
+DECISION LAB 24  |  Brazil  |  Implementation document for Ipshita
+Reference journey developed through 24 interactions. This is an adapted dialogue and implementation specification, not a verbatim transcript. All companies, characters and scenario outcomes are fictional. The reference student’s choices are illustrative, not mandatory answers.
+1. Learning design
+The student explores an expatriate assignment, balances family and professional interests, and may redefine the mission. The reference journey evolves from a proposed CEO appointment into a strategic advisory assignment without executive authority, with Brazil as a laboratory for Group cooperation.
+Learning outcomes: assess family readiness; develop cultural intelligence; negotiate an expatriate mandate; listen to local experts; distinguish governance, management and advice; practice management by exception; support innovation and reciprocal knowledge transfer; evaluate an assignment and prepare repatriation.
+2. Scenario and cast
+The student is 35, has worked eight years at the Swiss headquarters of ALPINA Insurance Group, with underwriting, reinsurance and managerial experience. Speaks English, Italian and some Spanish, but no Portuguese initially. Married to Alex, a marketing manager fluent in German, French, Italian and English; children aged seven and ten. Both spouses have previously lived abroad. ALPINA Brazil is a profitable, established wholly owned subsidiary in São Paulo, operating for about 25 years, with disappointing recent growth. Roberto has been CEO for 17 years and retires in nine months at the outset.
+Richard: Head of International Operations; Helen: Group HR Director; Alex: spouse; Roberto: Brazilian CEO; Fernando: Deputy CEO and Commercial Director, 48, eighteen years with ALPINA; Beatriz: CUO; Carlos: CFO; Mariana: Claims; Paulo: Reinsurance; Eduardo: Technology and Operations; Lucia: HR. The local Board has five members. Game Master manages scenes and consequences.
+3. Game engine instructions
+Use a guided open dialogue, not multiple-choice questions. Introduce one interaction at a time; wait for the student’s reply. Play characters with distinct interests and knowledge. Do not disclose the reference response or future developments in advance. Accept alternate defensible choices, ask follow-up questions where necessary, and adapt consequences rather than forcing the reference path. Preserve the distinction between personal preferences, fictional facts and actual market or regulatory information. Do not invent current market statistics. If the student chooses the CEO route, adapt authority and succession accordingly; if the family declines, explore alternatives or conclude respectfully.
+Track: family readiness, language progress, proposed role, local trust, issues for headquarters, reporting line, authority, governance boundaries, projects chosen by local management, and review outcomes. Only reveal later facts at the appropriate stage. The following 24 interactions form the reference path. The response is an example of what the reference student did; the character reaction is a model continuation.
+01  |  An unexpected opportunity
+Scene / character prompt  Richard offers the student the prospective CEO role in Brazil for three years, succeeding Roberto in nine months. He asks for an immediate reaction, not a commitment.
+Reference student response  I welcome challenges and the learning opportunity of running a foreign subsidiary. Let me talk to my wife and children first; if they are willing, we shall explore how to proceed.
+Character response / next state  Richard offers an exploratory trip for both spouses, suggests meeting Helen and requests confidentiality.
+Game Master – learning point  Recognize that an expatriate assignment requires family involvement before commitment.
+02  |  The family
+Scene / character prompt  Alex is attracted to Brazil but has invested fifteen years in her career. She worries about schooling, friends, grandparents and the return after three years. She wants a family project.
+Reference student response  Let us spend a carefully prepared week in São Paulo. Investigate schools and Swiss companies, including ALPINA clients. Your languages could open professional opportunities.
+Character response / next state  Alex will approach her own employer about a transfer, meet expatriate spouses and defer involving the children until a concrete proposition exists.
+Game Master – learning point  Treat the spouse as a decision-maker, not a dependent; investigate work authorization and career continuity.
+03  |  Expatriate support
+Scene / character prompt  Helen offers the standard package: remuneration, taxation, pension and social security, housing, schooling, medical and security support, relocation, language training, spouse support, annual home visits and repatriation. What does the student expect?
+Reference student response  At this stage I only need a piece of paper describing how the company supports expatriates.
+Character response / next state  Helen supplies the policy, postpones individual negotiations until after the visit and offers contact with returned expatriates.
+Game Master – learning point  Distinguish information gathering from premature negotiation.
+04  |  Preparing the visit
+Scene / character prompt  Richard offers five working days and a weekend in São Paulo. Roberto can organize the professional programme. What should the mission be?
+Reference student response  Colleagues warned of passive resistance, especially without the language. I request a crash course in Brazilian Portuguese; Italian and Spanish may help or confuse me. Evening study is difficult after work. Rather than announce me as successor, send me as a consultant to the Board and Roberto, to improve coordination and attract Swiss and international clients.
+Character response / next state  Richard offers two hours of language tuition during workdays. The consultancy has a genuine business purpose. Roberto knows about the possible succession; avoid deception. Fernando may expect the CEO position.
+Game Master – learning point  Prepare culturally and define an honest, non-threatening exploratory mission.
+05  |  First meeting with Roberto
+Scene / character prompt  Roberto welcomes the student. His experienced team is wary of visitors with preconceived ideas. How will the student establish confidence?
+Reference student response  I am not seeking to succeed you. Local executives are well educated, know their networks, culture and market, and imposing a foreigner would create resistance. My family wants to return after a few years; our roots are in Switzerland. Richard agrees. Let me support you until your successor is chosen.
+Character response / next state  Roberto welcomes the frankness. He sees value in international business, management development and Group integration. He proposes a joint mission; Fernando is an obvious candidate, but succession remains open.
+Game Master – learning point  Challenge the original assignment; value local expertise and avoid treating expatriation as permanent.
+06  |  Discovering the organization
+Scene / character prompt  Roberto offers individual or collective meetings with management. How should he introduce the student?
+Reference student response  Introduce me as your prospective assistant from headquarters, to bridge organizational gaps, service and acquire international clients. Explain that I would spend a few years here before returning to headquarters and wish to meet everyone individually.
+Character response / next state  Roberto presents the initiative jointly with headquarters. The proposed role is advisory, not supervisory; no parallel operational reporting structure. Final assignment remains subject to approval.
+Game Master – learning point  Set expectations clearly and avoid a rival hierarchy. The final mandate later supersedes preliminary reporting arrangements.
+07  |  Meeting the management team
+Scene / character prompt  Fernando describes missed multinational business opportunities and unsuitable terms imposed by headquarters. He asks how the student intends to work with the team.
+Reference student response  Bom dia, ainda não falo português, mas estou fazendo aulas, também com gírias. I hope to improve. I want to meet each of you to talk business and learn about family life and places to visit, perhaps combined with regional office visits. I am interested in insurance education and culture. I confess I am not a sports enthusiast, even on TV, but that may change!
+Character response / next state  Paulo jokes about choosing a football club; Lucia offers family and education support; Beatriz suggests some Portuguese in meetings. Fernando invites the student to breakfast.
+Game Master – learning point  Use humility, humor and genuine curiosity to establish rapport. The greeting is preserved as spoken; the meeting is in the afternoon.
+08  |  Breakfast with Fernando
+Scene / character prompt  Fernando cites six weeks to obtain capacity for a lost industrial client, eighteen months waiting for IT approval and one-way reporting with little cross-subsidiary learning. How can the strengths of Brazil and Zurich be combined?
+Reference student response  Let us collect all areas for improved cooperation during the week. I shall inform you of my meetings and we shall draw up the report together.
+Character response / next state  Fernando will supply concrete examples and financial consequences, and identify what Brazil can contribute, including problems of local origin.
+Game Master – learning point  Co-create findings; avoid becoming a separate messenger or blame channel.
+09  |  Underwriting – Beatriz
+Scene / character prompt  Beatriz questions authorities that ignore local expertise and results, engineering decisions made remotely and the absence of knowledge sharing. Visitors tend to teach rather than learn.
+Reference student response  We must overcome the assumption that headquarters knows better. Fernando could brief visiting specialists on local business culture. Explore virtual engineering visits with IT. New solutions reveal our weak coordination with partners and subsidiaries and inherited top-down management habits. I shall raise this with Richard.
+Character response / next state  Beatriz notes that some visiting specialists are very helpful. She proposes a virtual engineering pilot and a direct network of Group CUOs to exchange solutions.
+Game Master – learning point  Recognize expertise in both directions; distinguish organizational habits from nationality-based generalizations.
+10  |  Finance – Carlos
+Scene / character prompt  Carlos identifies capital allocation, CHF-based performance measurement distorted by exchange rates, and imposed Group service charges. Is there a coherent centralization philosophy?
+Reference student response  Finance at headquarters is outside my expertise. Group rules may not consider local situations. We shall include your observations in the joint report.
+Character response / next state  Carlos prepares five-year BRL versus CHF performance examples and cost-benefit evidence on Group services. He is not advocating decentralization at any price.
+Game Master – learning point  Acknowledge limits of expertise; gather evidence rather than promise solutions.
+11  |  Claims – Mariana
+Scene / character prompt  Mariana praises Group claims expertise but cites a Swiss industrial client promised a payment on account without local consultation. International commercial promises may conflict with local policy and operational constraints.
+Reference student response  This is a serious gap. We rely on international brokers and their local networks to advise us on local issues. Apparently this does not work to our satisfaction. We must improve the process.
+Character response / next state  Mariana proposes involving local insurers and brokers before commitments, and client-specific claims protocols covering responsibilities, communication and advances.
+Game Master – learning point  Link acquisition and retention; include claims and local feasibility when designing global programmes.
+12  |  Reinsurance – Paulo
+Scene / character prompt  Paulo asks about Group reinsurance structure, retentions, cost allocation, facultative flexibility and disconnected underwriting, reinsurance and capital decisions.
+Reference student response  I am out of my depth. I know the Group reinsures subsidiaries globally, uses a reinsurance captive and has DIC/DIL arrangements for multinational clients, but not the detailed approach. Include this in the report. I have heard IRB plays an important role.
+Character response / next state  Paulo will prepare an evidence-based paper and coordinate with Mariana on local policies and DIC/DIL. IRB is an established Brazilian reinsurer; other local and international options exist. A visit could help the student understand the market.
+Game Master – learning point  Do not confuse Group ownership with reinsurance arrangements. Avoid unverified market shares; the dialogue does not require them.
+13  |  Technology – Eduardo
+Scene / character prompt  Eduardo understands the reasons for Group core systems but local innovations are delayed. He proposes Brazil as an innovation laboratory for controlled experiments, including AI.
+Reference student response  I know little about technology but have experimented with agentic AI for education. An insurance group must move cautiously. Your idea of a Group laboratory delights me; you have an enthusiastic supporter.
+Character response / next state  Eduardo proposes a modest budget, clear objectives, controlled environment, data confidentiality and cybersecurity safeguards. He will prepare a proposal and involve Lucia in education discussions.
+Game Master – learning point  Encourage bottom-up innovation without bypassing security, governance or approval.
+14  |  Human resources – Lucia
+Scene / character prompt  Lucia proposes Brazilian executives going abroad for six to twelve months and warns that some expatriates never truly integrate into local life. How will the family integrate?
+Reference student response  Alex and I both lived abroad before marriage; we met in Italy. Even in Switzerland we must make an effort to understand each other. I do not yet know exactly how we shall integrate, but count on colleagues for help. Your international mobility idea is excellent and belongs in the report.
+Character response / next state  Lucia suggests initially renting accommodation, introduces families and proposes short assignments with learning objectives for two or three Brazilian colleagues.
+Game Master – learning point  Cultural integration requires openness and reciprocal mobility.
+15  |  Preparing the joint report
+Scene / character prompt  Fernando consolidates the issues. Roberto fears a catalogue of grievances will provoke defensive reactions at headquarters. How should the report be presented?
+Reference student response  First speak with Richard and ask how he sees the relationship, coordination and structure across subsidiaries. Understand headquarters before addressing Brazil. This may even change my assignment.
+Character response / next state  Roberto and Fernando finalize the report for use at the student’s discretion. Roberto hopes the student will come to Brazil.
+Game Master – learning point  Frame the issue as a Group opportunity; understand the audience before presenting conclusions.
+16  |  Family decision
+Scene / character prompt  Alex has explored three schools, residential areas and professional contacts. She is willing in principle to go for three years but asks whether the student prefers a wider job in Switzerland.
+Reference student response  I still want three years in Brazil to give our lives a new dimension. I am not ready for a wider headquarters role; that may come afterwards. I prefer a Brazil-based assignment as part of a Group laboratory.
+Character response / next state  Alex supports the proposal subject to agreement with Richard and Helen; children will be involved once there is a definite plan.
+Game Master – learning point  Revisit family consent when the mission changes.
+17  |  Back at headquarters
+Scene / character prompt  Richard independently identifies fragmented headquarters departments, weak reverse and horizontal knowledge transfer, and responsibility without sufficient authority. He does not want an expensive reorganization.
+Reference student response  Our report gives concrete examples of problems you already know. Instead of waiting nine months, send me now at the end of the European school year. Alex has identified a position with her employer’s subsidiary. Give me a mission to develop Brazil as a laboratory for other subsidiaries. I do not expect an immediate answer; consider internal implications.
+Character response / next state  Richard sees the opportunity but must involve headquarters colleagues rather than create opponents. He requests a one-page mandate.
+Game Master – learning point  Propose a controlled experiment rather than a top-down reorganization.
+18  |  Defining the mission
+Scene / character prompt  Richard asks for purpose, authority, relationships and evaluation.
+Reference student response  Purpose: improve headquarters relations to serve and acquire multinational clients; discover local innovations for the Group; report strategic Brazilian market developments. Responsibility: meaningful reports. No executive authority whatsoever. Consultant to local Board and management. Report to Richard, who decides implementation. Strategic issues only; operational issues go directly between local management and headquarters. Management by exception. Richard evaluates.
+Character response / next state  Richard accepts this mandate for three years and will put it to the Executive Committee. Local management retains responsibility; the role must not become an additional intermediary.
+Game Master – learning point  Define the mandate explicitly; distinguish influence from executive authority.
+19  |  Why an expatriate?
+Scene / character prompt  The Group CEO asks why three years in Brazil are necessary when visits, communications technology and AI are available.
+Reference student response  Culture cannot be understood through sporadic visits; trust requires being part of the team; headquarters visitors generate resistance; understanding the company, market and multinational clients requires local presence; an innovation lab requires proximity to the action.
+Character response / next state  Richard supports the case: technology helps communication but does not replace relationships and contextual understanding.
+Game Master – learning point  Justify the cost and value of immersion, not merely physical presence.
+20  |  Decision and first three months
+Scene / character prompt  The Executive Committee approves a three-year advisory assignment with a twelve-month review; Roberto and the Board support it. Helen finalizes relocation and future reintegration. Richard asks for priorities.
+Reference student response  Month one: immersive Portuguese for the whole family with different teachers; my programme includes insurance terminology, policy conditions and claims. Only Brazilian TV at home! Month two: improve communications with management and visit clients and brokers. Month three: continue and start discussions on the innovation lab. From month four: visit regional offices. Roberto introduces me to the Board.
+Character response / next state  Richard supports the programme, suggests accompanying local colleagues on client visits and monthly informal conversations, with strategic reports by exception.
+Game Master – learning point  Invest in language, listen first, respect local client relationships and pace the work.
+21  |  Succession and governance
+Scene / character prompt  Six months later Richard asks for an assessment of Fernando and how to handle the CEO transition. The local Board recommends Fernando but two of five directors have reservations.
+Reference student response  Fernando would be excellent; Roberto has delegated increasing responsibilities to him. The Board must appoint the CEO; headquarters should not impose a choice. Two directors question his standing in the traditional social elite. Insurance now needs forward-looking people, not country-club membership. Richard should come for individual conversations and a Board meeting.
+Character response / next state  Richard explores whether concerns include legitimate competency issues. He asks Roberto, not the consultant, to coordinate his visit with the Chairman. The consultant does not organize or participate in Board deliberations.
+Game Master – learning point  Respect the Board’s authority and evaluate candidates on relevant competencies. This incorporates the explicit Game Master correction.
+22  |  New CEO and project priorities
+Scene / character prompt  After Richard’s visit, one director’s concern is limited international experience; another values traditional social connections. The Board unanimously appoints Fernando, with plans for greater international exposure. Fernando asks which projects should be prioritized.
+Reference student response  You are in charge. You choose the projects and discuss them with headquarters. If you want my advice, I shall give it once you have made your decisions. You will consider more factors than I can.
+Character response / next state  Fernando accepts his responsibility and will ask for advice on Group implications after discussing priorities with management.
+Game Master – learning point  Do not take over management decisions simply because advice is requested; preserve ownership.
+23  |  First annual review
+Scene / character prompt  At twelve months, multinational coordination has improved, the lab has two promising AI applications, two executives are selected for Swiss assignments, a CUO network exists and market reports are valued. Finance and reinsurance issues remain. Richard asks how to isolate the consultant’s contribution.
+Reference student response  It is not for me to assess the results. Ask Fernando and your people in Zurich. Our CEO should recall the Brazilian subsidiary before my arrival.
+Character response / next state  Richard owns the review, seeks local and headquarters evidence and compares the baseline with current performance without attributing every improvement to the consultant. He recommends continuation.
+Game Master – learning point  Evaluate contribution through independent feedback and baseline comparison; avoid claiming others’ achievements.
+24  |  Preparing the return
+Scene / character prompt  After two and a half years, initiatives have spread to other subsidiaries. Richard discusses a future Group role and asks what the student learned and would do differently.
+Reference student response  No long report is needed: the proposed Group role shows we understood the lessons. I am tempted, but cannot spend three years at each subsidiary. First take a radiography of all subsidiaries at headquarters. Invite all CEOs, including Fernando, to a Zurich retreat. Fernando explains the before-and-after and what local management did with a consultant in the background. CEOs list their issues with headquarters and their markets, discuss with Fernando, Richard and me, then summarize impressions. This gives a basis to act and shows we want to help them grow.
+Character response / next state  Richard supports a locally adapted approach, not exporting the Brazilian model mechanically. He suggests direct cooperation among CEOs without headquarters. The assignment concludes with the prospect of a new Group role.
+Game Master – learning point  Scale learning, not uniform structures; let local management tell its own story.
+4. Reference case records and closing guidance
+Joint report: strategic issues
+International business  Early involvement of local subsidiaries and brokers; improve client acquisition and service.
+Underwriting  Authorities aligned with local expertise, results and risk; virtual engineering and CUO network.
+Finance  Capital allocation, local-currency performance and Group service costs.
+Claims  Local feasibility of international commitments; claims protocols.
+Reinsurance  Captive and Group cost transparency; facultative flexibility; DIC/DIL coordination.
+Technology  Controlled innovation laboratory and Group-wide sharing.
+HR  Reciprocal international mobility and professional education.
+Management culture  Mutual respect, direct horizontal relationships and knowledge transfer.
+Final mandate and evaluation
+Three years. Advise local Board and management; no executive authority. Report strategic issues and meaningful recommendations to Richard, who decides how to implement them at headquarters. Routine matters remain with local executives and relevant headquarters departments. Richard evaluates after twelve months using feedback from both sides, before/after evidence and realistic attribution. Local management chooses and owns projects. The Board owns CEO appointment. The consultant neither organizes Richard’s governance visit nor claims the achievements of others.
+Game Master closing debrief
+End after interaction 24. Invite reflection on career flexibility, family involvement, cultural immersion, leadership without authority, corporate governance, management by exception, reciprocal learning and local experimentation. Do not require a further career decision or an examination. The successful reference path is not the only valid outcome; assess the reasoning, respect for responsibilities and responsiveness to context rather than matching the sample answers.
+Core message: The success of an international assignment is not necessarily measured by what the expatriate achieves, but by what the expatriate enables others to achieve.

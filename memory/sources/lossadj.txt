@@ -1,0 +1,211 @@
+Claims Management
+From regional loss adjuster to international professional services group
+DECISION LAB  •  Implementation case file  •  26 November 2026
+1. Purpose and method
+The learner acts as managing director of a Spain-based loss adjusting group. The Game Master acts as an independent consultant. The assignment is to prepare the foundations for an ambitious expansion, not to produce a business plan. Crawford & Company is a benchmark, not a model to reproduce mechanically. The exercise explores existing and possible future services, including technology-enabled services not yet widely available.
+Learning outcomes: identify insurance classes and adjacent services; protect independence and professional identity; evaluate technology, recruitment, acquisitions and partnerships; distinguish revenue from marketing and internal quality tools; define the information required before investment; align management incentives; critically assess the project through SWOT.
+2. Case facts
+The company is headquartered in Spain, with offices in Mexico, Brazil, Colombia and Argentina and partners elsewhere in Latin America. It serves SMEs through Spanish and multinational insurers, principally Property, Business Interruption and Combined Homeowners. It does not want to adjust motor claims. Fees are hourly. It wants to enter corporate insurance and follow clients internationally.
+The Board supports expansion, first into additional insurance classes and then into other services. Its ambition is to become the leading loss adjusting group for Spain and Latin America within three years. A fund finances the company through equity and a credit line; executives own 40%. The Board has already approved expansion and a global budget. Spain is the testing ground.
+3. Game Master instructions
+Begin with the consultant greeting the learner and asking about the firm. Reveal case facts as the opening brief, or invite the learner to articulate them. Ask ONE question at a time and wait. Do not display the reference answers before the learner responds. Acknowledge corrections and adapt the next question. Do not force the learner to agree with the reference dialogue. Treat decisions as provisional when evidence is missing. Do not invent current market statistics, vendor capabilities or financial forecasts. No exam, no compulsory score, no Part II.
+Maintain a decision log: topic, learner decision, rationale, status (core, commercial, marketing, internal, deferred, excluded or open), and unresolved evidence. The following sequence reconstructs the full substantive journey, not a verbatim transcript.
+4. Dialogue sequence: strategy and organization
+4.1 — Consult insurers
+Consultant prompt: How would you identify unmet needs among your existing insurer clients?
+Reference dialogue / expected reasoning: Invite four or five claims managers from MAPFRE and other leading insurers to an informal Saturday meeting at a Parador. Seek advice rather than sell. Appeal moderately to the ambition of a Spanish firm of international stature. Ask about gaps, outsourcing, specialization, technology and international needs. Avoid confidential competitive information, prices or coordination. An advisory circle was suggested, not committed to.
+4.2 — Corporate clients and captives
+Consultant prompt: Would you approach corporate risk managers and captive owners directly for assignments?
+Reference dialogue / expected reasoning: Inform them of capabilities, but do not bypass insurers. Reinsurance captive appointments should be made jointly with or through the fronting insurer. Direct-writing insurance captives are treated as insurers. Direct uninsured assignments were raised but not expressly adopted.
+4.3 — Build a professional network
+Consultant prompt: Would you rely on individual external specialists or build an integrated network?
+Reference dialogue / expected reasoning: Occasional subcontracting is practical but clients may bypass the firm and specialists retain their own reputation. Build a permanent professional network with shared knowledge, data, quality methods and identity; initial low assignment volumes are acceptable. A dedicated Group executive must build and maintain the network.
+4.4 — Leadership
+Consultant prompt: Who should lead innovation and network development?
+Reference dialogue / expected reasoning: Two separate full-time Group executives, not one combined role. Chief Innovation Officer (CIO): technology, pilots, insurtech and commercial distribution. Chief Network Officer (CNO): specialists, acquisitions, partner relationships and professional integration. Different backgrounds and responsibilities; close cooperation.
+4.5 — Entry into new classes
+Consultant prompt: How should the firm acquire new professional competencies?
+Reference dialogue / expected reasoning: Recruit specialists and/or acquire firms. The Crocodile Clause: if a key expert disappears, the firm must not lose its capability. A recruited specialist can help the responsible manager identify an acquisition. Do not set a rigid order of classes: inventory first, then seize opportunities that generate business.
+4.6 — Acquisition principles
+Consultant prompt: What ownership and integration approach would you adopt?
+Reference dialogue / expected reasoning: Acquire control rather than minority stakes: minority ownership limits influence and later purchases may cost more because of value created by the Group. Leave up to 25% to key managers. Preserve entrepreneurial autonomy, with essential oversight but no suffocating governance. Keep acquired names for four years or longer with “Member of … Group”. Consider credible Latin American markets as well as Spain; learner expressed reservations about Bolivia and Paraguay, to be tested objectively rather than assumed as fact.
+5. Inventory of insurance fields
+Ask the learner to review this inventory before discussing services. This is a practical competency map, not a regulatory classification. Motor is excluded from professional adjusting; technology may later cover it. Parametric verification was subsequently rejected as a standalone service.
+Property and engineering
+Residential property / combined homeowners; SME commercial property; large industrial property; BI; contingent BI; machinery breakdown; CAR; EAR; DSU/ALOP; electronic equipment; completed civil engineering risks; renewable energy; oil, gas and petrochemicals; mining; nuclear risks.
+Liability
+General liability; product liability; product recall and contamination; employers’ liability; professional indemnity; medical malpractice; D&O; environmental liability; construction and decennial liability.
+Marine, aviation and transport
+Marine cargo; hull and machinery; P&I; ports and terminals; shipbuilders’ risks; yachts and pleasure craft; aviation; space and satellites; carriers’ and freight forwarders’ liability.
+Financial and special risks
+Cyber; crime and fidelity; bankers blanket bond; trade credit; surety and guarantees; political risks; terrorism and political violence; kidnap and ransom; intellectual property; legal expenses; event cancellation and non-appearance; film and entertainment; fine art, jewellery and specie; miscellaneous financial loss.
+Agriculture and natural resources
+Crop; livestock; forestry; aquaculture; greenhouses and agricultural installations.
+Life, Accident and Employee Benefits — claims investigation
+Life; personal and occupational accident; health and medical expenses; disability and loss of income; employee benefits; travel.
+Alternative solutions
+Parametric insurance (standalone trigger verification subsequently excluded); extended warranties; equipment performance guarantees.
+Total: 61 candidate fields in the original inventory. The final service boundaries below take precedence over this initial list. Claims investigation in personal lines does not imply establishing a general fraud investigation agency.
+6. Initial service inventory
+Present the initial catalogue in groups, then let the learner review each area separately. This is deliberately broader than the final strategy. The decisions in sections 7–9 supersede conflicting entries.
+Before loss
+Risk surveys and inspections; asset inventories and valuations; BI exposure assessment; supply-chain vulnerabilities; prevention and protection advice; risk monitoring; continuity planning; emergency response plans; pre-loss documentation; alternative suppliers and facilities; loss simulations; emergency and claims training.
+Immediately after loss
+24/7 assistance; initial assessment; specialist mobilization; asset protection; mitigation; emergency repairs; evidence preservation; coordination with emergency services; catastrophe response; activation of continuity plans.
+During adjustment
+Cause investigation; coverage analysis; material damage and financial loss quantification; forensic accounting; fraud detection/investigation; reserves; liability assessment; remote assessment; multidisciplinary coordination; salvage valuation; subrogation identification; expert opinions and litigation support.
+Recovery and reconstruction
+Managed repairs; contractor coordination; machinery procurement; reconstruction management; alternate suppliers; temporary production; salvage disposal; business recovery assistance; reconstruction improvement opportunities.
+After settlement
+Recovery management; post-loss analysis; prevention recommendations; recovery effectiveness; underwriting feedback; monitoring implementation.
+Permanent insurer services
+TPA; claims department outsourcing; claims auditing; reserve reviews; run-off administration; repair networks; statistics and benchmarking; emerging risks; training; technology; international claims coordination; independent second opinions.
+7. Digital and information services
+7.1 — Claims Intelligence Companion
+Consultant prompt: How could we use internal and external data to inform clients neutrally?
+Reference dialogue / expected reasoning: Inspired by the learner’s visit to Marsh and its Risk Companion and Captive Companion. Use naturally accumulated claims data and reliable market information; distinguish sources, coverage, sample limitations and dates. Include loss causes, recovery periods, settlement experience, policy wording ambiguities, claims trends, potential recoveries and anonymized fraud patterns. No independent loss-ratio calculation without premium data; no expensive proprietary cost indices. Sell subscriptions even to non-clients as an entry door. Protect confidentiality and aggregate data appropriately.
+7.2 — Live Claims Companion
+Consultant prompt: Could insurers and insureds follow settlement online?
+Reference dialogue / expected reasoning: Yes: show milestones, outstanding documents, next actions and expected updates; multilingual questions. Role-based access: insurer-only reserves, fraud indicators and privileged information stay restricted. Adjuster remains responsible for accuracy. Reinsurer access only at explicit request of cedant and within authorized scope; no parallel disclosure channel.
+7. Digital and information services (continued)
+7.3 — Claims Ready App
+Consultant prompt: How could we prepare insureds to document a loss before it occurs?
+Reference dialogue / expected reasoning: Integrate a multilingual App into business continuity and emergency plans. Guide notification, safe evidence capture, emergency expense records and documents. Offline capability is desirable. Feed information into Claims Companion. Distribute via insurers’ proposals, policies, websites and QR codes, without paying broker distribution fees. The App can be used regardless of which adjuster is appointed.
+7.4 — Claims anticipation
+Consultant prompt: Should we alert insurers to potentially affected risks after catastrophe events?
+Reference dialogue / expected reasoning: Useful mainly for smaller and medium insurers; large insurers often have their own systems. Technology providers may lack distribution access. Partner rather than build; seek selected commercially justified exclusive distribution rights in Spain and Latin America, with support obligations and professional standards.
+7.5 — Intelligent claims routing and advance payments
+Consultant prompt: How can remote assessment produce a meaningful result rather than another chatbot conversation?
+Reference dialogue / expected reasoning: Verify coverage, estimate damage and classify claims using insurer-approved thresholds. The learner recalled a presentation citing 55 days for simple claims; treat this as anecdotal, not a verified benchmark. The insurer agrees to payment authority, eligibility and limits. Ambiguous coverage, suspected fraud or unreliable estimates go to human review. No invented numeric thresholds or payment guarantees.
+Category
+Advance
+Routing
+1 • Simple
+Automatic if eligible
+Insurer completes settlement
+2 • Intermediate
+Automatic if eligible
+Refer to insurer and loss adjuster
+3 • Major
+No immediate automatic advance
+Refer to insurer and loss adjuster
+Commercialize the technology independently of adjusting appointments, including to smaller adjusters and across insurance classes, including motor. Do not enter motor adjusting itself. Existing vendors may offer relevant components; verify availability and fit through pilots, rather than asserting a complete solution exists.
+7.6 — AI quality control
+Consultant prompt: Should the report-review tool be sold externally?
+Reference dialogue / expected reasoning: No. Internal tool shared with subsidiaries, acquisitions and Latin American partners. Check completeness, calculations, consistency and clarity; qualified adjuster signs off. Use findings to identify training needs.
+7.7 — Comprehensive software platform
+Consultant prompt: Should we build a full claims management platform or separate technology company now?
+Reference dialogue / expected reasoning: Not a priority. Observe the market, test individual tools and collect experience first. Organizational separation remains open.
+8. Professional services: decisions and boundaries
+8.1 — Portfolio review
+Consultant prompt: Would an insurer welcome an independent review of outstanding claims?
+Reference dialogue / expected reasoning: Yes, including validation of insurer AI results. Review reserves, delays and potential recoveries at portfolio level. Do not target named adjusters or market individual second opinions; avoid professional tensions.
+8.2 — Business continuity
+Consultant prompt: Should we manage industrial recovery or build a supplier network?
+Reference dialogue / expected reasoning: Too ambitious. Participate in or review continuity plans from a loss adjustment perspective: realistic recovery times, documentation, BI implications. No advice on specific machinery or new construction; no procurement or reconstruction management.
+8.3 — Education
+Consultant prompt: Should practical claims education be sold?
+Reference dialogue / expected reasoning: No. Free short anonymized videos for risk managers, underwriters and other clients; marketing and professional communication, not paid courses. Internal training remains essential.
+8.4 — Salvage
+Consultant prompt: Should we manage salvage auctions?
+Reference dialogue / expected reasoning: No. Establish salvage value and maintain a directory of reputable recyclers and operators. Avoid sales management and commissions; transparency and independence matter.
+8.5 — Subrogation
+Consultant prompt: Should we pursue recoveries?
+Reference dialogue / expected reasoning: No. Could create disputes with existing clients. Identify and document potential third-party responsibility; specialist lawyers pursue recoveries. Collect statistics on potential recoveries from own files; actual results only if insurers voluntarily provide them.
+8.6 — TPA
+Consultant prompt: Is full claims administration attractive?
+Reference dialogue / expected reasoning: Not a three-year priority. Claims settlement is central to insurer image. Possible later niches include delegated specialty claims, foreign insurers, run-off and warranties. Do not assume TPA is confined to US workers’ compensation.
+8.7 — International coordination
+Consultant prompt: Should we charge an annual access fee for international claims coordination?
+Reference dialogue / expected reasoning: No. Entry door and competitive advantage; single contact, consistent reports and consolidated visibility. Earn individual adjusting fees.
+8.8 — Catastrophes
+Consultant prompt: Should we guarantee mobilization of experts?
+Reference dialogue / expected reasoning: No. Communicate ability to free resources across the network subject to actual availability and local requirements; no guaranteed staffing commitment.
+8. Professional services (continued)
+8.9 — Risk surveyors
+Consultant prompt: Should we enter the risk survey business?
+Reference dialogue / expected reasoning: Act as consultants to independent surveyors and insurers’ SME inspection departments. Provide claims experience, specialist advice and technology: remote guided tablet inspections, drones, AI reporting and other tools. Pool licences and offer paid consulting and pay-per-use/subscription access; do not assume responsibility for the survey.
+8.10 — Asset valuations
+Consultant prompt: Should we offer pre-loss indicative replacement values?
+Reference dialogue / expected reasoning: No. Broker/insured responsibilities and continually changing assets create liability and false assurance. Retain valuation competence for adjustment after a loss.
+8.11 — Reinsurance
+Consultant prompt: Should reinsurers have separate access to claim details?
+Reference dialogue / expected reasoning: No. Respect cedant’s control of disclosure. Access only when explicitly authorized by the insurer.
+8.12 — Product intelligence
+Consultant prompt: Should policy wording experience be shared with insurers?
+Reference dialogue / expected reasoning: Yes, within Claims Intelligence Companion: factual anonymized feedback on ambiguities, exclusions, deductibles and expectation gaps.
+8.13 — Cost indices
+Consultant prompt: Should we create proprietary claims cost indices?
+Reference dialogue / expected reasoning: No. Too many local conditions and claim types; costly to maintain credible statistics. Use existing information and reliable external sources.
+8.14 — Fraud
+Consultant prompt: Should we acquire a fraud investigation agency?
+Reference dialogue / expected reasoning: No. Use AI for pattern detection and flag suspicious elements; specialist firms investigate. Protect professional image and avoid treating flags as proof.
+8.15 — Parametric verification
+Consultant prompt: Should we certify triggers or verify insured loss declarations?
+Reference dialogue / expected reasoning: No standalone service. Trigger-based settlement is intended to be simple; intrusive verification could convey mistrust.
+8.16 — Expert witness
+Consultant prompt: Should we develop arbitration and expert witness services?
+Reference dialogue / expected reasoning: No strategic investment: marginal income and reputational risk.
+8.17 — Temporary claims support
+Consultant prompt: Could we second professionals to insurers during shortages?
+Reference dialogue / expected reasoning: Yes, excluding motor and subject to staff availability. Insurer retains decisions and communications. Distinct from full outsourcing.
+9. Consolidated service decision log
+Use this as a reference for the Game Master, not as an answer sheet visible before discussion. Initial inventory items not explicitly resolved remain open rather than automatically approved.
+Core professional capabilities
+Multiline loss adjusting (excluding motor); post-loss coverage, valuation, quantification, reserves and cause investigation; remote assessment; salvage valuation; documentation of potential subrogation; international catastrophe mobilization when available.
+Commercial opportunities
+Claims Intelligence Companion; Claims Ready; real-time Claims Companion (pricing open); claims routing and advance payment tools; claims anticipation; technology distribution; portfolio reviews and AI validation; paid surveyor consulting and technology access; temporary claims staff support; continuity plan review.
+Marketing / entry doors
+Free short loss videos; international claims coordination without an access fee; professional communication with risk managers and captives without bypassing insurers.
+Internal instruments
+AI report quality control for entire network; shared data and methods; continuous professional training.
+Deferred
+Conventional TPA and delegated claims administration; integrated claims software platform; separate technology company.
+Excluded
+Motor adjusting and motor secondment (motor technology permitted); individual adjuster second opinions; direct industrial recovery, procurement and reconstruction; salvage sales; pursuit of recoveries; pre-loss valuations; direct reinsurer disclosure; proprietary cost indices; specialist fraud investigation; standalone parametric verification; expert witness business.
+Open / not explicitly decided
+Other initial inventory entries, detailed prices, technical vendors, specific acquisitions, country selection, financial targets and legal feasibility.
+10. Remuneration
+10.1 — Professional fees
+Consultant prompt: How should we respond to AI reducing billable hours?
+Reference dialogue / expected reasoning: Benchmark major competitors before changing hourly fees. Examine fixed fees, complexity-based scales, hourly caps and service agreements. Public examples are indicative; actual contracts need bilateral research. Avoid discussing sensitive pricing jointly with competing insurers or adjusters.
+10.2 — Digital services
+Consultant prompt: How should digital tools be priced?
+Reference dialogue / expected reasoning: Assess licence, integration, maintenance and support costs; test subscriptions for intelligence and early warning, insurer licences for Claims Ready, per-claim fees for routing, pay-per-use for survey tools, and margins/revenue shares for distribution. Live monitoring might be bundled or licensed. These are hypotheses, not approved tariffs.
+11. Market intelligence before a business plan
+The learner explicitly rejects drafting a strategic plan before collecting market evidence. The two new executives own the research. Spain is the laboratory and a comparable reference market. Existing local teams are not tasked with the study; the executives consult them selectively during visits when useful.
+A — Market size: Premiums and claims by class, growth and corporate penetration.
+B — International competitors: Presence, competencies and reach of major firms.
+C — Local adjusters: Number, size, ownership, specializations and reputation.
+D — Insurer attitudes: Satisfaction with existing services, obtained through interviews.
+E — Gaps: Missing competencies, services and technology.
+F — Potential income: Addressable demand and realistic revenue estimates.
+G — Entry mode: Direct presence through acquisition versus professional partner.
+H — Candidates: Potential acquisitions and partnerships.
+I — Country context: Political and macroeconomic conditions, inflation, FX and investment risks.
+J — Legal status: Licensing, registration, qualifications, independence and ownership restrictions.
+K — Insurtech: Technology providers and partnership opportunities.
+L — Talent (consultant addition): Availability of specialists and qualified professional staff.
+Research method: AI-assisted public research with source verification; confidential interviews and direct meetings; test assumptions rather than invent figures. CNO leads professional market research and network opportunities; CIO leads technology research and commercial evaluation; jointly develop the future plan. No country ranking or hypothetical revenue figures are required in this Lab.
+12. Governance and entrepreneurial incentives
+12.1 — Board and management
+Consultant prompt: Is additional Board approval needed for the preparatory budget?
+Reference dialogue / expected reasoning: No. Global budget and strategic ambition already approved. Management conducts project within authority and reports progress and expenditure at Board meetings; major transactions follow applicable approval rules.
+12.2 — Equity incentives
+Consultant prompt: How should the two executives participate in value creation?
+Reference dialogue / expected reasoning: Board discusses shareholder participation before recruitment. Both invest a small amount immediately and receive options exercisable over three years at prices to be defined. Existing executives own 40%; fund finances through equity and credit line. Board/shareholders determine percentages, dilution, exercise prices and departure terms. Align interests with overall Group performance.
+13. Final exercise — SWOT
+Invite the learner to prepare or critique a SWOT before any business plan. Treat it as a living working instrument for both executives, revisited as evidence arrives. The reference assessment below contains hypotheses, not verified market facts.
+Strengths
+Established Spain/Latin America presence; insurer relationships; funding and supportive Board; management share ownership; Property and BI expertise; professional identity; clear ambition.
+Weaknesses
+Gaps in insurance competencies; modest international brand recognition; key-person dependency; hourly fee model; limited technology commercialization experience; two executives not yet recruited; acquisition integration and management overstretch; current management may struggle to adapt to the new Group size; need for continuous training across network.
+Opportunities
+Potentially fragmented markets; specialist acquisitions; international expansion of Spanish clients; AI and insurtech; technology providers needing distribution; demand for faster settlement; claims intelligence; affordable tools for smaller insurers, adjusters and surveyors; learning organization built on shared knowledge.
+Threats
+International competitors; insurer-owned technology; vendors bypassing Group; talent shortages; political and economic instability; FX; excessive acquisition prices; cybersecurity and confidentiality; automation reducing conventional assignments; rapid obsolescence of knowledge.
+Final learner additions: (1) existing management must adapt to the expanded size and complexity of the company, including delegation and respect for entrepreneurial autonomy; (2) continuous training and upgrading of knowledge are indispensable. These are strategic human-capital challenges, not merely HR matters.
+14. Completion and implementation
+End after the learner has reviewed the SWOT. Summarize their decisions and rationale, including disagreements with the consultant. Do not request a business plan or launch a second part. The future executives, not the student, would gather evidence and develop the actual plan.
+Implementation: store case facts, prompts and reference responses separately. Track the current topic and learner decisions; deliver one prompt per turn. Allow revisiting earlier choices, as occurred in the original dialogue. The reference response is guidance, not a mandatory correct answer. Evaluate qualitatively: professional independence, commercial realism, disciplined sequencing, innovation, management and awareness of uncertainty.
+Closing message: the learner has defined the foundations for a technology-enabled international loss adjusting group without sacrificing professional identity or pretending that market research has already been completed.

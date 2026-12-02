@@ -1,0 +1,185 @@
+Risk Inspection
+From Traditional Surveys to Continuous Risk Intelligence
+NUVIA Decision Lab | Implementation document for Ipshita | English master | 26–27 November 2026
+Purpose and scenario
+The learner takes the role of Managing Director of a Spanish limited company founded three years ago by three engineers. Ownership: private investors and families 30%, management 30%, business angels 40%. The company has seven engineers and provides Property/Business Interruption risk inspections, including earthquake construction and flood protection expertise. It is preparing to expand into Latin America and develop its technological capabilities.
+Learning method
+A guided dialogue, not an examination. The Game Master acts as independent consultant; later, the Network Manager speaks directly. The learner makes decisions, challenges proposals and receives a constructive response before the next question. Reference responses below are examples, not compulsory answers. Do not reveal them in advance. Accept other defensible strategies and adapt later questions accordingly.
+Implementation
+Present one decision at a time. Carry forward the student’s decisions, especially budget, partner autonomy, confidentiality, human professional responsibility and the scope of services. Use simulated companies and assignments, not real claims about named organizations. Avoid introducing unnecessary committees, policies or complex scoring. At each session close, briefly summarize the learner’s decisions. At the end, give qualitative feedback and a management roadmap.
+Editorial note: Sessions 1–6 are reconstructed from available records and are not a verbatim transcript; placement of some earlier themes is editorial. Sessions 7–10 preserve the substantive sequence of the available dialogue in condensed implementation form. All illustrative partner and client situations are fictional.
+Session 1 – Understanding your company
+1.1 – Company profile
+Game Master / manager: Describe the organization, ownership, expertise and strategic ambitions.
+Reference response – Managing Director: We are a Spanish limited company, three years old, founded by three engineers. Seven engineers; shareholders: private investors/families 30%, management 30%, business angels 40%. Our expertise includes Property/BI, earthquake construction and flood protection. We want to expand into Latin America.
+1.2 – Management capacity
+Game Master / manager: How would you organize growth without distracting engineers from client work?
+Reference response – Managing Director: Strengthen management with two new colleagues: one for network development in Latin America and one for technology. The Board approves a development budget; management allocates resources.
+1.3 – People and ownership
+Game Master / manager: Would making specialists shareholders improve retention?
+Reference response – Managing Director: Do not transform a limited company into a partnership indiscriminately. Unequal contributions to company value may create tension between shareholder-specialists. Recognize professional contributions without assuming equity is the answer.
+1.4 – International working conditions
+Game Master / manager: How do we retain engineers who spend much time away from home?
+Reference response – Managing Director: Consider families as well as employees. Help spouses, children or parents understand and take pride in the company. Assess difficult assignments and personal safety carefully, including the specific risks women engineers may face; do not assume all destinations are appropriate for every assignment.
+Learning focus: distinguish ownership, management and professional roles; growth depends on people as well as technical competence.
+Session 2 – Understanding the existing business model
+2.1 – Client relationships
+Game Master / manager: What is the value of an independent risk inspection?
+Reference response – Managing Director: The client’s engineers remain responsible for the premises. Our inspection provides an additional independent assessment for clients, insurers and brokers, not a substitute for their own management.
+2.2 – Pricing and incentives
+Game Master / manager: How can we align commercial terms with better services?
+Reference response – Managing Director: Consider agreed lump-sum arrangements and client incentives rather than simply selling time. Existing mission budgets and annual programs provide a natural foundation.
+2.3 – Expanding expertise
+Game Master / manager: How can the company benefit from new industrial technologies and market developments?
+Reference response – Managing Director: Create a Technological Observatory; integrate relevant capabilities with Risk Companion where useful; explore joint marketing and common education with partners. Consider ESG where relevant to risk engineering.
+Learning focus: understand the existing model before proposing new services; build complementary capabilities and avoid duplicating client responsibilities.
+Session 3 – Remote guided inspections
+3.1 – Remote versus physical
+Game Master / manager: When would a remote inspection be appropriate?
+Reference response – Managing Director: Use prior inspections and local engineering expertise where available. Remote checks can complement physical visits; do not assume a remote approach is adequate for all risks.
+3.2 – Small enterprises
+Game Master / manager: Could guided remote inspection open a new market?
+Reference response – Managing Director: Yes, including drone support where appropriate. Accumulate about one year of survey experience before standardizing an SME methodology. Learn from the practical difficulties rather than designing everything centrally at the outset.
+3.3 – Professional boundaries
+Game Master / manager: Who decides whether the evidence is sufficient?
+Reference response – Managing Director: An engineer determines whether more information or a physical visit is needed. The insured remains responsible for its own risk management.
+Learning focus: choose inspection method according to risk and evidence, not technological novelty.
+Session 4 – Drones and thermal imaging
+4.1 – Access to technology
+Game Master / manager: Should every engineer carry and operate drone equipment?
+Reference response – Managing Director: Use qualified local drone operators where practical. Avoid unnecessary investment and travel complications; assess local permissions, safety and suitability for the specific mission.
+4.2 – Commercial use
+Game Master / manager: How could new imaging techniques be incorporated into the service?
+Reference response – Managing Director: Use them when they provide meaningful additional information. Consider lump-sum client arrangements and incentives. Do not make expensive technology a universal requirement.
+4.3 – Shared learning
+Game Master / manager: How do we capture experience from these tools?
+Reference response – Managing Director: Use the Technological Observatory and common education with partners to share practical findings. Human engineers interpret the evidence.
+Learning focus: evaluate tools by their usefulness and cost; access expertise locally rather than owning every capability.
+Session 5 – Satellite imagery and geographical information
+5.1 – Site context
+Game Master / manager: How can geographical information complement inspection?
+Reference response – Managing Director: Use relevant satellite and geographical information to understand site exposure, flood and earthquake context and other surrounding hazards. Integrate useful information into the existing risk tools rather than creating isolated applications.
+5.2 – Additional services
+Game Master / manager: Should we extend our assessment to loss and business interruption estimates?
+Reference response – Managing Director: The insured remains responsible for its loss and BI estimates. We may offer optional Assisted Loss Scenario Analysis on an hourly basis, clearly distinguishing assistance from responsibility for the figures.
+5.3 – Knowledge and communication
+Game Master / manager: How can we make findings useful to colleagues and clients?
+Reference response – Managing Director: Explore integration with Risk Companion, joint marketing and common partner education; incorporate ESG issues when pertinent. Use clear reports and practical debriefs.
+Learning focus: distinguish hazard intelligence from loss estimation and responsibility; avoid scope creep.
+Session 6 – AI-assisted preparation of risk survey reports
+6.1 – Report structure
+Game Master / manager: How should AI help prepare the inspection report?
+Reference response – Managing Director: Standardize the report structure, including an executive summary of less than one page. AI can organize observations, challenge assumptions and suggest recommendations. The engineer controls the final content.
+6.2 – Professional integrity
+Game Master / manager: How do we protect engineers from an AI-generated report that misrepresents their findings?
+Reference response – Managing Director: Our engineers are intelligent and proud of their profession. They will not accept a report cooked by AI that does not correspond to their views and conditions. They retain final professional responsibility.
+6.3 – Sharing experience
+Game Master / manager: How can we preserve the human dimension of reporting?
+Reference response – Managing Director: Maintain human debriefs and encourage Stories from the Field, transmitting experience that standardized reports alone may not convey.
+Learning focus: AI supports judgment; it never substitutes for the engineer’s professional responsibility.
+Session 7 – AI professional assistant for risk engineers
+7.1 – Strategic asset
+Game Master / manager: Should the assistant be sold to clients or retained internally?
+Reference response – Managing Director: Keep it inside the company and its partners. Competitors will have their own assistants. Selling it externally creates a continual maintenance burden and potential danger if information is wrong.
+7.2 – Feeding the assistant
+Game Master / manager: Central team or direct engineer contributions?
+Reference response – Managing Director: Use an AI assistant to identify reusable material in inspection reports, avoiding extra work for field engineers. One engineer at Headquarters periodically reviews findings and decides what to incorporate. Protect client confidentiality and preserve context.
+7.3 – Proactive briefing
+Game Master / manager: Should the assistant automatically prepare a mission briefing?
+Reference response – Managing Director: Yes. When an engineer prepares a mission, automatically deliver relevant information about processes, hazards, prior experience and technological developments.
+7.4 – On-site use
+Game Master / manager: Should engineers consult AI openly in front of clients?
+Reference response – Managing Director: First ask the accompanying engineer for information. Then invite joint exploration: “Let’s have a look at my assistant to see whether we have any information on this issue.” Respect the local engineer’s knowledge.
+7.5 – Human network
+Game Master / manager: What if AI cannot answer but a colleague can?
+Reference response – Managing Director: KISS: no complicated procedures; direct contact.
+7.6 – Continuous education
+Game Master / manager: Should the assistant personalize updates on relevant technological developments?
+Reference response – Managing Director: Yes. Encourage personalized professional learning. No decision was made on mandatory training requirements.
+Outcome: a proactive internal assistant combining validated knowledge, human expertise and personalized education.
+Session 8 – The evolution of the business model
+8.1 – Remuneration
+Game Master / manager: Should AI productivity gains change the pricing model?
+Reference response – Managing Director: We already submit budgets before inspections; some clients have annual budgets with a list of inspections. Generalize this practice.
+8.2 – Continuous monitoring
+Game Master / manager: Should we offer ongoing monitoring between visits?
+Reference response – Managing Director: Most clients have their own engineering departments. Inspections are an additional security measure. Do not impose our presence; maintain a communication line for consultations.
+8.3 – New markets
+Game Master / manager: How can we diversify beyond insurance?
+Reference response – Managing Director: As we grow, recruit an engineer with commercial capabilities to systematically canvass industrial companies, banks, funds and other relevant markets. Develop self-inspection for small businesses, sold directly, through affinity groups or insurers.
+8.4 – Self-inspection
+Game Master / manager: Prevention for owners or underwriting for insurers?
+Reference response – Managing Director: Both. Owners gain protection against damage and BI, potentially better insurance premiums and practical improvements. Insurers save inspection costs, improve portfolio quality and reinforce a modern reputation. Only the owner communicates results to the insurer; no automatic disclosure by us.
+8.5 – Pilot
+Game Master / manager: Should we finance a prototype or involve an insurer?
+Reference response – Managing Director: Ask an engineer to develop the dialogue with ChatGPT, without programming, and test it at his favorite restaurant. Obtain consent, use appropriate data safeguards and validate results professionally.
+8.6 – Final report
+Game Master / manager: Could straightforward self-inspections be fully automated?
+Reference response – Managing Director: I trust AI, but the ultimate decision must be made by an engineer. Every report requires professional validation.
+Outcome: affordable AI-guided self-inspection with engineer review, optional further information or physical visit, and client-controlled disclosure.
+Session 9 – Implementing the transformation
+9.1 – Leadership
+Game Master / manager: Do we need a Chief AI Officer or new structure?
+Reference response – Managing Director: No. Two additional management members have already been hired: Network and Technology.
+9.2 – Priorities
+Game Master / manager: Who establishes the implementation program?
+Reference response – Managing Director: Invite technologically enthusiastic leading engineers to Headquarters, with Latin America participating via Teams. Ask them to reflect before the meeting. Hear their ideas first, then management’s. The Technology Officer develops the program.
+9.3 – Budget
+Game Master / manager: Should every initiative need individual approval?
+Reference response – Managing Director: The Board has approved a development budget, to be split between network and technology. The Technology Officer knows the total and presents how he intends to use the money to management.
+9.4 – Progress
+Game Master / manager: How should we measure success after a year?
+Reference response – Managing Director: Technology is a medium-term project: too early for immediate measurement, too fast-moving for rigid long-term planning. First results should appear after a year. Restaurant self-inspection might produce early encouragement; the Observatory and assistant take longer. Show the existing Project Development Program slide with planned and actual progress.
+9.5 – Adoption
+Game Master / manager: How should we handle engineers who do not use the tools?
+Reference response – Managing Director: Announce the meeting and main topic six months ahead. Ask each engineer to report positive and negative experiences. This encourages experimentation. Incentives may help; ultimately, we may not be able to work with engineers who refuse essential tools once demonstrated and supported.
+Outcome: participation before prescription, delegation, pragmatic budgeting and evidence-based adoption.
+Session 10 – Building an international network
+10.1 – Country strategy
+Game Master / manager: Which countries and partners should we prioritize?
+Reference response – Managing Director: Start with an overview by country: why it matters, opportunities and recommendations. Do not begin with abstract profiles of individual engineers. Identify potential partners via websites and make appointments before the first trip. Existing international clients alone cannot sustain the network. The Network Manager must act assertively within his authority.
+Simulated preliminary market overview: Brazil – diversified industry and Portuguese-speaking capability; Mexico – manufacturing and cross-border programs; Colombia – energy, food and Andean opportunities; Chile – mining and natural hazards; Argentina – agribusiness and energy. These are scenario assumptions, not verified current market research.
+10.2 – Exploratory mission
+Game Master / manager: Report on prospective local companies after the first trip.
+Reference response – Managing Director: In the scenario, two Brazilian companies are complementary; Mexico offers established insurance contacts; Colombia shows interest in technology; Chile has mining specialization but limited initial interest; Argentina offers established local clientele. Recommendations are provisional and based on actual cooperation rather than interviews alone.
+10.3 – Evaluating people
+Game Master / manager: What personal qualities should we look for in partners?
+Reference response – Managing Director: Be practical. Use our Spanish multinational’s inspection program in these countries. Select local partners and accompany their engineers. Observe their work and company atmosphere while they discover our technology. A quarter spent doing this is a good investment.
+10.4 – Culture
+Game Master / manager: Can professional standards be universal while behavior adapts locally?
+Reference response – Managing Director: Exactly. It goes without saying. Local engineers understand their own clients; relationship-building and diplomacy may differ. Maintain the same integrity and quality.
+10.5 – Economics
+Game Master / manager: Should we charge fees or commissions?
+Reference response – Managing Director: Before remuneration, agree the basis for collaboration, particularly reciprocal use and evaluation of technology. Do not prematurely settle the economic model.
+Session 10 – Continued
+10.6 – Reciprocal technology
+Game Master / manager: Should partners adopt a common technological platform?
+Reference response – Managing Director: We are at an early stage. Partners may examine and try our tools voluntarily, then evaluate them. For our international clients they must use our assistant. We will examine their solutions as well. After six months evaluate results and discuss cooperation. Partners are not subsidiaries.
+10.7 – Exclusivity
+Game Master / manager: Should we adopt a universal non-exclusive partnership rule?
+Reference response – Managing Director: No general principles are needed. If a partner lacks technology, local presence or contacts, cooperate with other companies. If the partner cannot accept this, look for an alternative. Complementary local companies might even decide to merge.
+10.8 – Business in both directions
+Game Master / manager: Should we invite partners to Headquarters and introduce them to our contacts?
+Reference response – Managing Director: First I will accompany you on your next trip for a second opinion. My presence also reinforces our commitment. Business can eventually flow from local partners to the international network as well as the reverse.
+10.9 – Developing an international executive
+Game Master / manager: What should I do differently in future missions?
+Reference response – Managing Director: Expand your interests. On the next trip to Brazil, Argentina and Chile, take your wife, if she wishes; the company pays for her trip. Announce the visit and spend a few days discovering the countries. Show genuine interest in culture and landscapes. Read local authors: Jorge Amado, Borges or Cortázar, Isabel Allende or Gabriela Mistral. Adapt your Spanish accent sensitively and learn some Brazilian Portuguese.
+10.10 – Exchanges
+Game Master / manager: Should engineers spend time working alongside colleagues abroad?
+Reference response – Managing Director: Definitely. This interaction is more important than big meetings where interaction is limited. Use real assignments to facilitate reciprocal professional and cultural learning.
+Outcome: build a network of independent entrepreneurs through actual cooperation, reciprocity, cultural curiosity and personal trust.
+Game Master – Final assessment
+The student has explored the transformation of a professional services company without losing its identity. The final assessment should reflect the student’s own decisions and reasoning, not simply compare them to the reference responses.
+Core learning outcomes
+KISS: experiment before investing; avoid bureaucracy and premature rules.
+Professional dignity: AI assists; engineers remain responsible for conclusions.
+Collective intelligence: capture experience, validate knowledge and facilitate direct contact.
+Client respect: independent assessments supplement rather than replace client responsibilities.
+Entrepreneurship: build new services through practical pilots and mutually beneficial relationships.
+Delegation: managers decide within their competence and consult where appropriate.
+International management: common professional standards, cultural adaptability and genuine curiosity.
+Human development: working together, mentoring, language, literature and family can build trust beyond formal meetings.
+Instructions for the Game Master
+When the student challenges a proposal, acknowledge the reasoning and revise the scenario. Preserve the distinction between a partner and a subsidiary. Do not automatically impose exclusivity, fees, common technology or a particular investment sequence. If an answer is ambiguous, ask one focused question. Keep feedback constructive; no marks or examinations are required.
+Closing reflection
+Technology allows us to share knowledge. Human relationships create the willingness to share it. The broader objective is to develop engineers into international executives who can combine technical competence, entrepreneurial judgment and human understanding.

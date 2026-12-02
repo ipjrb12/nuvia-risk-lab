@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft, ArrowRight, Briefcase, ChefHat, ShieldAlert, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, LineChart, MessageCircle, Network, Scale, SlidersHorizontal, Target, Users } from "lucide-react";
+import { ArrowLeft, ArrowRight, Briefcase, Building2, Plane, Globe2, ScanSearch, Lightbulb, Rocket, ChefHat, ShieldAlert, Check, ClipboardList, FileSearch, GitCompareArrows, Landmark, LineChart, MessageCircle, Network, Scale, SlidersHorizontal, Target, Users } from "lucide-react";
 import { Link, useParams } from "react-router-dom";
 import { apiGet } from "@/lib/api";
 import BrandHeader from "@/components/BrandHeader";
@@ -9,7 +9,7 @@ import { BrokingWorkspace, CaptiveWorkspace, ClaimsWorkspace, CorporateWorkspace
 import CaseConsole from "@/components/CaseConsole";
 import { fallbackSections, type SectionInfo } from "@/lib/decisionLab";
 
-const ICONS = { conversation: MessageCircle, investigation: FileSearch, analytical: SlidersHorizontal, strategy: Network, comparison: GitCompareArrows, board: Users, negotiation: Scale, committee: LineChart, career: Briefcase, business: ChefHat, cyber: ShieldAlert };
+const ICONS = { conversation: MessageCircle, investigation: FileSearch, analytical: SlidersHorizontal, strategy: Network, comparison: GitCompareArrows, board: Users, negotiation: Scale, committee: LineChart, career: Briefcase, business: ChefHat, cyber: ShieldAlert, resilience: Building2, expat: Plane, expansion: Globe2, inspection: ScanSearch, innovation: Lightbulb, venture: Rocket };
 
 const OBJECTIVES: Record<string, string[]> = {
   "family-underwriting": ["Identify and analyse household risks", "Evaluate prevention and retention options", "Compare insurance terms and coverage", "Make and justify a recommendation"],
@@ -24,6 +24,12 @@ const OBJECTIVES: Record<string, string[]> = {
   "career-decision": ["Examine strategy, financial strength and culture", "Weigh family considerations and personal priorities", "Test key assumptions before committing", "Decide what to ask, negotiate or walk away from"],
   "restaurant-owner": ["Spot overlooked property, liability and people risks", "Distinguish prevention, insurance and resilience", "Set justified priorities with a limited budget", "Keep the restaurant operating after a setback"],
   "restaurant-cyber": ["Prioritise the first critical steps in an incident", "Use the insurer's specialist assistance", "Communicate with customers accurately and calmly", "Keep essential services running safely"],
+  "corporate-risk-manager": ["Build trust and foster mature risk thinking", "Keep risk ownership with operations and governance", "Separate fact, estimate, opinion and confidence", "Know when to act, delegate, wait or stop"],
+  "international-assignment": ["Assess family readiness and involve your spouse", "Develop cultural intelligence and language", "Negotiate a clear expatriate mandate", "Lead without authority and respect governance"],
+  "claims-expansion": ["Identify classes and adjacent services", "Protect independence and professional identity", "Evaluate technology, acquisitions and partnerships", "Define the evidence needed before investing"],
+  "risk-inspection": ["Choose inspection methods by risk and evidence", "Keep engineers responsible for conclusions", "Pilot new services before investing", "Build a network of independent partners"],
+  "reimagining-insurer": ["Connect innovation projects into an ecosystem", "Balance investment and mutual identity", "Combine young talent with established managers", "Prepare an executive response and board proposal"],
+  "noventis-mga": ["Recognize underserved markets", "Validate a concept with research and brokers", "Assess financial scenarios and investors", "Design governance, succession and culture"],
   broking: ["Understand the client's needs and risk profile", "Compare insurer options and terms", "Negotiate terms, coverage and price", "Recommend and justify the placement"],
 };
 
@@ -48,7 +54,7 @@ export default function Section() {
           <div data-testid="section-hero-copy">
             <Link to="/#modules" data-testid="section-back-link" className="mb-10 inline-flex items-center gap-2 text-sm font-semibold text-white/65 transition-colors hover:text-white"><ArrowLeft size={16} /> Back to Decision Lab</Link>
             <div data-testid="section-hero-eyebrow" className="mb-5 flex items-center gap-3 text-xs font-bold tracking-[0.2em] text-[#65e6e8]"><Icon size={17} /> {section.eyebrow}</div>
-            <h1 data-testid="section-hero-title" className="max-w-3xl font-heading text-5xl font-semibold leading-[1.02] tracking-[-0.05em] sm:text-7xl">{section.title}</h1>
+            <h1 data-testid="section-hero-title" className={`max-w-3xl font-heading font-semibold leading-[1.04] tracking-[-0.05em] ${section.title.length > 40 ? "text-4xl sm:text-5xl" : "text-5xl sm:text-7xl"}`}>{section.title}</h1>
             <p data-testid="section-hero-description" className="mt-7 max-w-xl text-lg leading-8 text-white/75">{section.description}</p>
             <div data-testid="section-hero-actions" className="mt-9 flex flex-wrap gap-3">
               {family
@@ -76,7 +82,7 @@ export default function Section() {
         {section.slug === "corporate-underwriting" && <CorporateWorkspace image={section.image_url} />}
         {section.slug === "captive-management" && <CaptiveWorkspace />}
         {section.slug === "broking" && <BrokingWorkspace />}
-        {section.group !== "A" && <div data-testid="lab-shell" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]"><div className="flex items-center gap-3 bg-[#0b2846] px-5 py-4 text-white sm:px-7"><Icon size={18} className="text-[#65e6e8]" /><span data-testid="lab-shell-title" className="font-heading font-semibold">{section.title} — Live simulation</span></div><div className="p-4 sm:p-7"><CaseConsole section={section.slug} /></div></div>}
+        {!["family-underwriting", "family-claims", "corporate-underwriting", "captive-management", "broking"].includes(section.slug) && <div data-testid="lab-shell" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]"><div className="flex items-center gap-3 bg-[#0b2846] px-5 py-4 text-white sm:px-7"><Icon size={18} className="text-[#65e6e8]" /><span data-testid="lab-shell-title" className="font-heading font-semibold">{section.title} — Live simulation</span></div><div className="p-4 sm:p-7"><CaseConsole section={section.slug} /></div></div>}
 
         {family && <div data-testid="workspace-preview-shell" className="overflow-hidden rounded-[1.8rem] border border-[#d8e5eb] bg-white shadow-[0_22px_70px_rgba(11,40,70,0.10)]">
           <div className="flex flex-wrap items-center justify-between gap-4 bg-[#0b2846] px-5 py-4 text-white sm:px-7"><div className="flex items-center gap-3"><Icon size={18} className="text-[#65e6e8]" /><span data-testid="workspace-preview-topbar-title" className="font-heading font-semibold">How Level 1 works</span></div><Link to="/miller/discover" data-testid="workspace-enter-level-link" className="rounded-full bg-[#15c5d5] px-3.5 py-1.5 text-xs font-bold text-[#08213a] hover:bg-[#65e6e8]">Enter Level 1</Link></div>

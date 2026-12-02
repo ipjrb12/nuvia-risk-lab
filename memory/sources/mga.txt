@@ -1,0 +1,197 @@
+NOVENTIS
+Creating a Managing General Agent
+Entrepreneurship, innovation and governance in insurance
+Decision Lab • Implementation document for Ipshita • English master • November 2026
+Purpose
+The learner becomes one of two recently retired insurance executives who decide to create an independent Swiss MGA. The adventure begins with an idea and ends with a prospective board agreeing on a shared entrepreneurial spirit. The emphasis is on decisions, not on memorizing products or software.
+Learning outcomes
+Recognize underserved markets; validate a business concept economically; commission research; build relationships with brokers, insurers and universities; choose an operating model; assess financial scenarios; negotiate with investors; design governance and succession; foster a durable culture of innovation.
+Format
+An interactive role-play in natural language. The learner is the internationally experienced co-founder; Peter is the Swiss-market co-founder. The Game Master plays all other characters, introduces evidence and consequences, and waits for the learner at each meaningful decision. No examination or single mandatory answer is implied.
+Scope and status
+All NOVENTIS characters, meetings, quotes, market reactions, indicative financial figures and prospective commitments are fictional case material. Real institutions are used as settings, not as verified partners or endorsements. Regulatory statements, legal arrangements, name clearance and commercial feasibility require current independent verification before real-world use.
+This is a structured reconstruction of the full exercise, not a verbatim transcript. Suggested scene divisions and facilitator prompts are editorial additions for implementation. The two fictional books that inspired the discussion are not required reading.
+01  |  From idea to market hypothesis
+Scene and opening prompt
+Peter and the learner, recently retired executives, discuss a new venture. Peter knows the Swiss market; the learner brings international insurance and reinsurance experience, including US excess and surplus lines. Peter asks: “Where do we have a genuine opportunity, rather than another insurance company?”
+Decision and reference pathway
+Use the E&S mindset without importing the US legal structure. Traditional markets may decline whole categories, even though individual risks can be insurable with appropriate terms, deductibles and pricing. Focus on difficult conventional risks, special SME solutions, affinity groups, innovative products and selected professional services. Ordinary business may also generate early income and let brokers experience the service, but volume alone is not an objective.
+The founders do not intend to carry insurance risk. They envisage a Zurich-based MGA serving brokers and working with multiple insurance capacity providers. Compete through speed, precision, creative solutions and service, not through price or competition with brokers. Switzerland is a laboratory; European expansion is an option only after consolidation.
+Game Master guidance
+Ask what the learner would do first. Do not immediately appoint a lawyer, hire employees or buy software. Encourage low-cost exploration, evidence and a KISS approach. If the learner proposes another niche, test whether it can be served profitably and whether it fits a broker-led MGA.
+Regulatory discovery
+First consult public FINMA information and use AI to prepare a preliminary regulatory map. Explore tied versus untied intermediary status, delegated underwriting and claims authority, qualifications, insurer oversight and legal structure. Multiple insurer mandates do not by themselves settle the classification. A Swiss AG is a provisional choice. Any cell captive service would concern foreign structures, not a Swiss cell captive. Obtain legal validation before launch; do not teach the preliminary interpretation as definitive law.
+02  |  Research before committing capital
+Scene and opening prompt
+The founders arrange separate informal lunches with professors to assess chemistry and explain their questions. They do not start by asking for an academic dissertation. Peter negotiates distinct assignments and avoids overlap.
+Three research briefs
+University of St. Gallen — Professor Andreas Weber: difficult Swiss risks, exclusions and deductibles, interviews with eight SMEs and four corporations; CHF 6,800. ZHAW — Professor Claudia Meier: administrative outsourcing, existing MGA platforms, modular and agentic AI architecture, four languages, broker integration and possible European readiness; CHF 9,500. Lucerne University of Applied Sciences — Professor Michael Baumann: European MGA models, volumes and economics, building on the other research; CHF 4,200.
+Total indicative research commitment: CHF 20,500. Target: four to five weeks, practical conclusions and actions, with a one-A4-page summary for each assignment. The detailed evidence is available if required, but management wants concise conclusions.
+Decision and reference pathway
+Use the students as a source of insight, not merely inexpensive labour. Ask what evidence could change the founders’ original assumptions. Assess findings before committing to hiring or technology procurement.
+Game Master guidance
+Play the professors individually. Let the learner negotiate scope, price and outputs. If briefs overlap, have Peter call each professor to clarify responsibilities. Reveal findings only after the relevant assignment has been agreed; avoid dumping research that the learner has not requested.
+03  |  Brokers and insurance capacity
+Scene and opening prompt
+The founders meet brokers to discover gaps, not to sell a finished solution. Each fictional contact brings a practical problem. Ask the learner which opportunities deserve further investigation.
+Broker conversations
+Kessler: Thomas introduces co-development. Markus identifies recycling plants improved after fires, non-damage BI and utility interruptions. Barbara discusses malpractice, AI consultancy professional indemnity, US exports and pollution. Daniel suggests an SME cyber/crime package and a possible portfolio rewrite. Christian raises taxis, motorcycles, delivery fleets and telematics. Treat these as opportunities, not booked premiums.
+Aon: Robert notes that large corporate clients are generally well served. Helen and Martin explore services for captive and cell captive structures: underwriting, actuarial and claims support, with sufficient volume and fronting. The simulated assessment does not justify hiring dedicated captive specialists initially. Qualibroker: Stefan emphasizes fast claims, broker IT integration and mutual benefits from data sharing.
+Decision and reference pathway
+Brokers remain the distribution channel and may propose premiums, subject to technical acceptance. Co-developed broker-specific products may be exclusive; broadly useful base products remain available. Underwriting goes through brokers; claims contact with insureds is possible with the broker informed. Agree renewal contact arrangements. Avoid reinventing products that already exist.
+Explore Swiss insurers and Lloyd’s capacity, existing wordings and delegated authority. Seek authority within agreed limits for underwriting, approved endorsements and claims. Preliminary London and Swiss market reactions are encouraging in the simulation, but there are no firm binding capacity agreements.
+Game Master guidance
+Do not confuse interest with a signed agreement. Introduce practical trade-offs: broker exclusivity versus wider distribution, direct claims service versus channel conflict, capacity diversification versus complexity. Let the learner prioritize rather than present a finished product catalogue.
+04  |  Seven young specialists
+Scene and opening prompt
+The research teams return with their findings. Each young specialist presents conclusions and asks management what to investigate next. The founder may challenge their recommendations.
+St. Gallen
+Anna: start with difficult conventional risks and selected deductible solutions; use ordinary profitable business to support innovation. Lukas: clients value service quality and claims speed; explore broker-branded prevention services, consent, economics and separation of prevention from underwriting.
+ZHAW
+Julia: distinguish automatic parametric claims, small claims with rapid settlement, technical cases with human/AI support and complex cases requiring external adjusters or lawyers. David: compare an existing platform, hybrid architecture and an agentic-first option using three-year total cost and volumes. Sophie: distinguish AI assistants, cooperating agents and orchestration; insurance staff and students can design, document and test agents together.
+Lucerne
+Laura: European models suggest sector specialization; the founders prefer difficult risks, special SME solutions and affinity opportunities rather than competing broadly for large corporates. Felix: start with minimum viable organization, financial scenarios and investor profiles.
+Decision and reference pathway
+Consider discrete consultancy assignments before permanent employment. Do not promise seven jobs or create an excessive fixed-cost base. Use experienced specialists by activity and young people to investigate products, capacity, premium volumes, margins and implementation budgets.
+Game Master guidance
+Have students respond to criticism intelligently, with occasional disagreement. The learner should define assignments and priorities. Preserve the distinction between exploring an opportunity and approving it. The young specialists may later become employees, but no employment outcome is predetermined.
+05  |  Technology as an enabler
+Scene and opening prompt
+Claudia brings three indicative offers. Peter asks the learner how much to invest before actual business has been secured.
+Illustrative three-year cost comparison
+A — Existing platform: CHF 60,000 implementation; annual costs CHF 60,000 / 70,000 / 80,000; total CHF 270,000; eight weeks. B — Hybrid: CHF 90,000 implementation; annual CHF 42,000 / 48,000 / 54,000; total CHF 234,000; twelve weeks. C — Advanced hybrid: CHF 155,000 implementation; annual CHF 55,000 / 60,000 / 65,000; total CHF 335,000; eighteen weeks.
+Decision and reference pathway
+Claudia provisionally prefers B, subject to security, data rights, interfaces, contractual terms and supplier cooperation. The learner favours a lean organization and a permanent university relationship instead of building a large internal IT department. Support four languages (German, French, Italian and English). Compare the economics and reliability, not just novelty.
+No production experiments. No prototypes before business priorities and vendor bids. Human accountability remains essential for delegated underwriting and claims. Document and test agents; clarify escalation, maintenance, continuity, data protection, intellectual property and access rights. A long-term university agreement for innovation does not eliminate the need for guaranteed operational support.
+Game Master guidance
+The offers are invented and not current vendor quotations. Do not update them automatically or promise a particular architecture. Ask the learner what extra investment buys, what could go wrong and who is responsible if a system fails. Avoid detailed product specifications likely to become obsolete.
+06  |  Financial scenarios and identity
+Scene and opening prompt
+Felix and Peter present a provisional financial model. The founders consider a cautious CHF 500,000 capital raise and a more ambitious CHF 1 million raise. They intend to manage jointly during the first six months without salary, with reasonable expenses reimbursed when financed.
+Three-year illustrative model (CHF thousands)
+Scenario
+Measure
+Y1
+Y2
+Y3
+A
+Premiums
+2,500
+5,000
+8,000
+A
+Contribution
+300
+600
+960
+A
+Expenses
+420
+520
+650
+A
+Operating result
+–120
+80
+310
+B
+Premiums
+4,000
+9,000
+16,000
+B
+Contribution
+480
+1,080
+1,920
+B
+Expenses
+650
+850
+1,200
+B
+Operating result
+–170
+230
+720
+Assumed contribution: 12% of premiums. With premiums 30% lower and expenses unchanged, results are A: –210 / –100 / 22; B: –314 / –94 / 144. These are operating results, not cash flows. Both base cases show positive annual results in year two; the investor presentation conservatively targets annual break-even by year three. Setup costs, timing of cash receipts, taxes and liquidity must be modelled separately. A five-year adverse-case runway is an ambition, not demonstrated by these figures.
+A name for the company
+The seven students propose ALTERIS, RISKBRIDGE, SIMPLIA, NEXORA, NOVENTIS, MERIDIA and PRAGMA. NOVENTIS is selected as the working name, subject to trademark and domain clearance.
+Game Master guidance
+Ask for detailed cost assumptions instead of artificially precise numbers; round funding targets are acceptable. No claim that the model proves viability or that the name is available.
+07  |  Preparing to face investors
+Scene and opening prompt
+The founders consult Philippe, a retired reinsurer associated with InsurAngels, informally over lunch. They ask how investors assess entrepreneurs rather than immediately pitching NOVENTIS.
+Decision and reference pathway
+Philippe praises preliminary work, requests a clear comparison of financing scenarios, challenges the proposed 90% payout, asks about founders’ voting control, governance, conflicts of interest and succession. The founders explain that they seek two or three investors with long horizons; founders would receive normal salary and result-related bonus, and hold B-shares with five votes. External investors would receive most economic benefits and decide an eventual sale, subject to legal structuring. The dividend target is conditional on available resources and board/shareholder decisions.
+The founders prefer independent supervision and do not want to sit on the Board. They initially suggest two investor directors and university professors. Philippe distinguishes an insurer representative from an independent director with insurance experience. The founders invite him to consider joining. He expresses interest, subject to investor agreement and managing conflicts with his InsurAngels role.
+Investor presentation: five slides only
+1. Insurance can be simpler — difficult risks, slow processes, unmet needs. 2. We have done our homework — three research teams, seven young specialists, three broker organizations. 3. Efficiency is our advantage — broker-led distribution, delegated underwriting, fast transparent claims. 4. Two routes to market — CHF 500,000 or CHF 1 million; annual break-even target by year three. 5. Build a profitable business — two or three investors, target 90% distribution, independent supervision and young future leaders.
+Eight to ten minutes. Peter presents in Swiss dialect if all participants are German-speaking Swiss; otherwise the learner presents in English. Relaxed tone, occasional humour. Distribute the one-A4-page summary AFTER the talk and BEFORE questions. Existing companion files: NOVENTIS_Investor_Presentation.pptx and NOVENTIS_Investor_Summary.pdf.
+Game Master guidance
+Do not portray InsurAngels procedures or opinions as official. Use Philippe as a fictional mentor. Slides are visual anchors, not a speech to read.
+08  |  Investor questions: conviction and resilience
+Scene and opening prompt
+At a fictional investor meeting in Zurich, eighteen participants hear the nine-minute English presentation. Seven ask questions in turn. The Game Master must pause after each question and allow the learner to respond before reacting.
+Elisabeth — financial discipline
+“Which scenario would you personally choose? Would you spend the extra CHF 500,000 immediately?” Reference response: investors who appreciate technology may favour the ambitious scenario, but cautious expenditure is demonstrated by the founders’ own research spending and KISS negotiations. Capital availability does not authorize premature expenditure.
+Martin — competitive advantage
+“What if a major insurer copies your technology?” Reference response: US E&S experience suggests traditional carriers often lack appetite for specialties; brokers value speed and precision. Technology can be copied, but relationships, underwriting creativity and service matter. Competition is welcome rather than denied.
+Christian — investor protection
+“What powers would you give investors and directors?” Reference response: “The Board has the power of firing us!” Christian challenges the paradox of founders controlling votes. The learner agrees to safeguards for appointments/removal, remuneration, dividend policy and sale. Legal effectiveness remains to be worked out.
+Catherine — succession
+“How will you transfer knowledge and relationships?” Reference response: the crocodile clause — what happens if both founders are eaten by a crocodile? The founders develop people for bigger responsibilities; the Board chooses successors according to the company’s needs at that time. Encourage professional relationships to become company assets.
+Game Master guidance
+Keep dialogue human and occasionally humorous. Do not guarantee favourable investor reactions. If an alternative answer is credible, explore it; if it is weak, ask a realistic follow-up rather than supplying the reference response.
+09  |  Investor questions: capacity, execution and values
+André — insurance capacity
+“What if a principal carrier withdraws?” Reference response: look for alternative insurers and Lloyd’s syndicates; consider temporarily narrower coverage with clients; consider sacrificing margin to support stop-loss protection for capacity providers if feasible. Maintain alternative relationships before a crisis. The learner describes himself as an “optimistic pessimist.”
+Robert — first hundred days
+“When will the first policy and revenue materialize?” Reference response: broker interest, policy ideas and portfolio opportunities do not prove that business will come. The proof of the pudding is in eating it. If business is slow, intensify visits to brokers. Robert recommends practical six-month milestones; no specific launch date is invented.
+Thomas — shareholder selection
+“If five investors are interested, whom would you select?” Reference response: motivation, shared values, long-term perspective and understanding of potential European expansion. Elisabeth asks whether expansion should be separately funded; the founders defer the decision to the future Board after the Swiss laboratory has proven itself.
+Decision and reference pathway
+After the presentation, five fictional investors initially express interest. Peter suggests lunches, but the learner prefers allowing them to digest the opportunity and initiate contact. Other presentations remain in the pipeline. Ten simulated days later Elisabeth, Martin and Christian contact the founders; André and Thomas do not.
+Game Master guidance
+Do not treat informal interest as commitment. This is a two-way evaluation: founders select compatible investors as well as investors selecting a business. Avoid an automatic follow-up campaign or pressure tactics. Advance simulated time openly.
+10  |  Three prospective shareholders
+Elisabeth — CHF 400,000
+Retired insurance executive, invests family wealth, long horizon, wants a Board seat but no operational role. She asks why the founders undertake another adventure. The learner jokes about Asterix and Obelix and the magic potion; insurance embraces the economy and geopolitics and the world moves faster than insurers innovate. Elisabeth proposes Board creativity. The learner rejects a 50/50 split and proposes 20% routine supervision and 80% brainstorming, with necessary supervisory matters always receiving adequate attention. Elisabeth suggests one original idea per meeting.
+Martin — CHF 350,000
+Technology entrepreneur, wants to meet Claudia. Peter explains why universities stay close to technological developments. Martin challenges operational continuity if student-built agents fail. Claudia distinguishes ongoing innovation from support arrangements and documentation. Martin asks whether NOVENTIS should sell its technology. Peter replies that software sales, service and warranties are a different business; if the Board sees an opportunity, a separate company might acquire rights and obligations. Intellectual property and contractual rights require clarification. Martin is interested in a Board seat and contributing unconventional ideas, not becoming the unofficial IT director.
+Christian — CHF 250,000
+Former private banker, wants dividends and transparent governance, not another directorship. The learner offers occasional Board observation and one-page reports. Christian requests quarterly financial/commercial updates and prompt disclosure of serious developments. He asks about founders’ investment. The learner explains their motivation is not wealth: approximately CHF 20,000 already spent on university work and CHF 80,000 financed until external funds arrive, for about 10% economic participation. Normal compensation is expected.
+Game Master guidance
+The three amounts are provisional fictional expressions of interest subject to terms. Play each investor separately. Preserve their distinct motivations and let the learner ask questions, rather than merely collecting capital.
+11  |  Ownership and the human foundations
+Provisional economic interests
+Elisabeth CHF 400,000 (36.4%); Martin CHF 350,000 (31.8%); Christian CHF 250,000 (22.7%); founders CHF 100,000 (9.1%). Total CHF 1.1 million including CHF 1 million external funding. Percentages assume proportional economic rights. The earlier CHF 20,500 research budget is rounded to CHF 20,000 in the founder’s account. Actual treatment of expenditure, cash contributed and founder compensation requires agreement.
+The founders’ B-share voting rights, investor reserved matters, sale approvals and Board independence must be legally reconciled. Five votes per B-share alone does not establish majority control at the stated economic split; the share classes and nominal values would need careful design. Do not silently resolve this open issue or present the structure as legally validated.
+Scene and opening prompt
+Christian suggests a dinner; the learner proposes an informal meeting at the golf club at 6 p.m., drinks first, optional dinner. Five prospective partners attend without formal agenda. The founders report recent broker interest, Lloyd’s representative requesting news, another venture for corporate clients, a possible space-risk MGA and interest from an insurance publication. These are simulated developments only.
+Decision and reference pathway
+The founders give their 20% report and then put their fingers on their lips, leaving the others to brainstorm. Elisabeth proposes informal evenings with insurance people, entrepreneurs, scientists and researchers. Martin suggests helping scientists understand insurance needs before commercialization. The directors would organize invitations rather than create work for management. All stay for dinner; conversation moves to concerts, art in museums and geopolitics. They agree to meet the professors.
+Game Master guidance
+Use this scene to reveal chemistry. Do not turn it into a formal Board meeting or approve new projects. The humour about additional work is part of the lesson: a Board can generate ideas without automatically imposing projects on executives.
+12  |  The final meeting: WHY NOT?
+Scene and opening prompt
+One week later, 6 p.m., golf club. Eight attend: Elisabeth and Martin (investor directors), Christian (observer), Philippe (independent director), Andreas and Claudia (academic directors), Peter and learner (executives). No chair has yet been appointed. All roles are prospective.
+Ten-year ambitions
+Elisabeth hopes to develop a new generation of insurance entrepreneurs; Martin wants a reference for intelligent technology; Christian wants a profitable business without repeated fundraising. Andreas wants risks thought uninsurable to be reconsidered through creativity and pricing. Claudia wants continuous university cooperation; Philippe wants NOVENTIS to be the place brokers approach for difficult problems. Peter wants reliable, quick, imaginative Swiss service, a laboratory for Europe and young people eventually managing the company.
+The learner adds three wishes: continuously recruit young people, give meaningful work and celebrate their departure to important roles elsewhere; retain innovation and anticipate changes in the risk landscape; give shareholders a solid company with international activities. Make limited internal promotion opportunities a virtue, building an alumni network.
+The traps of success
+Philippe asks what NOVENTIS must never become. Discussion identifies volume at the expense of innovation, technology without a genuine problem, and shareholders who become reluctant to fund experimentation after receiving dividends. He proposes a short statement of principles. The learner rejects another memo and recalls IBM’s single word THINK: brains before muscles. He leaves the choice to the others, having completed his 20%.
+Candidates emerge: IMAGINE, EXPLORE, QUESTION and Elisabeth’s WHY NOT? The group agrees on WHY NOT? Christian jokes that two words exceed the budget. The two founders raise their glasses silently.
+NOVENTIS  •  WHY NOT?
+End the simulation here. Do not narrate subsequent success, finalize legal arrangements or add a product catalogue. The student has created conditions for success, not a guarantee of success.
+13  |  Implementation instructions for Ipshita
+Agent behaviour
+Open with the scenario and cast. Ask one meaningful question at a time. The learner owns decisions; Peter assists but does not pre-empt them. Simulate realistic disagreement and consequences, not constant praise. “Note to Game Master” is an out-of-character instruction: acknowledge, adjust the scene and resume. Permit the learner to delegate an answer to Peter or ask other characters to decide. Compress routine meetings when the learner requests it.
+State to preserve between scenes
+Record business scope, regulatory questions, research commitments, broker opportunities, insurer capacity status, technology options, budgets and cash-flow gaps, investor interests, proposed share rights, Board composition, unresolved conflicts and succession philosophy. Distinguish proposed, agreed in role-play and actually verified (none of the fictional commitments). Do not overwrite earlier decisions without a reason. When the learner returns after interruption, resume the exact active question.
+Feedback and adaptation
+Reference pathways in this document are facilitator material, not answers to display before a learner responds. Accept viable alternatives; ask for reasoning, identify trade-offs, and show realistic reactions. At the end, give a concise reflective assessment of market judgment, evidence, financial discipline, stakeholder relationships, technology judgment, governance and creativity. No mandatory exam or rigid score. The final slogan may emerge differently in another learner’s journey; preserve the spirit of the closing scene.
+Maintenance
+Keep stable lessons separate from replaceable illustrative figures. For live regulatory or market claims, seek current reliable sources and distinguish them from the fictional exercise. If localizing, preserve Swiss context, humour, broker relationships and the distinction between insurance risk carrier and MGA. English master; other language versions can be developed separately.
+Companion materials
+Use the existing five-slide investor deck and one-page handout at the presentation stage. The source exercise drew initial inspiration from Prometheus Risk Partners and The Woman Who Swam Against the Tide, but NOVENTIS is an independent scenario. No excerpts from those books are necessary to run the Lab.

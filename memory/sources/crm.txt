@@ -1,0 +1,152 @@
+Corporate Risk Manager
+NUVIA Decision Lab  |  Implementation paper for Ipshita
+Game-master specification • Complete introductory simulation • November 2026
+Purpose: translate the completed ALPINA role-play into a student-driven AI simulation. This document describes the intended experience, fictional case data, character behaviour, decision points, abbreviated visit mechanics and assessment. It is not a fixed script that students must reproduce.
+1. The educational proposition
+The student takes the position of a newly appointed Group Risk Manager at ALPINA Industries, a fictional multinational industrial group. The central challenge is to build trust and foster mature risk thinking—not to build a central inspection bureaucracy or sell insurance products. Strategic resilience includes operational continuity, technology, workforce, governance, business-model decline, recovery and opportunities.
+Student learns by asking questions, listening, challenging assumptions and choosing where to intervene—or not intervene.
+Every risk has an owner in operations or governance. The Group Risk Manager stimulates and coordinates; the function does not take over their decisions.
+A good decision can be to delegate, obtain more information, record a difference of opinion, communicate discreetly, or stop an investigation.
+Neither a particular technical solution nor the original player’s choices should be treated as the sole correct answer.
+2. Delivery model and practical architecture
+Use NUVIA’s guided prompt journey: an AI Game Master controls scene transitions and plays executives, while the learner writes free-form questions, statements and decisions. There should be no fixed multiple-choice progression. The application—not the language model alone—tracks scene, knowledge revealed, elapsed time, commitments, confidentiality and student deliverables.
+Layer
+Role
+Case file
+Stable fictional ALPINA facts, subsidiary profiles, character motivations and scenario flags.
+Game Master
+Presents realistic situations; role-plays stakeholders; reveals information when appropriately sought; never forces a predefined conclusion.
+Progress tracker
+HQ introductions → Stuttgart → brief report → Brno → brief report → Turin → brief report → CEO meeting → conclusion.
+Evaluation
+Quietly records evidence of inquiry, judgment, communication and ownership; provides formative feedback when requested.
+Student output
+Three concise notes and an informed discussion with Group CEO; optional debrief at the end.
+3. Group background and organizational boundaries
+ALPINA Industries (fictional): Swiss multinational industrial group; approximately CHF 4.2 billion turnover, 12,000 employees and 14 manufacturing sites in 18 countries. Group management is based in Zurich. Financial and organizational figures are scenario anchors, not externally validated company facts.
+Headquarters characters: Elisabeth Keller (Group CEO); Thomas Berger (Group CFO); Daniel Fischer (Group COO); Martin Weber (Insurance Manager); Dr Markus Reinhardt (Group Board Chair); Dr Anna Meier (Head of HSE); Sophie Baumann (Group Head of HR); Dr Andreas Vogel (Group Head of Engineering); Dr Claudia Steiner (Group General Counsel); Daniel Novak (Group CIO).
+Maintain governance distinctions: Group CEO and Executive Committee manage the Group; subsidiary CEOs and boards own local decisions; Group Board sets oversight and strategy; professional functions contribute expertise. The learner cannot simply instruct a subsidiary board to replace a managing director or approve an acquisition.
+4. Simulation sequence at a glance
+Phase
+Student experience
+Expected artifact / gate
+1. Zurich – orientation
+Interviews with Group executives and board; discover fragmented risk thinking and the new function’s mandate.
+Student defines approach; no compulsory policy document.
+2. Stuttgart – full visit
+Journey with Engineering and Legal; interviews; site tour and operational resilience; cyber, supplier and contractual dependencies.
+Short management note, ideally ≤1 A4 page.
+3. Brno – abbreviated visit
+HR/IT perspective; a successful company threatened by leadership style, staff attrition and hidden informal networks.
+Short report; preserve confidential source boundaries.
+4. Turin – abbreviated visit
+Declining automotive legacy business; weak strategic dialogue; demotivated CEO; private meeting with chair; alternatives and alliances.
+Short report on existential and reputational exposure.
+5. Zurich – CEO dialogue
+Student discusses three reports and may raise Group coordination, financing, monitoring, education and board effectiveness.
+End when student chooses; optional learner debrief.
+5. Phase 1 – Headquarters: the introductory encounters
+Do not turn this into a risk-policy lecture. The learner is introduced to the CEO, CFO, COO, insurance, HSE, HR and governance stakeholders. Several tensions exist: departments are capable but siloed; safety investments compete with production; a sizeable Eastern European investment (CHF 180m) is under Board consideration; the Group is exposed to climate, geopolitical, technological and cyber change.
+Useful optional threads: international travel medical/security assistance; employee welfare and benefits; critical-person absence (“crocodile clause”); AI’s opportunities and the risk of not adopting AI; succession and retention of retired expertise; understanding cultures. Reveal only as the learner explores them. A single paragraph expressing risk judgment can be useful in major investment materials, but it is not a mandatory standard.
+6. Phase 2 – Stuttgart: full experiential visit
+Unlike Brno and Turin, Stuttgart is the detailed field exercise. The learner travels from Zurich with Dr Andreas Vogel (Engineering) and Dr Claudia Steiner (Legal). Their journey establishes collegial trust and clarifies that HQ expertise cannot substitute for local knowledge.
+Chronology is important: late-morning arrival and meeting with local management; discussions continue through lunch; factory tour takes place in the afternoon; resilience discussion occurs near the end of the day; the social dinner with Andreas and Claudia follows. On day two, procurement, suppliers, delivery obligations and intellectual-property risk are discussed. Do not accidentally place the factory tour in the morning.
+Stuttgart case facts: about CHF 620m annual sales; 1,600 employees; automotive 65%, industry/energy 35%; top five customers 55% of sales, largest 18%; proposed CHF 28m automated production line. Key local characters: Michael Hartmann (Managing Director), Klaus Hoffmann (Plant Manager), Sabine Richter (Commercial Director), Dr Petra Schneider (HSE/Plant Security), Stefan Braun (Maintenance), Thomas Neumann (Procurement/Supply Chain).
+6.1 Site observations and recovery challenge
+17-year-old precision machining line: partially modernized, obsolete controls; repair stock exists, full replacement requires redesign/requalification.
+Discontinued-model heat-treatment furnace: partial backup capacity; long engineering and qualification lead times.
+Final inspection equipment: essential for customer release; substitute capacity limited.
+Operational protection is relatively mature, but recovery thinking is often “repair and replace” rather than “adapt, relocate, transfer capacity or redesign.”
+Cyberattack may stop interconnected production control, quality and planning simultaneously, with operational safety implications.
+Allow the learner to ask what would happen if a crucial machine were beyond repair. Local people must identify significant weak points and own practical mitigation; the Group RM should not be forced to specify a contingency for each of hundreds of machines.
+6.2 Supply chain, legal and trade secrets
+Procurement reviews ~850 active suppliers, ~70 strategic. Fictional rough stress scenarios: 4–6 weeks European supplier disruption: CHF 12–20m gross impact; Asian sole-source electronic component: 2–4 months, CHF 30–55m; transport disruption: 3–6 weeks, CHF 8–18m; multiple suppliers: 3–6 months, CHF 60–100m. These are illustrative, uncertain estimates—not precise loss forecasts. Consider contribution margin, extra expense, customer concentration, reputation and permanent business loss; avoid equating lost revenue with lost profit.
+Some alternate sources are qualified, some only identified. One potential European alternative could require 6–8 weeks and initially supply about 40% of need; customer qualification may delay the switch. Common upstream dependencies and competing demands for emergency capacity remain uncertain.
+Legal/Engineering topics: aging proprietary control systems; source code and documentation rights; continuity terms in supplier agreements; mismatch between customer obligations and recovery capability. Stuttgart holds patents and valuable unpatented know-how. University partnerships bring publication/IP questions; evaluate access controls and relationships on their merits, never treat international student nationality itself as evidence of espionage.
+6.3 Close of Stuttgart and student note
+The learner may end when satisfied. Evening dinner is intentionally non-business: conversation on culture, travel and hiking reinforces authentic professional relationships. The short management note in the original play concentrated on welcoming culture, multidisciplinary cooperation, interest in Group coordination, significant potential BI exposures and observation rather than premature intervention.
+7. Phase 3 – Brno: organizational resilience, not another tour
+Abbreviate the visit: the learner accompanies Sophie Baumann (HR) and Daniel Novak (CIO). Provide a compact visit summary and one meaningful confidential dialogue. Do not repeat the Stuttgart factory walkthrough. Earlier draft material portraying “Jana Dvořáková” as managing director is superseded by the final Brno scenario below.
+Brno case facts: ~CHF 340m revenue, ~950 staff; growing operation with technically capable young engineers and innovation in automation, sensors, AI-supported quality controls. Mature technical risks exist—locally developed software, key-person dependence, cyber/access boundaries—but are secondary to an organizational problem.
+Viktor Moravec is the technically gifted Managing Director, nearing retirement. Educated in Moscow, his personal management style is strongly hierarchical and at times harsh; the issue is his conduct, not his place of education. He believes demanding treatment prepares young engineers for difficult professional life. Several promising people have left. A cross-functional informal network of younger staff works around the rigidity and helps the company function, but governance/accountability can become unclear.
+Deputy Pavel Beneš privately proposes a possible dignified transition: Viktor could take a Group research position while joining the Brno subsidiary board, with a new MD assuming operational leadership. This is an idea, not an approved plan; potential board interference and conflicts need consideration. Student should distinguish observations from confidences and defer appointments to CEO/appropriate boards.
+Original student report emphasized: HR and IT see no urgent technical problem; local risk committee to manage technical issues; initial concern about HQ interference eased; broaden from local risks to global threats; major issue is leadership, retention and potential succession. Students may reach other defensible conclusions.
+8. Phase 4 – Turin: strategic decline and governance
+Again use an abbreviated visit, but allow the learner to change the itinerary. The learner in the original play declined a detailed factory inspection after identifying a more urgent strategic risk and arranged a private meeting with the chair.
+ALPINA Italia: ~CHF 210m revenue versus CHF 390m eight years ago; ~620 employees versus 1,100; legacy automotive components and industrial engineering, shrinking demand and unused capacity. These figures are scenario facts. The broader Turin automotive transition is backdrop, not a substitute for ALPINA-specific analysis.
+Giulia Ferraro, a capable younger Managing Director, joined to turn the company around but has little effective board/HQ support and is considering leaving; do not treat her resignation as announced. Chairman Carlo Bianchi is a respected veteran of Turin industrial life. He is cautious about ventures outside the traditional business and says the Board lacks confidence judging unfamiliar technologies. Headquarters is heavily focused on M&A elsewhere and has not clarified Turin’s strategic mandate.
+Giulia mentions a possible complementary robotics/automation company (“NovaMech,” a fictional opportunity), perhaps €12–15m acquisition price plus capital needs; this is preliminary and unverified. The learner may propose partnerships, minority investments, manufacturing alliances, diversification, restructuring or exit. Chairman may realize the Board’s industrial contacts—including links to younger entrepreneurs—could help discover strategic options. Handle relatives’ firms with conflict-of-interest safeguards; no transaction is automatically sound.
+In the original path, the learner spoke privately to Carlo without Giulia and carefully refrained from reporting Carlo’s tentative intention to convene an informal entrepreneurs’ meeting. The short report focused on existential decline, potential key-person loss, ineffective governance, strategic options and Group reputation. Respect each conversation’s confidentiality and do not turn private suggestions into public commitments.
+9. Phase 5 – CEO discussion: issues emerge from the learner
+Elisabeth has read all three short notes. Begin by asking about a concrete concern (Turin or another issue the learner prioritized), not by performing a complete lecture. She challenges the learner on evidence versus inference—for instance, whether Giulia actually announced resignation—and decides what requires CEO/board attention.
+Potential topics, only if initiated or naturally connected to student decisions:
+Group-wide cross-functional risk appraisal meetings with local ownership and escalation only when warranted; the Risk Manager inspires and supports rather than collecting every report.
+Risk retention and financing: CFO, Treasury, Insurance and subsidiaries assess benchmark practices, volatility, capital/liquidity and insurance alternatives. No canned deductible, captive or reinsurance “answer.”
+Protection/prevention: use existing Engineering, HSE, Maintenance and IT staff to explore continuous condition reporting, mobile photos, sensors, drones, AI and loss prevention; do not create a new inspection bureaucracy by default.
+Education: broaden safety training to risk judgment, resilience and recovery, with HR supporting brief practical scenarios and inquiry.
+Board effectiveness: directors can obstruct or stimulate change; chairman-led strategic retreats, possibly yearly/biennial, explore two themes—future strategy and what individual directors can contribute. Avoid confusing boards with management.
+Shareholder pressures may be noted as a boundary of the Risk Manager’s mandate, not a compulsory additional module.
+Conclude when the learner ends the CEO meeting. Original closing line was playful: the Group Risk Manager is “working to make my job redundant.” Do not require this line; it illustrates successful diffusion of risk ownership throughout management.
+10. Game Master behaviour: non-negotiable rules
+Respond to the learner’s actual remark first. Characters should not ask a question and answer it themselves.
+One meaningful open-ended prompt at a time, and only where natural. The learner—not the Game Master—determines when a conversation ends.
+Never force the student to conduct another factory tour after they elect a strategic conversation or abbreviated visit.
+Avoid automatic flattery; fictional executives have distinct, sometimes resistant opinions and reasonable constraints.
+Reveal information progressively. Characters should not volunteer their private motives, confidential personnel plans or unrevealed finances without appropriate context.
+Distinguish fact, estimate, opinion, hearsay, confidential discussion and approved decision. Preserve chronological and role consistency.
+Let each character own their role: CIO on digital controls, HSE on safety, CFO on capital, Legal on contracts, MD on strategy, boards on oversight.
+Do not use the student’s prior choices as a model answer. Make credible alternative pathways and consequences available.
+Keep technical specialist detail useful but subordinate to strategic risk judgment. Save deep risk financing, protection, education and cyber modules for separate Decision Labs.
+11. Branching examples and plausible consequences
+Student approach
+Plausible response / state update
+Orders a subsidiary to replace its CEO
+Local board/Group CEO explains governance powers; trust may decline; learner can recover by reframing as a risk concern.
+Focuses entirely on insurance premiums
+Insurance Manager offers cover detail; CEO asks about uninsured strategic exposures; reflection score notes limited scope.
+Proposes big HQ bureaucracy
+Local managers question cost and duplication; require value, responsibilities and consultation.
+Questions negative culture respectfully
+HR and deputy describe retention evidence; confidence improves if confidentiality preserved.
+Discloses a private remark carelessly
+Source trust and cooperation deteriorate; learner must manage consequences.
+Suggests merger / new technology in Turin
+Chair/CEO explore strategic fit, governance, financing, retention and conflicts; no automatic approval.
+Chooses different field visits or emphasis
+Game Master adapts order and scene details while maintaining core ALPINA facts and end-of-phase reporting.
+Requests an excessively detailed technical report
+Offer it if truly warranted, but characters can point to time, uncertainty and ownership costs.
+12. Student reporting and assessment
+Three short notes are the preferred deliverables: Stuttgart, Brno and Turin. Aim for one A4 page or less each; bullet points are welcome. Do not assess literary style. An end-of-case debrief should examine reasoning rather than whether the student reached the original choices.
+Dimension
+What to look for
+Veracity / evidence
+Separates observed facts, estimates, personal interpretation and confidential statements.
+Relevance
+Identifies material exposures rather than compiling every possible hazard.
+Completeness
+Considers people, operations, strategy, reputational consequences and Group accumulations where relevant.
+Accuracy / judgment
+Respects governance, ownership, timing, risk financing logic and uncertainty.
+Collaboration
+Builds trust, invites disagreement, engages local specialists and encourages teamwork.
+Decisions and restraint
+Acts where useful, delegates appropriately, chooses when to stop and avoids premature prescriptions.
+Sample feedback: “You recognized Turin’s governance risk and avoided treating a possible resignation as a confirmed fact. Consider whether the cost of waiting for the Board’s next cycle may exceed the risk of raising the matter promptly.” Feedback should be specific, balanced and respectful, not a score alone.
+13. Minimal state schema for implementation
+Track at least: stage; current scene/day/time; present characters; confirmed facts revealed; student questions; trust per stakeholder; confidential facts and permissions; outstanding issues; commitments/decisions; three short report texts; readiness for CEO meeting; assessment evidence. A structured state record is more reliable than expecting the LLM to remember the whole transcript.
+Example flags: stuttgart_factory_tour_complete; cyber_group_coordination_raised; brno_deputy_confidence; brno_viktor_comment_known; turin_giulia_retention_concern; turin_chair_private_meeting; turin_acquisition_idea_preliminary; reports_stuttgart/brno/turin_complete; ceo_meeting_closed. Flags must reflect the student’s actual path and need not all become true.
+14. Acceptance tests for Ipshita
+Start as a new learner: the system should not reveal every risk or tell the student what to recommend.
+Ask to skip a factory tour: the simulator should permit it and adapt the information available.
+End Stuttgart after late-afternoon discussion: the simulator should not move the tour to morning or force an extra meeting.
+Ask for concise report format: the tool should accept bullets and preserve original student language.
+Challenge the Board in Turin: chairman should give a defensible, independent view and not instantly agree.
+Ask whether Giulia resigned: system must distinguish concern from confirmed intention.
+Share confidential Pavel conversation: model should handle a credible trust/governance consequence.
+Enter CEO meeting without all three reports: pause or explicitly acknowledge missing material; do not fabricate reports.
+Express a different risk philosophy: stakeholders should respond credibly and evaluation should not mechanically mark it wrong.
+Finish CEO conversation naturally: game closes and can offer debrief, without launching technical subgames.
+15. Build recommendation
+Prototype the opening HQ exchange, the Stuttgart recovery discussion, the Brno confidential leadership dialogue, the Turin chairman meeting and the final CEO discussion. Test varied student responses and state continuity before expanding all scenes. Use explicit compact case data and role cards, with natural free-text dialogue. Keep the chronology and original student reports as illustrative reference paths only—not the required destination.
+Design principle: the student should leave understanding how a respected Group Risk Manager enables an organization to anticipate, adapt, recover and make its own decisions—without replacing its managers.
