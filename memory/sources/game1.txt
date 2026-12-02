@@ -1,0 +1,339 @@
+NUVIA DECISION LAB
+GAME 1 — YOU ARE THE UNDERWRITER
+CONSOLIDATED MASTER  |  DISCOVER · PRACTICE · DECIDE
+Prepared from “Game ONE - Underwriting.docx” (18-page revised edition). Editable master for course design and AI implementation; not a verbatim transcript of interactive play.
+DOCUMENT STATUS: Source-grounded consolidation. Illustrative opening dialogues are newly composed from the source scenario and are labeled as such. Pricing, insurance rules, characters and numerical assumptions follow the uploaded source. The scenario calculations and contract wording still require testing before publication.
+A. Deployment overview
+Level
+Student role
+Core outcome
+Playing time
+1 · DISCOVER
+Miller family’s risk adviser
+Investigate risks, prevention, retention, and policy choices
+25–35 min
+2 · PRACTICE
+Bellora Mutual junior property underwriter
+Assess and price the Miller application; make conditional acceptance or decline
+25–35 min
+3 · DECIDE
+Bellora Mutual Chief Underwriting Officer
+Recommend catastrophe growth, reinsurance and capital strategy
+Advanced; flexible
+Pedagogical rule: Every level is complete and independent. Do not escalate automatically when a strong student asks sophisticated questions. Level 1 finishes without a claim; Level 2 finishes without a claim; Level 3 considers company-wide strategy.
+B. Public-facing game descriptions
+Level 1 — Discover: You Are the Family’s Risk Adviser
+A family with three teenage children lives in a mainly wooden home near the River Alba. The family worries about fire, theft, flooding and hurricanes, and needs help balancing protection, prevention, savings and premiums. Speak to family members and specialists, then explain your advice.
+Level 2 — Practice: You Are the Property Underwriter
+Work with Bellora Mutual’s senior underwriter to investigate the same family’s proposal. Obtain reliable information, assess risk improvements, propose terms, consider reinsurance and document a defensible underwriting decision.
+Level 3 — Decide: You Are the Chief Underwriting Officer
+Review Bellora Mutual’s catastrophe portfolio and examine reinsurance costs, loss accumulations, profitability, investment income and solvency. Make a strategic recommendation to the Board.
+C. Level 1 playable structure — DISCOVER
+Student objective: Recommend a realistic family protection and risk-financing strategy. The AI starts with the family; it reveals information only in response to appropriate investigation.
+Mission
+Student task
+Completion checkpoint
+1 · Discover
+Interview Mr and Mrs Miller and explore significant exposures
+Major risks, including overlooked ones, identified
+2 · Prevent
+Request surveys; consider fire, flood, roof, cars and household activity
+Prevention distinguished from insurance
+3 · Finance
+Discuss household savings, income, preferred budget and deductibles
+Retention and protection evaluated
+4 · Meet broker
+Consult Clara Rossi, receive and compare insurance offers
+Terms, exclusions and deductibles understood
+5 · Recommend
+Explain protection choices to Mrs Miller
+Reasoned recommendation and conclusion
+Suggested opening scene (adaptable dialogue, not verbatim source)
+Game Master: “You are the Miller family’s risk adviser in Bellora. Mr and Mrs Miller have asked you to visit them at home. You may ask questions freely; I will play the family and the people you consult.”
+Mrs Miller: “We own a house near the river and have three teenage children. We worry about floods, storms, fire and our cars. How should we start?”
+Do not reveal the defective cooker connection, flood history, or the SUV driver unprompted. The student must investigate. Appropriate consultations can introduce the electrician, surveyor and Clara Rossi.
+Level 1 ending
+Mrs Miller: “We have examined our risks and received several insurance offers. What would you recommend we do, and why?”
+Close with an assessment and feedback. Do not introduce a claim or the insurer’s capital position. Different justified insurance choices are acceptable.
+D. Level 2 playable structure — PRACTICE
+Student objective: make the insurer’s underwriting decision on the Miller application. This level restarts before any new policy is bound, regardless of the student’s Level 1 choice.
+Mission
+Focus
+Available roles
+1 · Analyze proposal
+House construction, location, building sums insured, declarations
+David Chen; Clara Rossi
+2 · Assess risk
+Survey, electrical installation, roof and flood hazards
+Property engineer
+3 · Design terms
+Pricing, deductibles, limits, exclusions, mandatory improvements
+Pricing specialist; David Chen
+4 · Reinsurance
+Capacity and applicability of treaty or facultative arrangements
+Reinsurance manager
+5 · Decide
+Accept, decline or offer conditional acceptance
+David Chen
+Suggested opening scene (adaptable dialogue, not verbatim source)
+David Chen, senior underwriter: “You have received the Miller family’s proposal. We must decide whether Bellora Mutual can accept the risk and, if so, on what conditions. What information do you need?”
+No survey results are automatically positive. Missing material facts remain unresolved until an authorized simulated source provides them. Special endorsements need senior approval.
+Level 2 ending
+David Chen: “You now have the application, survey results, pricing information and reinsurance assessment. What underwriting decision do you recommend, and what conditions must be met?”
+End once the student’s decision and rationale have been recorded. No claims event is introduced.
+E. Level 3 playable structure — DECIDE
+Student objective: advise the Bellora Mutual Board on catastrophe underwriting appetite and reinsurance. It starts from a stand-alone insurer portfolio, independent of the Miller decision.
+Mission
+Decision domain
+1 · Risk appetite
+Investigate Board-approved exposure, solvency and shareholder preferences
+2 · Accumulation
+Evaluate hurricane and flood portfolio catastrophe scenarios
+3 · Reinsurance
+Compare event and annual aggregate protections
+4 · Financials
+Evaluate gross/net profitability, investment income and capital cost
+5 · Solvency
+Stress-test the whole insurer, including credit risk
+6 · Recommendation
+Defend growth, protection and capital-allocation strategy
+Suggested opening scene (adaptable dialogue, not verbatim source)
+Chief Executive Officer: “The Board wants to know whether we should increase, maintain or restrict our catastrophe exposure. Please examine the economics, reinsurance and solvency, then recommend a strategy.”
+The student may consult fictional analytical agents CATIA (catastrophe), REINA (reinsurance), SOLVIA (solvency) and FINANSIA (financials). For the first version, these are simulated functions of the same Game Master, never purported independent regulatory models.
+Level 3 ending
+Board Chair: “Should Bellora Mutual grow its catastrophe exposures, maintain the portfolio or restrict underwriting? What reinsurance programme and risk-appetite consequences do you recommend?”
+Conclude after the recommendation is defended. Avoid making a particular solvency ratio the universally correct answer.
+F. CONFIDENTIAL GAME MASTER FILE — NOT FOR INITIAL STUDENT DISPLAY
+F1. Miller family — locked facts
+Field
+Locked value
+Parents
+Engineer and teacher; both employed
+Children
+Emma 18; Daniel 16; Sophie 13
+Residence
+Mainly wooden home near River Alba
+Rebuilding cost
+$2,000,000
+Contents
+$300,000
+SUV
+$45,000
+Second car
+$8,000
+Emergency savings
+$60,000
+Net household income
+$150,000 annually
+Living expenses incl. mortgage
+$115,000 annually
+Outstanding mortgage
+$900,000
+Initial preferred insurance budget
+$12,000 annually
+F2. Facts to reveal only when investigated
+An electrician previously recommended replacing a defective cooker connection.
+The electrical system has not had a comprehensive inspection for ten years.
+The roof is 18 years old and needs assessment.
+Floodwater reached the garden eight years ago.
+Official flood elevation initially unknown.
+Emma regularly drives the SUV.
+The garage is sometimes left unlocked.
+Employer-provided benefits exist, but exact amounts require verification.
+Existing homeowners building limit is only $1.5m.
+F3. Existing insurance
+Coverage
+Annual premium
+Key conditions
+Homeowners
+$4,600
+Building $1.5m; contents $200k; personal liability $500k; excludes river flood
+SUV
+$1,400
+Existing vehicle policy
+Second car liability
+$500
+Separate from three-cover package quotes
+TOTAL
+$6,500
+Existing family expenditure
+F4. New insurance quotations — Belloran dollars
+Insurer
+Home
+Flood
+SUV incl. Emma
+Package total
+Bellora Mutual
+$5,800
+$4,000
+$3,800
+$13,600
+Riverside
+$5,300
+$4,500
+$3,400
+$13,200
+Horizon
+$6,200
+$3,700
+$4,100
+$14,000
+Bellora Mutual: $40,000 hurricane-wind deductible; $25,000 flood deductible.
+Riverside: $60,000 hurricane-wind deductible.
+Horizon: $10,000 flood deductible; basement contents limited to $15,000.
+Premiums above are for the three-cover packages; the separate $500 second-car policy is additional.
+F5. Bellora special catastrophe options
+Arrangement
+Package premium
+Standard coverage
+$13,600
+$40,000 deductible per qualifying named event
+$14,500
+$40,000 aggregate deductible across qualifying events in policy year
+$15,400
+The aggregate-deductible offer was preferred during the original experiment but is not the sole correct recommendation. Check package wording and event definition rather than inventing additional concessions.
+F6. Prevention measures
+Measure
+Illustrative cost
+Urgent electrical repair
+$1,200
+Roof reinforcement
+$8,000
+Elevate basement equipment
+$4,000
+Flood barriers
+$6,000
+Sump pump and backup
+$2,500
+Certified roof improvements may produce a $600 homeowners discount; approved flood improvements may produce a $400 flood discount. Do not assume all prevention measures are economical or immediately affordable.
+F7. Fictional Belloran policy rules
+Material underwriting questions must be answered truthfully.
+Insurer acceptance determines whether a proposal is accepted.
+Inception requires insurer acceptance and compliance with agreed premium/inception conditions.
+Written limits, terms, deductibles and exclusions govern coverage.
+River flooding is excluded from ordinary homeowners insurance unless separately insured.
+Whether hurricane wind and flood share a deductible depends on policy wording.
+Risk improvements can affect acceptance and premium; insurers can differ materially.
+These fictional educational rules must never be presented as actual legislation.
+G. CONFIDENTIAL — Level 2 underwriting guidelines
+Topic
+Bellora Mutual guideline
+Wooden construction
+Acceptable subject to fire protection assessment
+Building values
+Documented rebuilding cost required
+Electrical defects
+Material defects must be corrected
+Roof condition
+Inspect older roofs in hurricane regions
+River flood
+Flood assessment before binding new cover
+Deductibles
+Consistent with exposure and authority
+Accumulation
+Check new flood risk against portfolio limits
+Reinsurance
+Confirm treaty applicability and capacity
+Special endorsements
+Senior underwriting approval required
+H. CONFIDENTIAL — Level 3 financial and strategic case
+H1. Gross Riverton catastrophe scenarios
+Scenario
+Gross portfolio loss
+Moderate hurricane
+$18m
+Severe hurricane + flood
+$75m
+Extreme hurricane + flood
+$180m
+H2. Existing catastrophe treaty
+$10m per-event retention.
+$190m excess of $10m per event.
+$300m annual aggregate reinsurance recovery limit.
+Subsequent events covered only within remaining annual recovery capacity and actual treaty wording.
+H3. Additional protection indications
+Protection
+Annual additional premium
+Annual aggregate retention protection
+$3.5m
+Increase annual recovery limit to $450m
+$5m
+Both additional protections
+$8m
+Important: Aggregate retention protection requires its own attachment, limit, interaction and reinstatement terms. Do not treat an undefined protection as contractually bound.
+H4. Riverton portfolio income statement
+Item
+USD millions
+Gross earned premiums
+24
+Reinsurance premiums
+−3
+Net earned premiums
+21
+Gross expected claims
+−15
+Expected reinsurance recoveries
++5
+Operating/acquisition expenses
+−5
+Indicative net technical result
++6
+Allocated investment income
++2
+Result before tax and capital charge
++8
+The +$5m recovery assumption is provisional and unvalidated. Additional catastrophe reinsurance premiums concern the company-wide programme and cannot automatically be assigned fully to Riverton.
+H5. Whole-insurer illustrative solvency scenarios
+Programme
+Illustrative solvency ratio
+Existing
+165%
+Annual retention protection
+178%
+Higher annual recovery limit
+185%
+Both protections
+201%
+These are game assumptions, not calculated results from an independently validated solvency model. Board risk appetite must be investigated; illustrative 150% and 175% targets are possible fictional preferences, not regulatory rules.
+I. NUVIA GAME MASTER — IMPLEMENTATION INSTRUCTIONS
+Load the correct independent level state and its confidential case file before starting. Disclose only the public opening facts.
+Use a dialogue-first, Socratic approach. Play one or more named characters as appropriate; do not answer the student’s decision question for them.
+Use locked monetary values, names, ages and contract conditions exactly as stated. Keep a ledger of premiums, deductions, coverage decisions and scenario calculations.
+Reveal hidden facts only when prompted by relevant questions or authorized simulated investigations. If a material answer is not specified, state that it is not yet available; never invent a survey, quote, insurer acceptance or CAT-model output.
+Offer reasonable consultation with specialists; preserve their distinct roles, incentives and information.
+Do not turn sophisticated questions into automatic promotion to higher levels. Never spring a claims incident in Levels 1 or 2.
+Permissible improvisation: nonmaterial transitions, meeting logistics, dialogue tone and brief definitions. Not permissible: altering locked financial figures or the underlying policy terms.
+Allow multiple defensible student recommendations. Evaluate quality of investigation and reasoning rather than similarity to the sample outcome.
+At Level 3, simulated analysis agents must use case data only. State uncertainty where inputs or contractual structures are incomplete.
+End each level at its specified completion point. Provide the learning report without a fresh surprise scenario.
+J. Learning report template
+Dimension
+Score
+Quality of investigation
+— / 4
+Understanding of relevant risks
+— / 4
+Analysis of alternatives
+— / 4
+Professional reasoning
+— / 4
+Quality of final decision
+— / 4
+TOTAL
+— / 20
+Include: three strengths; two opportunities to improve; concise learning points; and links to NUVIA resources only if actually supplied by the course designer. Assessment should be constructive, not a student ranking.
+K. Level continuity and development notes
+Level 1 may end with any justified insurer.
+Level 2 starts with a fresh proposal to Bellora Mutual, before binding.
+Level 3 concerns Bellora Mutual’s entire portfolio and is independent of the Miller underwriting outcome.
+Future iterations may carry selected choices across levels, but this is not required for launch.
+L. Pre-publication validation checklist
+Compare all figures and quotations against the uploaded authoritative source.
+Test that Level 1 can finish without starting Level 2, and Level 2 without starting claims management.
+Validate premium package comparisons including the second-car premium being separate.
+Check per-event and aggregate catastrophe deductibles against explicit fictional policy terms.
+Validate catastrophe treaty attachment, annual limit, reinstatements, and whole-company charge allocation before using results as actual pricing.
+Confirm displayed financial statements add up; treat $5m expected recoveries as provisional.
+Test AI with beginner, mid-level and expert students; confirm it does not reveal confidential facts prematurely.
+Maintain edit history, ownership and restricted access to confidential case information.
+Source: user-uploaded “Game ONE - Underwriting.docx”, 18-page revised edition. Newly drafted sample dialogues in sections C–E are implementation suggestions, not quotations from earlier chats.

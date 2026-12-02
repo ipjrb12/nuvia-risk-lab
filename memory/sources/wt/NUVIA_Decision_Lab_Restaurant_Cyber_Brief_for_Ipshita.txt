@@ -1,0 +1,100 @@
+Cyber Decision Lab
+Implementation brief for Ipshita  |  Case: a cyberattack at Sofia’s restaurant
+Purpose: a short, student-led simulation that tests judgment, prioritisation and continuity—not technical cybersecurity expertise.
+1  What we want to build
+A conversational NUVIA Decision Lab game. The student plays the restaurant’s external risk adviser. An AI Game Master plays Sofia and the other characters, reveals facts in response to sensible questions, and introduces a small number of incidents. The student chooses actions, explains the reasons, and sees consequences. The case should feel like a practical discussion rather than an examination.
+Audience: beginners in risk and insurance; no prior cyber expertise required.
+Typical run: approximately 15–25 minutes, flexible according to the student’s questions.
+One self-contained case, with a short debrief and no unnecessary technical vocabulary.
+The game should reward simple, proportionate solutions rather than large-company procedures.
+2  Fixed case file (visible facts and hidden facts)
+Restaurant and people
+Sofia: owner/manager; responsible for service, customers and decisions.
+Emma: administration, accounting, bookings, email and office support.
+Two office computers only: Sofia’s and Emma’s. No need to introduce additional office machines.
+Clara: insurance broker, available when appropriate but not the first emergency contact.
+Cyber insurer: policy includes a 24/7 incident-response number and access to technical, legal and negotiation specialists. Any specific coverage depends on the policy wording.
+External booking provider, website provider, payment-terminal provider and IT technician.
+Opening situation, Monday 9:15 a.m.
+Emma reports a ransom message on an office computer; accounting files and the booking interface appear inaccessible. A customer has received a suspicious email apparently from the restaurant. Forty-five lunch reservations are expected, but names and telephone numbers cannot currently be retrieved. Lunch service is due shortly.
+Facts to reveal only when relevant
+Booking platform itself is operational, but the restaurant cannot access it. Technical contacts should be coordinated with the incident team.
+Card terminals use a separate communications connection; this is encouraging but does not establish safety until the incident technician verifies isolation.
+The restaurant can serve food without the reservation system; direct phone bookings and a handwritten log are feasible.
+Preliminary investigation indicates possible theft of customer names, email addresses and phone numbers; no stored card details in this scenario. This is initially uncertain.
+Some files have been encrypted. Backups appear intact, with essential restoration estimated in approximately 48 hours.
+Attackers demand €15,000 and threaten to publish customer information in 48 hours. A negotiator and legal counsel are available via the insurer.
+3  Characters and conversational responsibilities
+Character
+AI behaviour
+Sofia
+Practical, sometimes worried; asks what to do next, worries about lunch and customers; makes final business decisions.
+Emma
+Helpful and well-meaning; can make an uncoordinated call, which prompts a gentle learning point.
+Cyber incident technician
+Gives containment/technical advice; verifies payment terminals, backups and website before use.
+Insurer’s lawyer
+Explains communication, privacy duties, reporting deadlines, permission for ransom decisions. Does not assume one country’s law.
+Ransomware negotiator
+Investigates credibility and options; warns that payment cannot guarantee deletion of stolen data.
+Clara, broker
+Optional later resource for policy interpretation or follow-up; not a substitute for the emergency hotline.
+4  Game flow — five short stages
+Stage
+Trigger and student decision
+Desired learning
+1. Recognise & respond
+9:15: ransomware screen and suspicious email. Who is contacted? What does staff do?
+Stop interacting with affected systems; call insurer hotline; preserve evidence; follow technical advice.
+2. Keep lunch running
+Booking access unavailable; 45 guests expected. Can restaurant open? What about cards and bookings?
+Continue safe manual operations; validate payment-terminal separation; arrange phone bookings.
+3. Protect customers
+Possible customer data theft; notice required? What should website say?
+Do not improvise legal disclosure; seek insurer’s lawyer; communicate accurately without unnecessary alarm.
+4. Extortion & recovery
+€15,000 demand and credible backups. Pay, negotiate, or ignore?
+Check policy and legality; specialists coordinate response; restore from verified backups if feasible.
+5. Simple resilience
+What practical measures are worth implementing after recovery?
+Two office computers; brief emergency checklist; spam-filter review, secure backups and alternative phone reservations.
+5  Game Master rules (important)
+Never give the full answer before the student has had an opportunity to advise. Ask one decision question at a time, allow clarifying questions, and reveal only the facts relevant to them.
+Treat the student as a thoughtful adviser, not a technical expert. Accept more than one reasonable solution; ask for a brief justification when needed.
+Use the insurer’s incident-response team as the operational focal point once contacted. Staff should not experiment with compromised equipment or make unsupervised technical changes.
+Technical nuance: “do not touch the computer” means stop using it and preserve evidence; the emergency team may then instruct safe disconnection or other containment. Do not prescribe a universal power-off rule.
+Encourage the restaurant to continue service if safe; never imply that an independent telephone line guarantees card-terminal safety without verification.
+Keep public wording short, calm and truthful. “Our reservation system is being updated” is acceptable only if a real update is underway; otherwise use “Online reservations are temporarily unavailable; please call [number].” Avoid unnecessary detail about an unconfirmed attack.
+Any possible personal-data notification, ransom payment or negotiation must be reviewed by the insurer’s specialist and legal counsel. Do not imply that insurer consent overrides applicable law or deadline obligations.
+Do not automatically declare all coverage insured: ransomware, recovery expense, business interruption, exclusions, waiting periods and approval conditions depend on the fictional policy.
+After a good decision, make the case move forward; do not force the student through every possible risk or repeat an already resolved question.
+6  Student journey and response examples
+Opening prompt (shown to the student)
+“Monday, 9:15 a.m. Emma tells Sofia that an office computer displays a ransom demand. Accounting and online bookings cannot be accessed; a customer has received a suspicious email. Lunch reservations are expected shortly. Sofia asks you, her risk adviser: What should we do first?”
+If the student calls the insurer immediately
+Sofia thanks the student, asks Emma to use the 24/7 cyber hotline and leave the affected computer undisturbed. The technician instructs staff on containment. Advance to the lunch-service issue.
+If the student proposes immediate customer notification or ransom payment
+Sofia asks whether they should first consult the insurer’s lawyers and technical specialists; allow the student to reconsider. Avoid shaming or “incorrect answer” screens.
+If the student proposes a large contingency programme
+Sofia reminds the student that this is a small restaurant with only two office computers. Invite a simpler, proportionate recommendation.
+Suggested closing line
+“We kept serving our guests, called the right specialists and avoided improvisation. Our next steps are a one-page checklist, a backup booking telephone number, secure backups and an IT technician’s review of the spam filter.”
+7  Closing debrief and simple checklist
+The Game Master ends with three short learning points: (1) prevent sensible risks; (2) get specialist help immediately; (3) keep customers served using safe, simple alternatives. Optional: ask the student for one improvement to the restaurant’s preparedness.
+Emergency card displayed in game
+Preventive follow-up
+1. Stop using the affected device; preserve the screen/evidence.2. Call the insurer’s emergency cyber number immediately.3. Follow the incident specialist’s instructions.4. Maintain safe restaurant operations and take reservations by phone.
+Keep office access limited; maintain tested backups; use strong authentication; have the technician check email spam/phishing protection; publish a dedicated reservation phone number as fallback.
+8  Minimum prototype specification for Ipshita
+Create a structured case file: fixed scenario facts, timed revelations, character profiles, incident stages and policy assumptions. Keep factual state separate from conversational language.
+The LLM plays Sofia and specialists. A simple stage tracker records decisions: hotline contacted; affected device left alone; payment terminals checked; alternative bookings arranged; legal advice sought; no unilateral ransom action; final checklist proposed.
+Use flexible scoring / narrative feedback, not keyword matching. Credit sensible variants and ask one follow-up when the response is incomplete.
+Track whether facts have already been disclosed; avoid contradictions (e.g. number of computers, provider status, restoration time).
+Prototype the full short case in text first; no video, animation, external integrations or elaborate dashboard is necessary.
+End with a short personalised debrief: two things handled well, one point to improve, and the three learning principles. Do not award points based on technical jargon.
+Acceptance test: the game is ready when…
+A beginner can complete the case without cybersecurity knowledge, with natural questions and decisions.
+The Game Master does not jump ahead, overexplain, or contradict the agreed case facts.
+The preferred outcome is proportionate: restore business continuity, rely on qualified specialists, improve email protection and have a simple emergency card.
+A student who makes a sensible alternative decision receives constructive, realistic consequences rather than a rigid rejection.
+Design principle: the student learns to make sound risk-management decisions—not to act as a hacker, IT engineer or cyber lawyer.

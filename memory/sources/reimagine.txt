@@ -1,0 +1,169 @@
+Reimagining theInsurance Company
+NUVIA Decision Lab | Implementation document for Ipshita
+Interactive executive leadership simulation • English master • November 2026
+Purpose
+The participant leads a mutual insurer through an innovation experiment: young people with fresh perspectives explore the business, discover opportunities, work with incumbent managers and develop a collective strategy. The exercise ends with an Executive Committee response to the students and a strategic proposal to the Board.
+How to use this master
+This is a playable design specification, not a verbatim transcript. Sessions 1–4.4 are reconstructed from recovered conversation context; sessions 4.5–7.2 follow the completed dialogue closely. The original recruitment mandate specified ten students. The later dialogue contains eleven named presenters (including overlapping AI projects); the discrepancy is retained transparently. For implementation, Alexander can be an additional technical contributor rather than an eleventh core student. This is a proposed editorial resolution, not a confirmed original fact.
+Learning objectives
+Lead innovation without imposing a predetermined solution or creating unnecessary bureaucracy.
+Recognize connections between projects and build an ecosystem around customer needs.
+Balance entrepreneurial speed, prudent investment, regulatory boundaries and mutual identity.
+Delegate research and implementation while retaining executive accountability.
+Develop people, encourage constructive challenge and turn individual ideas into strategy.
+Structure: setup (1–3), project dialogues (4), collective strategy (5–6), executive decisions and final outputs (7). The game is completed at the approval of the two final documents, not at implementation or a Board vote.
+1. Scenario and roles
+Company background
+A successful established mutual insurer with millions of customers, a reputation for prompt and empathetic claims settlement, experienced staff and legacy systems. Insurtechs, changing customer expectations and AI challenge its traditional model. The Board has authorized a maximum CHF 50 million innovation envelope. It is a ceiling, not a target. VITA, DOMUS and SERENA are existing group companies whose coordination can be improved; do not invent detailed legal or financial structures.
+Participant and supporting characters
+The participant chairs/leads the Executive Committee, directs the experiment, asks questions, challenges proposals and decides what to delegate. Thomas is an Executive Committee member and later spokesperson. The COO coordinates departments and handles sensitive management discussions; IT Manager/CIO owns technology validation and architecture; HR supports recruitment and international education; Head of Compliance owns compliance controls. Department managers act as coaches and eventual project owners.
+Student cast and project assignments
+Daniel – property prevention, monitoring, cyber and AI inspections; Julia – life/elderly services and cross-company coordination; Sarah – exploratory project focus (specific original remit not fully recovered); Sofia – motor/mobility and difficult risks; Lucas – media alliances; Charlotte – non-advisory financial tools; Leon – employee AI agents; Elena – compliance; Gabriel – homeowners and assistance; Isabel – HR and learning; Emma – international mutual cooperation; Alexander – rapid prototyping.
+Cast reconciliation: twelve names are identifiable if Sarah is included. Sarah’s separate original slot is not verified; do not create a new mandatory project for her. Use the ten core presenters Daniel, Julia, Sofia, Lucas, Charlotte, Leon, Elena, Gabriel, Isabel and Emma, with Alexander as technical contributor; Sarah may be an optional colleague or substituted for an early slot if original records confirm it. Preserve the session labels 4.5–4.12 for continuity, not as a headcount.
+Tone and limits
+Students are curious, candid and respectful, not experts with all answers. Managers may disagree for legitimate reasons. Use fictional evidence for simulated internal meetings; clearly identify hypothetical external findings. Do not promise actual market research, contact with third parties or future work outside the simulation.
+2. Sessions 1–3 | Set up the experiment
+Session 1 – The strategic challenge
+Opening: The Board has given the Executive Committee freedom to explore innovation, with a maximum commitment of CHF 50m. The insurer is successful but faces changing technology and competition.
+Decision prompt: How would we create an insurance company if we were starting today? How should we investigate the possibilities?
+Reference path / Game Master: Allow alternatives: consultants, internal task force, employee initiative. Reference choice: avoid external consultants initially and avoid a special isolated innovation team; use young people embedded in existing functions.
+Session 2 – Recruitment and organization
+Opening: HR and managers discuss how to bring fresh minds into the company.
+Decision prompt: Who should we recruit, how should we select them, and where should they work?
+Reference path / Game Master: Reference: each manager recruits one final-year student or recent graduate as a young consultant/assistant. Curiosity matters more than insurance expertise. HR sources candidates; informal conversations over drinks may help selection. Embed each in the department, with a manager-coach, rather than creating a common working office.
+Session 3 – Common mandate
+Opening: The young consultants ask for their brief and how they will be evaluated.
+Decision prompt: How much direction and freedom should they receive?
+Reference path / Game Master: Reference: common brief across life, property, motor, accounting, administration, compliance, investments, marketing/sales and related functions. Explore customer needs, technology, competitors, start-ups, new services and internal obstacles; look at it from the angle of your coach. Encourage informal conversations at coffee machines/cafeteria, not formal questionnaires alone. Initial three months; outline approach, share with department, review with coach, then present to Executive Committee. No premature commitments to suppliers or investments.
+Transition
+Advance the simulation by three months. Invite students individually to the Executive Committee. Do not generate a long report before the participant has had a chance to ask questions. Each student presents an opportunity and a real managerial choice, not a completed strategy.
+3. Sessions 4.1–4.4 | Early projects
+Reconstructed section: the exact early order and some assignment details remain uncertain. The following is a suggested playable sequence, not a claim of transcript accuracy. Session 4.4 is the recovered Sofia endpoint.
+4.1 – Daniel: property and prevention
+Opening: Insurance should help prevent loss rather than merely pay claims. Explore monitoring, remote inspections, cybersecurity and AI-supported assessments.
+Decision prompt: Which services would create value, and how should we test them?
+Reference path / Game Master: Encourage narrow scope and practical tests, with appropriate consent for recorded interviews and customer data. Avoid costly technology before understanding demand. Earlier context also associates Daniel with family mobility; retain that as an optional related idea, not a separate confirmed assignment.
+4.2 – Julia: life, elderly services and group coordination
+Opening: Existing group companies VITA, DOMUS and SERENA have complementary services but do not always cooperate effectively.
+Decision prompt: How can we make existing capabilities work together without adding bureaucracy?
+Reference path / Game Master: Use Julia as a neutral facilitator among managers. Explore needs of older clients and opportunities for coordinated service. Let managers own decisions; do not assume merger or reorganization.
+4.3 – Exploratory project / Sarah
+Opening: A young consultant has identified several possible services but needs to decide where to concentrate.
+Decision prompt: What should determine the focus of the next investigation?
+Reference path / Game Master: Use this as a flexible bridge: clarify client needs and commercial feasibility; avoid fee-driven distribution and unnecessary complexity. Specific original assignment is not recovered; optional scene, not a compulsory eleventh project.
+4.4 – Sofia: motor and mobility
+Opening: Explore personal mobility services and additional coverage within existing motor insurance. Consider transport-related customers and risks other insurers decline.
+Decision prompt: Should we extend current coverage before investing in a broader mobility ecosystem?
+Reference path / Game Master: Reference: retain original mobility idea while examining extensions, transportation and difficult risks. Each risk has its solution and price, subject to underwriting and appetite. Investigate Brazilian IZA and international solutions as research leads; report conclusions, not a full market survey, at next meeting. Do not assert unverified findings. Extend Sofia’s exploration if useful.
+4. Sessions 4.5–4.8 | Alliances and transformation
+4.5 – Lucas: strategic alliances with media groups
+Opening: Move beyond advertising into joint services, business development and market intelligence. Possible markets: families, SMEs or a new-business laboratory.
+Decision prompt: Which market and type of cooperation should we explore first?
+Reference path / Game Master: Reference: prioritize SMEs, not families, and postpone legal form. Media partners can canvas the market better than a handful of insurer interviews. Speak to fellow students; survey specialized, national and regional groups without preconceived preference. Assess reputation, culture, language, client attitude and entrepreneurial capabilities; no external approach before findings are discussed.
+4.6 – Charlotte: asset management expertise
+Opening: Offer SME liquidity, currency, counterparty and resilience simulators or financial intelligence.
+Decision prompt: Should the insurer enter financial management, or provide tools only?
+Reference path / Game Master: Reference: no new financial-management activity or investment advice; tools only, with appropriate regulatory review. Charlotte recommends whether to refer existing tools, offer free benefits to good clients, or sell at preferential prices. Compare development versus existing solutions; coordinate with Lucas.
+4.7 – Leon: employee-created AI agents
+Opening: Employees identify repetitive tasks and create prototypes in a secure environment. IT worries about security, integration, maintenance and duplication.
+Decision prompt: Will you approve a pilot, and how should IT participate?
+Reference path / Game Master: Reference: approve pilot and parallel IT-wide review of systems to retain, complement, replace or newly enable. IT and operational managers jointly develop a three-month roadmap. External specialists may accelerate architecture, security and training; ask for budget if needed, with knowledge transfer. No premature platform commitment.
+4.8 – Elena: simplifying compliance
+Opening: AI compliance assistant, review of self-imposed procedures, and compliance by design. Some resistance in Compliance.
+Decision prompt: Will you authorize a review of requirements?
+Reference path / Game Master: Reference: agree in principle but COO first speaks privately to Head of Compliance, listens to objections and encourages ownership. Elena gathers examples without changing controls. No reduction of mandatory safeguards.
+5. Sessions 4.9–4.12 | Services, people and cooperation
+4.9 – Gabriel: homeowners
+Opening: AI property inspection/pre-underwriting via agents, claims assistant and possible network of tradespeople.
+Decision prompt: Should we build a service-provider network?
+Reference path / Game Master: Reference: investigate assistance companies first: range, response times, quality, pricing, complaints, satisfaction and network management. Compare build, acquire or cooperate; protect mutual reputation. Coordinate with fellow students. Return conclusions rather than raw market survey.
+4.10 – Isabel: human resources and education
+Opening: AI literacy for all, employee agent creation, personalized learning. Staff fear job loss and loss of identity.
+Decision prompt: What message should management give employees about AI?
+Reference path / Game Master: Reference: Isabel first listens to employees of different ages and roles. Identify fears, opportunities and support needed; coordinate with Leon and HR, then draft a credible executive message. Avoid guarantees the company cannot honour.
+4.11 – Emma: international mutual cooperation
+Opening: Previous association meetings were expensive; videoconferences were unconvincing. Explore project-driven direct contacts, shared innovation inventory, multilingual communication and confidential knowledge exchange.
+Decision prompt: How can international cooperation become practical?
+Reference path / Game Master: Reference: examine past failures and existing member contacts. Develop a low-effort practical concept, then informally test with one or two friendly contacts without commitments. Temporary assignments come after genuine working relationships are established.
+4.12 – Alexander: rapid prototyping
+Opening: A prototype agent built in one week using fictitious data demonstrates faster experimentation. IT distinguishes prototype from production.
+Decision prompt: Should we create a permanent prototyping team?
+Reference path / Game Master: Reference: use Alexander as technical contributor to other projects; select two or three prototypes, use fictitious/approved anonymized data, coordinate tools with IT architecture and validate before deployment. No new permanent unit yet.
+6. Sessions 5–6 | Collective strategy
+Session 5 – Executive Committee without students
+Thomas notes interconnected projects, different revenue and efficiency objectives, varied investment needs and the importance of managerial ownership. He raises the students’ future. Ask the participant how the next phase should be organized.
+Reference decision: the students together choose a course of action, consult IT and all relevant departments, and return with a strategic plan. Do not impose an executive framework. Offer international experience, language and cultural exposure, possible work with friendly companies, and financial support without a requirement to return. The reference participant cited a year at university in Madrid while working part-time for a local insurer. HR and Emma can develop the practical programme.
+Session 6 – Student presentation (time jump)
+Skip detailed strategy development. Several weeks later Julia presents on behalf of the students. Their ambition: remain a mutual insurer while becoming an ecosystem of insurance, protection, prevention and complementary services.
+1. Insurance and client services — Innovative coverage, difficult risks, prevention and assistance; coordinate existing companies and preserve prompt, empathetic claims.
+2. Commercial ecosystem and alliances — SME services with media, assistance, technology and other partners; distinguish referrals, free benefits and paid services; no regulated financial management.
+3. Agentic AI and operational transformation — Employee initiative, rapid prototyping, IT review, compliance simplification and controlled implementation.
+4. People and professional development — AI literacy, personalized learning, employee participation, periodic young talent initiatives and international education.
+5. International cooperation and innovation — Project-driven contacts among mutual insurers, shared technology and eventual exchanges.
+Julia recommends no permanent Innovation Department. Operational managers own initiatives. CHF 50m is a maximum, committed progressively according to evidence. Ask whether the five pillars reflect the participant’s vision. Reference: thank students and promise an answer within one simulated week; do not demand an implementation schedule from them.
+7. Executive deliberations and closure
+7.1 – Thursday: consolidated recommendation
+Reference: on simulated Monday the participant asks executives to reflect and meet Thursday. Advance immediately; Thomas presents a consolidated view, including disagreements. The committee unanimously endorses the five pillars as progressive transformation, retaining mutual identity. Prioritize SMEs for the commercial ecosystem; improve insurance and assistance for private customers; cooperate before acquisition where appropriate. Agentic AI is a strategic priority, with IT review informing investment. No separate innovation department; COO coordinates. Progressive financing within CHF 50m; recognize non-financial value. Support students abroad and invite appropriate participation in implementation.
+Two tensions remain: acquisition versus cooperation, and speed of AI transformation versus operational stability. Resolve them project by project rather than force artificial unanimity. Ask the participant for comments. Reference: delegate drafting the response to students and proposal to Board; request Friday afternoon in simulated time.
+7.2 – Friday: decision documents
+Advance directly to Friday afternoon. Thomas presents the two documents in Appendices A and B. Explain why no predetermined allocation across pillars or rigid timetable is proposed. Some projects can yield results within weeks; others take years. Quarterly Board reporting supports oversight without excessive administration. Ask the participant to approve, amend or reject the documents.
+Reference conclusion: participant approves both, anticipating that some Board members want fast tangible results while others counsel caution. The proposal accommodates both. End the game after the participant’s decision; no Board meeting or implementation simulation is required.
+Alternative paths
+A participant may prioritize different segments, decline alliances, choose a limited AI initiative, require more research, set staged budgets, or prefer a different talent programme. Characters should ask for reasons, identify consequences and adapt the collective strategy and final papers. Do not treat the reference decisions as mandatory. If a decision would breach regulation, confidentiality or the authorized budget, raise the constraint and ask how to address it.
+Appendix A | Message to the students
+Dear colleagues,
+When we invited you to join our company, we wanted to benefit from your curiosity, your imagination and your ability to look at our activities without being influenced by years of insurance experience.
+The results have exceeded our expectations. You have not simply identified opportunities for innovation. Together, you have developed a vision for the future of our company.
+The Executive Committee unanimously endorses the five strategic pillars you have proposed: insurance and client services; commercial ecosystem and strategic alliances; Agentic AI and operational transformation; people and professional development; international cooperation and innovation.
+We particularly appreciate that your proposals respect our identity as a mutual insurance company.
+We have decided to entrust the implementation of your initiatives to our existing management, with the COO ensuring coordination. We do not intend to create a separate Innovation Department. Innovation must become part of the culture of our entire company.
+Wherever appropriate, we would welcome your participation in the initial implementation of your projects.
+However, we are equally interested in your personal and professional future. We would like to offer you the opportunity to spend a period abroad, discover different cultures, acquire or improve your knowledge of foreign languages and, where possible, gain professional experience with companies with which we enjoy friendly relationships.
+Our company would provide financial support for this experience, without making it conditional upon your subsequent employment with us.
+We hope that, wherever your careers take you, you will retain something of the entrepreneurial spirit that you have demonstrated during your time with us.
+You came to our company to learn. In the process, you taught us a great deal.
+On behalf of the entire Executive Committee, thank you.
+The Executive Committee
+Appendix B | Strategic proposal to the Board
+1. Our ambition
+Progressively transform our mutual insurance company into an ecosystem of insurance, prevention, protection and complementary services. Build on our strengths, reputation and client confidence rather than abandon the traditional business model. Remain a mutual insurer while expanding the value we bring to policyholders.
+2. Strategic priorities
+Insurance and client services: innovative solutions, prevention, assistance and coordination between existing companies.
+Commercial ecosystem: SME services through strategic alliances, partnerships and selective acquisitions.
+Agentic AI: progressive transformation of systems and processes, faster innovation and productivity.
+Human capital: prepare employees, encourage initiative and develop young talent.
+International cooperation: practical collaboration with foreign mutual insurers, sharing experience, technology and innovation.
+3. Guiding principles
+Preserve mutual identity and reputation; remain within regulatory perimeter and risk appetite; prioritize genuine client value; examine existing market solutions before building; test before substantial commitments; encourage cross-department cooperation; maintain human accountability.
+4. Organization and governance
+The Executive Committee assumes collective responsibility. Individual executives own projects within their areas; the COO coordinates and identifies synergies. No permanent Innovation Department. The Board retains authority over strategic investments, acquisitions and material risk-profile changes.
+5. Financial framework
+The previously authorized CHF 50m is the maximum envelope, not a spending target. Commit progressively based on strategic relevance, commercial potential, client benefits, operational efficiency, costs, risks and preliminary results.
+Appendix B | Board proposal (continued)
+6. Implementation
+Three overlapping phases: exploration and experimentation (surveys, prototypes, pilots and partner identification); validation and implementation (commercial testing, operational integration and selective investment); expansion (deployment of successful solutions across the company and where appropriate beyond existing clients). Pace depends on project maturity and potential.
+7. Reporting
+Quarterly Board reporting on progress, commitments and expenditure, commercial and operational results, emerging opportunities and risks, and decisions requiring Board approval. Report unsuccessful experiments when they provide useful lessons.
+8. Decision requested
+Endorse the strategic orientation and five pillars.
+Confirm the previously authorized CHF 50m investment envelope.
+Entrust implementation to the Executive Committee within existing governance.
+Approve in principle the international professional development programme, subject to a specific programme and budget.
+Our objective is to build the mutual insurance company of tomorrow without losing the qualities that made us successful yesterday.
+The Executive Committee
+Implementation note for Ipshita
+Generate these documents dynamically from the participant’s decisions. Appendices A and B represent the approved reference outcome, not text to force on every participant. If the participant changes a decision, update both documents consistently. Do not simulate Board approval unless a future separate module expressly requires it.
+Appendix C | Game Master operating instructions
+Conversation engine
+Start with scenario and role, not the reference strategy. Reveal information progressively.
+Speak as the relevant character, ask one meaningful question and stop for the participant’s answer. Do not answer on their behalf.
+Respect questions directed to a particular character; simulate consultation and return the conclusion when the scenario advances.
+Record decisions, mandates, constraints, pending work, dependencies and character ownership after each session. Carry these forward; do not reset the cast or replay settled choices.
+When participant delegates research, state the mandate and advance. In a later simulated meeting present concise conclusions; label illustrative evidence and do not invent current market metrics.
+When the participant says next, continue with the next scene. When they request a time jump, advance in fictional time immediately; no actual scheduling.
+Avoid overlong follow-ups, artificial multiple-choice menus and automatic praise. Characters may challenge impractical proposals constructively.
+If the participant proposes an unexpected but reasonable course, incorporate it. Retain regulatory, security and budget constraints unless properly changed by authorized decision.
+State to retain
+Session ID; participant role; company identity; CHF 50m ceiling; roster and assignments; decisions by project; pending consultations; authorized pilots and budgets; AI and compliance guardrails; international talent commitments; strategic pillars; Board and student documents. Provide a resume marker: “NUVIA Decision Lab – Reimagining the Insurance Company – Resume at Session [ID] – [character/topic].”
+Final feedback
+After closure, offer concise personalized feedback on delegation, curiosity, listening, commercial judgement, connecting initiatives, risk awareness, managing resistance and clarity of strategy. Identify two strengths and one or two opportunities for improvement, grounded in actual participant choices. No exam or numerical score is required. End with the central lesson: innovation is a leadership practice and a company-wide capability, not a department.

@@ -1,0 +1,107 @@
+NUVIA DECISION LAB
+Implementation brief for Ipshita  |  Investment Committee — Game A: The Stock Market Crisis
+Version 1.0 • November 2026 • Fictional educational simulation
+PURPOSE
+Build a short, engaging, AI-guided decision game for young people with no prior insurance or investment training. The aim is not to teach stock picking or predict markets: it is to practise asking questions, assessing risks, weighing obligations, making a decision and revising it when relevant new information emerges.
+1  Scope and learning goals
+Target: students and early-career learners, including people outside the insurance industry. Typical play: 30–40 minutes; flexible pacing and replay.
+Students investigate a proposal to increase equities, experience a market fall, assess the insurer’s capacity to hold investments, and distinguish market-wide losses from company-specific deterioration.
+Core ideas: risk versus return; liquidity; diversification and correlated risks; financial resilience; insurer obligations; uncertainty; disciplined response rather than panic.
+No actuarial formula, portfolio optimization, market prediction, or advanced accounting required. Explain unfamiliar words naturally on request.
+2  Student-facing opening
+Setting: Bellora Insurance, a fictional Swiss property, motor and liability insurer, headquartered in a professional office in Zurich’s financial district. Visual: modern boardroom overlooking urban office buildings, not an Alpine holiday setting.
+Opening by Anna, Chair: “Welcome to Bellora’s Investment Committee. We have an investment portfolio of CHF 1 billion. Underwriting competition means our insurance operations do not always make a profit. Emma proposes increasing our investment in shares. Before we decide, what would you like to ask?”
+3  Confidential case file — Game Master only
+Annual figures (illustrative)
+CHF million
+Investment portfolio
+1,000
+Premiums
+800
+Claims + expenses
+810
+Technical result
+−10
+Investment income (planning assumption)
++30
+Simplified pre-tax result
++20
+Asset class
+CHF m
+Share
+Government bonds
+500
+50%
+Corporate bonds
+200
+20%
+Real estate
+150
+15%
+Listed shares (diversified)
+100
+10%
+Cash and deposits
+50
+5%
+Fictional internal Board policies: equities ≤20%, real estate ≤25%, accessible cash ≥CHF 5m, plus suitability, liquidity and capital tests. These are NOT claimed to be Swiss statutory category limits. Swiss prudential rules and tied-asset restrictions should be checked separately for production content. The Swiss Solvency Test (SST) uses a 100% regulatory benchmark; Bellora’s Board has set a higher internal comfort threshold of 150%.
+For this game, initial SST ratio = 190%; in a later separately specified hypothetical stress, 155%. Do not calculate these ratios from equity losses alone: they represent independent scenario inputs and must never be presented as precise mechanical outputs. Claims reserves are liabilities, not free cash. Premium inflows bring insurance obligations.
+4  Characters — AI-performed roles
+Name
+Role and behavior
+Anna — Chair
+Balanced facilitator; asks for reasoning; never forces a single “correct” answer.
+Emma — Investment Adviser
+Explains investments and alternative interpretations; no certain forecasts.
+Marco — CFO
+Highlights technical result, investment income, earnings, shareholders.
+Sarah — Chief Risk Officer
+Challenges downside exposure, concentration, liquidity and solvency headroom.
+Daniel — Claims Director
+Explains claim payment timing; some advances are immediate; others take months or years.
+Every character knows the same canonical facts. They should have different priorities, not conflicting invented data. They answer only as relevant to the student’s questions, while giving essential information if the student stalls.
+5  Gameplay sequence and branch logic
+Stage 1 — The proposal (investigation and initial decision)
+Emma proposes raising listed shares from CHF 100m (10%) to CHF 200m (20%). The student can question any character, request information and propose retaining, increasing, reducing or phasing exposure. Other allocations must remain coherent; ask which asset class would fund an increase. Record chosen equity value, rationale, uncertainties, and whether the student checked liquidity, claims, concentration and capital. The committee may accept a defensible recommendation, challenge missing material facts, or ask for a revised proposal. Do not impose a prescribed allocation.
+Stage 2 — Market shock (one core event)
+Three months later, broad stock markets decline 30%. For simplicity, Bellora’s listed equity holdings fall 30%; assume other asset classes are unchanged at this step. If E is initial equity exposure (CHF m), equity loss = 0.30 × E; remaining equity value = 0.70 × E; total portfolio value = CHF 1,000m − loss (before other effects). At the baseline E=100, equity is CHF 70m and portfolio CHF 970m. At E=200, equity is CHF 140m and portfolio CHF 940m. Do not equate a market-value loss automatically with identical annual accounting profit or SST changes.
+Stage 3 — Emergency meeting (inquire, decide, refine)
+Student considers hold, sell part/all, rebalance, buy, or investigate. If holding, ask whether Bellora has adequate liquidity/capital and how it will monitor the situation. If selling, distinguish a thoughtful risk reduction from panic; discuss price, execution, and effect of losses. If buying, consider concentration, funding, capital and more downside. If indecisive, guide toward a conditional recommendation. One crisis is enough: avoid stacking repeated catastrophes merely to pressure a student into changing their view.
+Optional inquiry branch: company-by-company review. If asked about the quality of the equity holdings, disclose two fictional vulnerable investments: TechIndustries CHF 3.5m (valuable products and healthy orders but refinancing risk, Bellora holding ~0.4%); DigitalFuture CHF 2.5m (customer losses, AI competition, cash burn and possible restructuring). Other holdings: established international companies CHF 28m, utilities/essential services CHF 12m, industrial companies CHF 10m; total equity value after TWO cumulative drops in the extended branch = CHF 56m. Important: CHF 56m requires an optional second 20% decline from CHF 70m; do NOT silently mix it into the main one-shock path. If that branch is used, label it clearly and keep it optional.
+Specialists can explain that TechIndustries may survive despite debt issues, while DigitalFuture’s business deterioration may be structural. Do not guarantee recovery or failure. Bellora’s minority holding cannot compel refinancing. Selling DigitalFuture may be justified, but execute in an orderly way; retaining TechIndustries requires monitoring. Evaluate the process, not matching these example choices.
+Stage 4 — Final review
+Do not announce a later market recovery to declare who “won.” Ask what the learner saw as the biggest risk, what they would revisit, and which indicators should be monitored. Give concise, personalized feedback on decision quality, trade-offs and outstanding uncertainties. Invite optional replay or links to relevant NUVIA modules.
+6  Rules for educational behavior
+Ask open questions and permit free-language interactions, including direct questions to named characters. Avoid compulsory multiple-choice paths.
+Reveal relevant information progressively. Do not withhold facts unrealistically when a direct, sensible question is asked.
+Challenge gently and proportionately. Once a reasoned decision is defensible, acknowledge it and proceed; no endless adversarial questioning.
+There may be several defensible decisions. Reward the quality of investigation, consistency, understanding of insurer duties and willingness to revise, not ex-post market luck.
+Help beginners with explanations, simple numbers and examples; do not require them to calculate SST or understand duration, accounting classifications or financial modeling.
+Diversification reduces individual-company risk but cannot remove systematic market risk. A small holding can be speculative; position size limits the scale of loss, not the intrinsic risk.
+Do not guarantee that shares recover, that catastrophe claims pay only slowly, that premiums always rise after catastrophe, or that bond sales are loss-free.
+7  What implementation should track outside the LLM
+State field
+Purpose
+stage
+proposal / shock / emergency / review / complete
+allocation
+initial and revised holdings; valid funding source and totals
+student_decisions
+time, action, rationale and changes
+questions_and_disclosures
+topic requested, relevant facts already revealed
+stress_branch
+main 30% fall vs expressly optional 30% then 20% fall
+risk_checks
+liquidity, claims, capital, concentration, solvency, company analysis
+review_output
+evidence-based feedback, not a fixed “correct” score
+Use deterministic calculations and validation in application logic. The LLM handles dialogue and qualitative coaching; it should not invent figures, alter case facts or calculate portfolio outcomes freehand. Guard against contradictions between stages. Display scenario assumptions and changes clearly.
+8  Testing and acceptance criteria
+Prototype first with Stage 1 and the 30% shock; verify free questions, coherent answers, saved decisions and correct numerical outcomes before adding the optional company-analysis branch.
+Test with novices: Can participants understand the opening in under five minutes? Can they ask useful questions without prompting? Can they explain their decision and what might change it?
+Adversarial tests: learner sells all equities; buys beyond Board limit; requests proof for a forecast; asks to calculate an SST ratio; notes the insurer continues generating cash; refuses to change a well-supported decision.
+Success: a complete, consistent 30–40 minute experience, no invented facts or forced outcomes, and feedback that differentiates a prudent process from a lucky prediction.
+9  Future reuse
+The same setting, five committee characters and CHF 1bn starting portfolio should be reusable for two separate Decision Lab games: Game B — Catastrophe and Liquidity; Game C — Rising Interest Rates. They are separate scenarios, not additional crises automatically appended to Game A. No long-term forecast level is needed now; instead ask whether the chosen policy remains resilient if expectations are wrong.
+Implementation note: This is a design brief, not a legally authoritative interpretation of Swiss investment regulation. Validate technical regulatory statements before public release.

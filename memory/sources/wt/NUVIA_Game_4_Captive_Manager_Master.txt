@@ -1,0 +1,454 @@
+GAME 4 — YOU ARE THE CAPTIVE MANAGER
+Consolidated working script, facts, decisions and Game Master guidance
+NUVIA DECISION LAB  |  Working master for Ipshita  |  26 October 2026
+Editorial status and source limitations
+This is an edited playable MASTER, not a word-for-word export. The later Level 2 and Level 3 exchanges were accessible in the present conversation; the opening of Game 4 and some earlier Level 2 details are reconstructed from preserved context. Before public release, review reconstructed scenes against the original source dialogue. The case is fictional; financial figures are educational, not actual quotations or actuarial opinions.
+Student instructions
+You are Alex Morgan, manager of GlobalCem’s Swiss captive. Ask questions freely and advise management and the Board. The Game Master plays all other characters. There is no single scripted route. State what information you require, examine risks and financial impacts, and make professional recommendations. The Board—not Alex—makes Board-reserved decisions.
+Characters and governance
+Character
+Role / perspective
+Alex Morgan
+Student; captive manager; presents analyses, negotiates and coordinates
+Anna Weber
+Group CFO and captive Board Chair; concerned with corporate value, capital and governance
+Richard Bennett
+Independent director and former reinsurer; appreciates efficient use of retained risk
+Elisabeth Meyer
+Director; scrutinizes controls, implementation and capacity
+Thomas Berger
+Actuary; validates reserving, pricing and SST results
+Sophie Laurent
+Corporate Insurance Manager / insurance buyer; handles insurance markets
+Martin Keller
+Group Risk and Resilience Manager; prevention, continuity, M&A
+Laura Fischer
+Group General Counsel; claims, contracts and jurisdictions
+Julia Meier
+Captive accountant / financial specialist
+Michael Steiner
+Corporate Treasurer; investment mandate and performance
+Daniel Rossi
+Risk financing analyst
+Isabel Torres
+Local/fronting insurer’s loss adjuster in Mexico
+Level 1 — DISCOVER: Expansion into Property (reconstructed dialogue)
+Scene 1 — Existing captive, new property opportunity
+The captive predates this exercise. It has $45m eligible own funds, is already involved in Employee Benefits and other existing insurance exposures, and now considers GlobalCem’s Property programme.
+Anna Weber: “Our captive is established. Should we extend its role into industrial Property, and what would we have to understand first?”
+Alex — model approach: “Before deciding, obtain plant-by-plant Property Damage and Business Interruption values, historical losses, risk engineering and prevention information, policy structure, accumulation scenarios and the Group’s financial objectives.”
+Sophie Laurent: “GlobalCem operates eighteen cement plants across Switzerland, Germany, Spain, Brazil, Mexico and India. Existing property premiums are approximately $11.2m annually; local deductibles are generally $500,000 per event in the expiring arrangement.”
+Student action / open prompt: Ask for risk, insurance, exposure and claims information; distinguish insurable exposure from desirable captive retention.
+GAME MASTER / EDITOR: Early dialogue reconstructed; do not force a preselected retention.
+Exposure
+Illustrative amount / specification
+Property Damage values
+$4.5bn aggregate across 18 plants
+Business Interruption exposure
+$1.365bn (exposure base, not an automatic limit)
+Recent below-deductible claims
+23 small losses totalling $3.4m; largest $420k
+Main stress scenario
+Illustrative Mexico earthquake loss up to $480m; independently challenge severity and accumulation
+Retrocession programme illustration
+$550m programme limit — provisional analytical figure, not proven MPL/PML maximum
+Scene 2 — Risk engineering and claims experience
+The risk review identifies substantial preventive investment alongside persistent small losses.
+Martin Keller: “We have made major improvements in prevention and protection. Why do small losses remain frequent?”
+Alex — model approach: “Investigate frequencies, underlying causes, maintenance and human factors, and responsibilities at each plant. Different local deductibles can maintain incentives and reflect local financial capacity.”
+Richard Bennett: “I want the physical maximum possible loss explained by site and realistic business interruption dependencies—not a single unexplained catastrophe number.”
+Student action / open prompt: Ask for validated scenarios, MPL versus PML definitions, and differences between one site and multi-site catastrophe accumulation.
+Scene 3 — Fronting and two retrocession contracts
+An international insurer issues locally admitted policies and a parent master policy; ceded exposures are assumed by the captive through reinsurance.
+Sophie Laurent: “The fronting insurer remains responsible under local policies and pays covered claims locally. The captive reimburses the fronter under reinsurance.”
+Thomas Berger: “We need separate contracts: a per-event excess-of-loss programme above the captive retention, and a catastrophe annual aggregate excess protecting the accumulation of the captive’s retained catastrophe losses.”
+Alex — model approach: “Make attachment points, catastrophe definitions, annual aggregation, limits, reinstatements and reinsurance recoveries explicit. Avoid duplicate cover where Spain’s Consorcio covers relevant extraordinary perils.”
+Student action / open prompt: Explain how per-event and aggregate protection differ. Do not conflate the two or assume the fronter has no primary legal obligation.
+Option
+Captive per-event retention
+Main all-perils XoL
+Cat annual aggregate XoL
+Main XoL premium
+Cat premium
+Expected claims
+Projected SST
+A
+$3m
+$547m xs $3m
+$12m xs $6m
+$7.55m
+$0.34m
+$1.35m
+204%
+B
+$5m
+$545m xs $5m
+$20m xs $10m
+$6.75m
+$0.49m
+$1.75m
+178%
+C
+$10m
+$540m xs $10m
+$40m xs $20m
+$5.55m
+$0.81m
+$2.40m
+152%
+Optional $10m extra cat-aggregate limit was discussed, priced separately, and not purchased initially. Full Property premium charged under local policies is illustrative $11m; fronting fee $0.5m; captive gross after fee $10.5m. Captive overhead assumption $0.3m. Approximate expected underwriting contribution: A $0.96m; B $1.21m; C $1.44m. Initial SST ratio approximately 225%; target/risk appetite established by the captive Board. Confirm capitalization and formula conventions before use.
+Scene 4 — The Board selects retention B
+Management presents objective comparisons without independently setting the captive’s risk appetite.
+Thomas Berger: “Our AI-assisted SST service can speed simulations, but I remain accountable for validation. We also need IFRS 17 analysis, distinguishing captive legal-entity figures from consolidated intercompany eliminations.”
+Richard Bennett: “The highest expected contribution is not sufficient reason to take the maximum retention.”
+Anna Weber: “The Board approves Option B: $5m per event, main $545m xs $5m and catastrophe aggregate $20m xs $10m, subject to final contracts and execution.”
+GAME MASTER / EDITOR: Level 1 ends. Highlight strategic decision made by Board; Alex does not vote.
+Level 2 — PRACTICE: Operating the Captive
+Scene 5 — Six months after inception: Mexico claim
+International cover is in force. A German electrical incident gross $180k less $100k deductible leaves $80k ceded to the captive. A Mexican conveyor fire generates a preliminary gross estimate of $1.4m.
+Daniel Rossi: “The Mexican estimate includes Property Damage, emergency costs and production interruption.”
+Alex — model approach: “For material retained claims, review the physical loss, meet local management and the loss adjuster as needed, verify photographs, costs, BI calculations and estimates. Notify the Board for claims over $500k, with prompt escalation of any other material concern.”
+Isabel Torres: “The initial Mexican figures are $550k repair, $150k cleaning and emergency, and $700k Business Interruption: $1.4m before the $250k local deductible.”
+Alex — model approach: “A possible $700k advance requires supporting covered costs. Distinguish external expenses from own staff, and indemnifiable additional cost of working from expenses the company would have incurred anyway.”
+Student action / open prompt: Check deductible, BI logic, advance amount and communication with fronting insurer.
+GAME MASTER / EDITOR: The proposed $700k advance was NOT shown as paid; the actual amount requires verification.
+Identified cost
+USD
+External conveyor parts
+420,000
+Specialist repair contractor
+90,000
+Internal maintenance staff
+40,000
+External cleaning and emergency
+85,000
+Internal cleaning staff
+25,000
+Purchased substitute cement
+160,000
+Total identified gross costs
+820,000
+Less local occurrence deductible
+(250,000)
+Potential covered payment IF all admissible
+570,000
+The $160k substitute cement cost must be tested for incremental cost net of saved production expense. Internal labour may not automatically be indemnifiable. The $570k figure is a ceiling supported by the listed expense amounts only if every line is eligible and no further covered BI is established. Local insurer/fronter pays claims and captive reimburses under treaty. One deductible per covered occurrence under assumed wording.
+Scene 6 — Treasury and investment management
+The captive has pre-existing funds and may recycle liquidity through permitted shareholder loans.
+Alex — model approach: “Consider short deposits for liquidity and Group Treasury management of remaining assets under the captive Board’s mandate. Intragroup lending must respect liquidity, concentration, regulatory and arm’s-length constraints.”
+Michael Steiner: “I manage the captive’s investment portfolio. I should report total investment returns against category-appropriate benchmarks, not just accounting income.”
+Richard Bennett: “Should we consider limited equity/ETF exposure for additional expected return, recognizing market volatility and SST impact?”
+Anna Weber: “Invite the Treasurer at least annually and obtain regular benchmark comparisons. Investment risk appetite belongs to the captive Board.”
+GAME MASTER / EDITOR: Do not equate invested assets with eligible own funds. External verification is needed for current Swiss intragroup and tax safe-harbour rules.
+Scene 7 — Proper captive Board governance
+The captive existed before Property; its financials must include established Employee Benefits and newly retained Property.
+Alex — model approach: “Board agenda includes claims, overall financials, solvency, strategy, Internal Audit, Risk Management and Resilience, Compliance and operating-cost/investment schedules.”
+Anna Weber: “Strategy is about where the captive is going. The Action Plan measures the implementation; they are different.”
+Alex — model approach: “Together with Corporate Insurance, Legal, Finance and Risk and Resilience, we have reviewed all insurance programmes. We recommend investigating captive participation in Liability.”
+Richard Bennett: “Existing Group Internal Audit may need outside insurance specialists as the captive’s activities expand.”
+Elisabeth Meyer: “Evaluate specialized external compliance services, preserving Board accountability.”
+Martin Keller: “Continue ongoing cooperation and an appointed local insurance correspondent in each subsidiary.”
+GAME MASTER / EDITOR: Board meets only 3–4 times per year. Material claims over $500k on Board report, urgent matters escalated immediately.
+Management schedule: six-month operating expenses (USD 000)
+Budget
+Actual
+Fronting fees
+250
+250
+Captive administration
+85
+92
+Actuarial
+45
+49
+Accounting and reporting
+38
+42
+Compliance
+25
+23
+Internal audit support
+30
+28
+Legal
+20
+27
+AI subscriptions
+15
+18
+Subsidiary network
+35
+46
+Board and corporate
+25
+24
+TOTAL
+568
+600
+Operating cost overrun $32k was attributed principally to initial training and rollout of local correspondents. These amounts are management disclosures already reflected in appropriate accounts; do not add a second time to P&L.
+Investment portfolio
+Average assets USD m
+Half-year total return
+Benchmark
+Short deposits
+8
+1.4%
+1.3%
+Swiss government bonds
+15
+1.8%
+2.0%
+Corporate bonds
+19
+2.5%
+2.4%
+Group Treasury portfolio
+10
+2.2%
+2.3%
+<w:tblPr><w:tblStyle w:val="Trameclaire-Accent1"/><w:tblW w:w="0" w:type="auto"/><w:jc w:val="center"/><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr><w:tblGrid><w:gridCol w:w="3283"/><w:gridCol w:w="3283"/><w:gridCol w:w="3283"/></w:tblGrid><w:tr w:rsidR="009433CA" w14:paraId="320B67B1" w14:textId="77777777" w:rsidTr="009433CA"><w:trPr><w:cnfStyle w:val="100000000000" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0"/><w:jc w:val="center"/></w:trPr><w:tc><w:tcPr><w:cnfStyle w:val="001000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0"/><w:tcW w:w="3283" w:type="dxa"/></w:tcPr><w:p w14:paraId="1C5E2C30" w14:textId="77777777" w:rsidR="009433CA" w:rsidRDefault="00000000"><w:r><w:t>Half-year income statement USD m
+Budget
+Actual
+Employee Benefits net earned premium
+5.10
+5.15
+EB net claims
+-3.70
+-4.05
+EB attributable expenses
+-0.35
+-0.37
+EB technical result
+1.05
+0.73
+Property net earned premium
+1.60
+1.63
+Property net claims
+-0.85
+-1.25
+Property attributable expenses
+-0.15
+-0.17
+Property technical result
+0.60
+0.21
+Total technical result
+1.65
+0.94
+Net investment accounting result
+0.72
+0.81
+Other corporate expenses
+-0.10
+-0.13
+Profit before tax
+2.27
+1.62
+<w:tblPr><w:tblStyle w:val="Trameclaire-Accent1"/><w:tblW w:w="0" w:type="auto"/><w:jc w:val="center"/><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr><w:tblGrid><w:gridCol w:w="4925"/><w:gridCol w:w="4925"/></w:tblGrid><w:tr w:rsidR="009433CA" w14:paraId="1E26EEEE" w14:textId="77777777" w:rsidTr="009433CA"><w:trPr><w:cnfStyle w:val="100000000000" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0"/><w:jc w:val="center"/></w:trPr><w:tc><w:tcPr><w:cnfStyle w:val="001000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0"/><w:tcW w:w="4925" w:type="dxa"/></w:tcPr><w:p w14:paraId="63C244A8" w14:textId="77777777" w:rsidR="009433CA" w:rsidRDefault="00000000"><w:r><w:t>Simplified balance sheet USD m
+Amount
+Investments
+52.00
+Cash and short deposits
+8.00
+Receivables
+4.20
+Other assets
+0.80
+Total assets
+65.00
+Insurance and reinsurance liabilities — net summary
+16.50
+Other liabilities
+1.88
+Equity
+46.62
+Validated illustrative half-year SST eligible own funds $46.2m, required solvency capital $26.5m, ratio 174%; Board target 150%. No significant conclusion should be drawn from six-month claims deviations; meaningful insurance patterns may need one year or multiple years. Investment accounting result must be reconciled to benchmark total returns. Figures intentionally simplified, not an IFRS 17 statement.
+Level 3 — DECIDE: Should the captive write Liability?
+Scene 8 — Understand the incumbent Liability programme
+Annual commercial premium $4.8m, general deductible $250k per occurrence, $100m worldwide per-occurrence limit, local policies plus master. The existing deductible is a single corporate amount; varying subsidiary deductibles are only a possible future redesign.
+Sophie Laurent: “Before deciding retention, assess the existing wording, claims management, insurance limits and exposure profile.”
+Alex — model approach: “Ask how EVERY claim or potentially claim-generating incident is reported immediately; role of Group Legal and local lawyers; subrogation against contractors; location of claim files; data by general, product and environmental liability; paid and incurred triangles; coverage and exclusions.”
+Laura Fischer: “The fronting insurer administers claims. The captive monitors material cases, consults Group Legal and may visit affected subsidiaries; mediation or settlement must be coordinated with insurer and legal advisers.”
+GAME MASTER / EDITOR: Do not invent multiple deductible schemes in the historical contract.
+Past five accident years
+Reported claims
+Latest reported incurred USD m
+Year -5
+18
+1.10
+Year -4
+22
+1.45
+Year -3
+20
+1.20
+Year -2
+25
+2.80
+Year -1
+28
+1.95
+TOTAL
+113
+8.50
+<w:tblPr><w:tblStyle w:val="Trameclaire-Accent1"/><w:tblW w:w="0" w:type="auto"/><w:jc w:val="center"/><w:tblLook w:val="04A0" w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="0" w:noVBand="1"/></w:tblPr><w:tblGrid><w:gridCol w:w="1642"/><w:gridCol w:w="1642"/><w:gridCol w:w="1642"/><w:gridCol w:w="1642"/><w:gridCol w:w="1642"/><w:gridCol w:w="1642"/></w:tblGrid><w:tr w:rsidR="009433CA" w14:paraId="15619597" w14:textId="77777777" w:rsidTr="009433CA"><w:trPr><w:cnfStyle w:val="100000000000" w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0"/><w:jc w:val="center"/></w:trPr><w:tc><w:tcPr><w:cnfStyle w:val="001000000000" w:firstRow="0" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:oddVBand="0" w:evenVBand="0" w:oddHBand="0" w:evenHBand="0" w:firstRowFirstColumn="0" w:firstRowLastColumn="0" w:lastRowFirstColumn="0" w:lastRowLastColumn="0"/><w:tcW w:w="1642" w:type="dxa"/></w:tcPr><w:p w14:paraId="319E1539" w14:textId="77777777" w:rsidR="009433CA" w:rsidRDefault="00000000"><w:r><w:t xml:space="preserve">Cumulative incurred triangle USD m
+12m
+24m
+36m
+48m
+60m
+-5
+0.65
+0.85
+1.00
+1.08
+1.10
+-4
+0.75
+1.05
+1.30
+1.45
+—
+-3
+0.60
+0.90
+1.20
+—
+—
+-2
+1.00
+2.80
+—
+—
+—
+-1
+1.95
+—
+—
+—
+—
+After further fictional file review, adjusted preliminary ultimate estimate $8.0m: General Liability $4.10m (79 claims), Products $2.25m (29), accidental Environmental $1.65m (5). Indicative layers gross of deductible: first $250k $5.10m; $250–750k $1.45m; $750k–$1.25m $0.75m; excess $1.25m $0.70m. These five-year statistics are weak for long-tail risk and must be on-exposure and inflation adjusted.
+Scene 9 — Occurrence, claims-made, IBNR and IBNER
+A teacher-led explanation is triggered by terms used in dialogue, without converting the game into a lecture.
+Thomas Berger: “Under an occurrence-based policy, the relevant trigger is the occurrence within that policy’s coverage period, even if the claim emerges later. Under claims-made, first claim date matters, subject to retroactive dates and reporting rules.”
+Professor Risk: “Example: covered accident in 2027, harm apparent in 2029, claim first made in 2030. On occurrence basis, the 2027 policy ordinarily responds; claims-made coverage generally points to the policy responding when the claim is first made, if its conditions are met.”
+Thomas Berger: “IBNR: Incurred But Not Reported, for events whose claims are not yet reported. IBNER: Incurred But Not Enough Reported, additional development expected beyond reserves for claims already reported.”
+Alex — model approach: “Prefer a defined per-occurrence excess layer rather than quota share administration or an aggregate liability stop-loss based on disputed incurred reserves.”
+GAME MASTER / EDITOR: Stop-loss reserve disputes: captive and stop-loss reinsurers may disagree about case reserves/IBNER. Do not treat liability stop-loss as forbidden, just unwanted for this case. Defence costs included within claim amount as simplified exercise assumption.
+Scene 10 — Adequacy of limit and changing business
+The $100m worldwide limit was historically selected using peer comparisons, exposure judgement and cost of additional limits; it has not been rigorously reassessed.
+Alex — model approach: “Update for economic and social inflation and benchmark against comparable large cement producers with similar geographic operations. A company’s size, activities and jurisdictions matter more than generic industry averages.”
+Martin Keller: “M&A means our future exposures differ from historic claims. Group Risk participates in acquisitions and reviews new operations with Insurance, Legal, Finance and captive management.”
+Laura Fischer: “Differentiate future insured operations from inherited historical liabilities, contractual warranties and purchase-agreement indemnities.”
+GAME MASTER / EDITOR: M&A integration follows the basic Liability underwriting exercise, not before.
+Scene 11 — Retained layers and reserves
+Three options are priced as per-occurrence layers above the $250k deductible. Initial premium estimates were too low and challenged by the student.
+Thomas Berger: “Illustrative annual ultimate expected claims: A $0.32m, B $0.46m, C $0.60m. We must project reserves over multiple underwriting years, including IBNR and IBNER, and check whole-captive SST.”
+Alex — model approach: “I challenge the first allocation of retained premium and market premium. The lower-frequency upper commercial layer should be compared with competitive market quotations. Total renewal premium should be benchmarked against an inflation-adjusted no-captive renewal, not last year’s amount.”
+Sophie Laurent: “We shall use an illustrative no-captive renewal premium of $5.50m, compared with expiring $4.80m, then compare equivalent captive participation structures.”
+GAME MASTER / EDITOR: Earlier fictitious quoting below expiring premium was rejected and is NOT final scenario.
+Annual USD m
+No captive
+A: $0.5m xs $0.25m
+B: $1m xs $0.25m
+C: $2m xs $0.25m
+Commercial risk premium
+5.50
+4.35
+3.95
+3.55
+Fronting fees
+Included
+0.25
+0.25
+0.25
+Captive premium
+—
+0.90
+1.30
+1.75
+Total premium collected from subsidiaries
+5.50
+5.50
+5.50
+5.55
+Expected captive claims
+—
+0.32
+0.46
+0.60
+Additional captive expense
+—
+0.05
+0.06
+0.08
+Expected technical contribution
+—
+0.53
+0.78
+1.07
+Additional SST capital
+—
+1.80
+2.90
+4.70
+Projected whole-captive SST
+174%
+164%
+156%
+144%
+Illustrative expected group annual economic cost, before imputed capital charge: No captive $5.50m; A $4.92m; B $4.72m; C $4.48m, based on commercial premium + fronting fees + captive ultimate expected claims + incremental expense (internal captive premiums eliminate in Group consolidation). Illustrative 8% charge on incremental SST capital yields economic gains A $436k, B $548k, C $644k relative to $5.5m. These are *expected* outcomes, not guaranteed savings, and depend on the coherence of market quotations.
+Scene 12 — The renewal decision
+Renewal is imminent, so waiting for all M&A consequences is not practicable.
+Alex — model approach: “Option B uses capital reasonably. Investment income is part of the economic pricing of long-tail liability. A 156% SST is above our 150% Board target; 100% is the principal regulatory SST adequacy point, though intervention measures and supervisory expectations also matter. Identify prudence margins in actuarial estimates; avoid double counting. Write annual cover, renewed and reassessed every year; preserve coverage for prior-year occurrences as claims develop.”
+Thomas Berger: “The actuarial best estimate, uncertainty margin and prudential provisions should be shown separately, as applicable.”
+Anna Weber: “The Board approves Option B ($1m xs $250k), subject to finalized wording, actual pricing and validated capital. Newly acquired companies require separate assessment.”
+Alex — further argument: “Swiss captive technical fluctuation provisions can be considered, within applicable restrictions, as a buffer against volatility. Their status, accounting and SST treatment must be verified; it is not an automatic transfer of any desired profit.”
+GAME MASTER / EDITOR: Do not state that higher SST is inherently bad; discuss economically efficient capital within governance and risk appetite. Group Treasurer projects investment income on appropriately modeled payout patterns.
+Postscript — Integration of the SolarRoof acquisition
+Scene 13 — New business joining the group
+SolarRoof Systems is a fictional industrial-roofing, waterproofing, renovation and photovoltaic-installation business. This section is a shorter integration exercise, not a repetition of underwriting.
+Martin Keller: “We should review acquisition policies, claims statistics, new operations and resilience practices before deciding what belongs in GlobalCem’s programmes.”
+Sophie Laurent: “SolarRoof has Property/BI, Liability, Employee Benefits/Accident and Construction/Erection arrangements, with six months until renewal.”
+Alex — model approach: “Leave Construction/Erection unchanged for now; clarify project-by-project versus annual open cover. Ask HR to review Employee Benefits, with potential later integration. Property and Liability appear modest in size and may be integrated after operations review, RM/resilience findings and whole-captive solvency analysis. Do not rush ahead of renewal.”
+Anna Weber: “Appoint a local correspondent, address any urgent uninsured gap immediately, and return with recommended programme changes before renewal.”
+GAME MASTER / EDITOR: Case not intended to reteach full underwriting. SolarRoof case values below are fictional starting information.
+SolarRoof summary
+Illustrative information
+Headquarters
+Germany; operations Germany, Switzerland, Austria, Poland
+Turnover and staff
+€180m; 850 employees
+Property/BI premium and values
+€240k; €60m principal property values; €50k deductible
+General/Products Liability
+€420k premium; €20m limit; €100k deductible
+Employee Benefits/Accident
+€680k premium across four countries
+Construction/Erection
+€190k; confirm per-project vs annual policy
+Three-year claims Property
+14 claims, €310k incurred
+Three-year claims Liability
+19 claims, €740k incurred
+Three-year claims EB/Accident
+32 claims, €420k incurred
+Three-year claims Construction/Erection
+11 claims, €280k incurred
+Deferred advanced topic — Allocation and transfer pricing
+Once a programme is designed, premiums should be allocated between subsidiaries on a defensible risk basis. Headquarters service charges and captive reinsurance pricing raise related transfer-pricing questions, deferred to an advanced exercise. Crucially, local/fronting insurers invoice and collect insurance premiums from subsidiaries; after fees, premiums are ceded to the captive and retrocessionaires as provided in contracts. Subsidiaries do not pay captive insurance premiums directly to Headquarters.
+Confidential Game Master directives
+Reveal supporting data when the student asks; avoid a rigid linear menu.
+Do not prematurely invent crises, re-open settled questions or make Board decisions for Alex.
+Keep the technical financial ledger consistent; distinguish paid claims, reserves, incurred claims, premiums and internal transfers.
+Insurer/fronting company is the actual local claim-paying counterparty; captive reimburses according to reinsurance.
+Differentiate expired underwriting periods from ongoing long-tail coverage obligations.
+When uncertain on country-specific law, taxes, FINMA standards or IFRS rules, flag for subject-matter verification.
+Prioritize significant judgement and professional dialogue over excessive detail.
+Conclude Level 3 after liability Board recommendation and concise SolarRoof integration case.
+Publication checklist / items to verify
+Reconcile source wording for opening Level 1 and early Level 2 scenes against the original transcript.
+Check the sample financial statements, retrocession premium assumptions, SST and modelling consistency before public release.
+Confirm fictitious claims are not presented as real insurance cases.
+Establish an editorial system for confidential GM facts, scenario states, per-game numerical checking and multilingual translation.

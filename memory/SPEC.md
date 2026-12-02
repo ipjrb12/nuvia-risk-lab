@@ -50,5 +50,6 @@ No authentication or roles are implemented for this educational prototype.
 ## November 2026 catalogue alignment (19 labs, 5 groups)
 - Sections renamed/reordered exactly per memory/sources/catalogue.txt; home numbers 01–19 follow list order. Group E = Entrepreneurship, Innovation & Corporate Strategy.
 - New live cases in backend/cases_data3.py: `crm` (06 Corporate Risk Manager, section corporate-risk-manager), `brazil` (13 International Assignment, international-assignment), `lossadj` (16 Claims Management – International Expansion, claims-expansion), `inspection` (17 Risk Inspection, risk-inspection), `mga` (19 NOVENTIS, noventis-mga). All debrief mode; sources crm/brazil/lossadj/inspect/mga.txt.
-- 18 Reimagining the Insurance Company (reimagining-insurer): landing page only, no master document → CaseConsole "not yet configured".
+- 18 Reimagining (reimagining-insurer): live case `reimagine` in backend/cases_data4.py (source reimagine.txt), 16 characters, debrief.
+- 01 Underwriter Levels 2 & 3: live cases `uw-practice` (section underwriter-practice) and `uw-decide` (underwriter-decide) in cases_data4.py (source game1.txt), 20-point score; rendered by CaseConsole on /miller/practice and /miller/decide. All 19 labs now live.
 - Section page shows CaseConsole for every slug except the 5 original workspace labs (family-underwriting, family-claims, corporate-underwriting, captive-management, broking).

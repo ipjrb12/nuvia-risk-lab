@@ -6,11 +6,14 @@ from fastapi.responses import StreamingResponse
 from cases_data import CASES, PHOTOS
 from cases_data2 import CASES2, PHOTOS2
 from cases_data3 import CASES3, PHOTOS3
+from cases_data4 import CASES4, PHOTOS4
 
 CASES.update(CASES2)
 CASES.update(CASES3)
+CASES.update(CASES4)
 PHOTOS.update(PHOTOS2)
 PHOTOS.update(PHOTOS3)
+PHOTOS.update(PHOTOS4)
 from lib.db import db
 from lib.llm import assess, friendly_error, stream_reply
 from models.cases import CaseCharacter, CaseInfo, CaseMessageCreate, CaseMission, CaseSession, CaseStreamEvent, CaseSummary, RevealedNote

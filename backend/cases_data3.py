@@ -1,7 +1,7 @@
 """Cases from the November 2026 master documents.
 06 Corporate Risk Manager (crm.txt) · 13 International Assignment – Brazil (brazil.txt) ·
 16 Claims Management – International Expansion (lossadj.txt) · 17 Risk Inspection (inspect.txt) · 19 NOVENTIS MGA (mga.txt).
-All in /app/memory/sources/. Lab 18 (Reimagining the Insurance Company) has no master document yet, so it has no case.
+All in /app/memory/sources/. Lab 18 lives in cases_data4.py.
 """
 from cases_data import ch, gate
 
