@@ -42,6 +42,7 @@ export interface MillerProgress {
 export interface MillerSession {
   id: string;
   level: 1;
+  user_id?: string | null;
   status: "active" | "complete";
   messages: MillerMessage[];
   discovered: string[];

@@ -6,6 +6,9 @@ import { apiGet, apiPost, apiStreamPost } from "@/lib/api";
 import type { AssessmentReport, MillerMessage } from "@/lib/decisionLab";
 import type { CaseCharacter, CaseInfo, CaseSession, CaseStreamEvent, CaseSummary } from "@/lib/cases";
 import { Button } from "@/components/ui/button";
+import { useAuth } from "@clerk/react";
+import { Link } from "react-router-dom";
+import { latestSession } from "@/lib/account";
 import { Textarea } from "@/components/ui/textarea";
 
 const AVATAR_COLORS = ["#0d96a7", "#0b2846", "#c28a1d", "#3a7ca5", "#2f6f5e", "#7a4f9a", "#b4574a", "#45627a"];
@@ -47,11 +50,15 @@ export default function CaseConsole({ section }: { section: string }) {
   const [recommendation, setRecommendation] = useState("");
   const [report, setReport] = useState<AssessmentReport | null>(null);
 
+  const { isSignedIn } = useAuth();
   useEffect(() => {
     setSession(null); setReport(null); setError(""); setCharacter("");
-    const saved = storageKey ? localStorage.getItem(storageKey) : null;
-    if (saved) apiGet<CaseSession>(`/case-sessions/${saved}`).then(setSession).catch(() => localStorage.removeItem(storageKey));
-  }, [storageKey]);
+    if (!storageKey || !caseId || !isSignedIn) return;
+    // Resume this browser's session (claimed on first signed-in open), else the latest one saved to the account on any device.
+    const saved = localStorage.getItem(storageKey);
+    const load = (id: string | null) => id ? apiGet<CaseSession>(`/case-sessions/${id}`).then((s) => { localStorage.setItem(storageKey, s.id); setSession(s); }) : Promise.resolve();
+    load(saved).catch(() => { localStorage.removeItem(storageKey); return latestSession(caseId).then(load); }).then(() => saved ? undefined : latestSession(caseId).then(load)).catch(() => undefined);
+  }, [storageKey, caseId, isSignedIn]);
   useEffect(() => { if (info && !character) setCharacter(info.characters[0]?.id ?? ""); }, [info, character]);
 
   const start = useMutation({ mutationFn: () => apiPost<CaseSession>(`/cases/${caseId}/sessions`, {}), onSuccess: (s) => { localStorage.setItem(storageKey, s.id); setSession(s); setReport(null); toast.success("Case started"); } });
@@ -102,7 +109,7 @@ export default function CaseConsole({ section }: { section: string }) {
 
         <div data-testid="case-conversation" className="flex min-h-[560px] flex-col overflow-hidden rounded-2xl border border-[#d8e5eb] bg-[#eef5f7]">
           <div className="flex items-center justify-between gap-3 bg-[#0b2846] px-4 py-3 text-white"><div className="flex items-center gap-2 text-sm font-semibold"><MessageCircle size={16} className="text-[#65e6e8]" /> Live conversation</div>{session && <button type="button" data-testid="case-fresh-button" onClick={fresh} className="inline-flex items-center gap-1 rounded-full border border-white/20 px-3 py-1 text-[11px] font-semibold text-white/75 hover:bg-white/10"><RotateCcw size={12} /> Fresh start</button>}</div>
-          {!session ? <div data-testid="case-start-state" className="flex flex-1 flex-col items-center justify-center p-8 text-center"><div className="grid h-14 w-14 place-items-center rounded-2xl bg-[#dff7f8] text-[#0d96a7]"><Sparkles size={24} /></div><h4 className="mt-4 font-heading text-xl font-semibold text-[#0b2846]">Begin Level {info.level}</h4><ul className="mt-3 max-w-lg space-y-2 text-left text-sm leading-6 text-[#5d7485]">{info.opening_facts.map((f) => <li key={f}>· {f}</li>)}</ul><Button data-testid="case-start-button" onClick={() => start.mutate()} disabled={start.isPending} className="mt-6 rounded-full bg-[#0b2846] px-6 text-white hover:bg-[#123e60]">{start.isPending ? "Opening…" : "Start the case"} <ArrowRight size={15} /></Button></div> : <>
+          {!session ? <div data-testid="case-start-state" className="flex flex-1 flex-col items-center justify-center p-8 text-center"><div className="grid h-14 w-14 place-items-center rounded-2xl bg-[#dff7f8] text-[#0d96a7]"><Sparkles size={24} /></div><h4 className="mt-4 font-heading text-xl font-semibold text-[#0b2846]">Begin Level {info.level}</h4><ul className="mt-3 max-w-lg space-y-2 text-left text-sm leading-6 text-[#5d7485]">{info.opening_facts.map((f) => <li key={f}>· {f}</li>)}</ul>{isSignedIn ? <Button data-testid="case-start-button" onClick={() => start.mutate()} disabled={start.isPending} className="mt-6 rounded-full bg-[#0b2846] px-6 text-white hover:bg-[#123e60]">{start.isPending ? "Opening…" : "Start the case"} <ArrowRight size={15} /></Button> : <Link to="/sign-in" data-testid="case-sign-in-to-start" className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#0b2846] px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-[#123e60]">Sign in to start the case <ArrowRight size={15} /></Link>}</div> : <>
             <div data-testid="case-message-list" className="flex-1 space-y-4 overflow-y-auto p-4 sm:p-6" style={{ maxHeight: 560 }}>{session.messages.map((m) => <Bubble key={m.id} m={m} chars={info.characters} />)}{streaming && <div data-testid="case-streaming" className="flex items-center gap-2 text-xs font-semibold text-[#0d96a7]"><span className="h-2 w-2 animate-pulse rounded-full bg-[#15c5d5]" /> Thinking…</div>}</div>
             <div className="border-t border-[#d5e3e8] bg-white p-3 sm:p-4"><div data-testid="case-speaking-with" className="mb-2 flex items-center gap-2 text-xs font-semibold text-[#668094]">{who?.image_url && <img src={who.image_url} alt="" className="h-6 w-6 rounded-full object-cover" />}Speaking with {who?.name ?? "the Game Master"}</div><div className="flex items-end gap-2"><Textarea data-testid="case-question-input" value={draft} onChange={(e) => setDraft(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); void send(); } }} placeholder="Ask a question, give advice or make a decision…" className="min-h-[56px] resize-none rounded-xl border-[#cbdde3]" /><Button data-testid="case-send-button" onClick={() => void send()} disabled={!draft.trim() || streaming} size="icon-lg" className="rounded-xl bg-[#15c5d5] text-[#08213a] hover:bg-[#65e6e8]"><Send size={17} /></Button></div>{error && <p data-testid="case-error" className="mt-2 text-xs font-semibold text-[#b44d44]">{error}</p>}</div>
           </>}

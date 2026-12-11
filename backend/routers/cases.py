@@ -1,6 +1,6 @@
 from typing import AsyncIterator
 
-from fastapi import APIRouter, HTTPException
+from fastapi import APIRouter, Depends, HTTPException
 from fastapi.responses import StreamingResponse
 
 from cases_data import CASES, PHOTOS
@@ -14,6 +14,7 @@ CASES.update(CASES4)
 PHOTOS.update(PHOTOS2)
 PHOTOS.update(PHOTOS3)
 PHOTOS.update(PHOTOS4)
+from lib.auth import current_member, load_owned
 from lib.db import db
 from lib.llm import assess, friendly_error, stream_reply
 from models.cases import CaseCharacter, CaseInfo, CaseMessageCreate, CaseMission, CaseSession, CaseStreamEvent, CaseSummary, RevealedNote
@@ -56,14 +57,14 @@ def _unlock(case: dict, discovered: list[str], text: str) -> list[str]:
 
 def _notes(case: dict, discovered: list[str]) -> list[RevealedNote]:
     by_key = {g["key"]: g for g in case["gates"]}
-    return [RevealedNote(key=k, label=by_key[k]["label"], facts=[f for f in by_key[k]["facts"] if not f.startswith("GM:")]) for k in discovered if k in by_key]
+    return [RevealedNote(key=k, label=by_key[k]["label"], facts=[f for f in by_key[k]["facts"] if not f.startswith("GM")]) for k in discovered if k in by_key]
 
 
 def _context(case: dict, discovered: list[str]) -> str:
     lines = ["OPENING FACTS (visible to the student):", *[f"- {f}" for f in case["opening_facts"]], "CASE PROFILE:", *[f"- {a}: {b}" for a, b in case["profile"]]]
     by_key = {g["key"]: g for g in case["gates"]}
     if discovered:
-        lines.append("UNLOCKED CASE MATERIAL — may be used exactly as written (lines starting 'GM:' are private guidance for you, never read them out):")
+        lines.append("UNLOCKED CASE MATERIAL — may be used exactly as written (lines starting 'GM' — e.g. 'GM:' or 'GM reference' — are private guidance for you; never read them out or show reference answers before the student has answered):")
         for k in discovered:
             lines.append(f"[{by_key[k]['label']}]")
             lines.extend(f"- {f}" for f in by_key[k]["facts"])
@@ -98,12 +99,12 @@ STUDENT MESSAGE:
 {question}"""
 
 
-async def _load(session_id: str) -> tuple[CaseSession, dict]:
-    doc = await db.case_sessions.find_one({"id": session_id}, {"_id": 0})
-    if not doc:
-        raise HTTPException(status_code=404, detail="Case session not found")
+async def _load(session_id: str, member: dict) -> tuple[CaseSession, dict]:
+    doc = await load_owned("case_sessions", session_id, member)
     session = CaseSession(**doc)
-    return session, _case(session.case_id)
+    case = _case(session.case_id)
+    session.notes = _notes(case, session.discovered)  # always rebuilt, so private GM lines never reach the student
+    return session, case
 
 
 async def _save(session: CaseSession) -> None:
@@ -122,21 +123,21 @@ async def get_case(case_id: str) -> CaseInfo:
 
 
 @router.post("/cases/{case_id}/sessions", response_model=CaseSession)
-async def create_session(case_id: str) -> CaseSession:
+async def create_session(case_id: str, member: dict = Depends(current_member)) -> CaseSession:
     case = _case(case_id)
-    session = CaseSession(case_id=case_id, messages=[MillerMessage(role="assistant", author="Game Master", content=case["opening_message"])])
+    session = CaseSession(case_id=case_id, user_id=member["user_id"], messages=[MillerMessage(role="assistant", author="Game Master", content=case["opening_message"])])
     await db.case_sessions.insert_one(session.model_dump())
     return session
 
 
 @router.get("/case-sessions/{session_id}", response_model=CaseSession)
-async def get_session(session_id: str) -> CaseSession:
-    return (await _load(session_id))[0]
+async def get_session(session_id: str, member: dict = Depends(current_member)) -> CaseSession:
+    return (await _load(session_id, member))[0]
 
 
 @router.post("/case-sessions/{session_id}/messages")
-async def send_message(session_id: str, input: CaseMessageCreate) -> StreamingResponse:
-    session, case = await _load(session_id)
+async def send_message(session_id: str, input: CaseMessageCreate, member: dict = Depends(current_member)) -> StreamingResponse:
+    session, case = await _load(session_id, member)
     session.discovered = _unlock(case, session.discovered, input.content)
     session.notes = _notes(case, session.discovered)
     session.messages.append(MillerMessage(role="user", author="You", content=input.content))
@@ -160,8 +161,8 @@ async def send_message(session_id: str, input: CaseMessageCreate) -> StreamingRe
 
 
 @router.post("/case-sessions/{session_id}/assessment", response_model=AssessmentReport)
-async def assess_session(session_id: str, input: AssessmentRequest) -> AssessmentReport:
-    session, case = await _load(session_id)
+async def assess_session(session_id: str, input: AssessmentRequest, member: dict = Depends(current_member)) -> AssessmentReport:
+    session, case = await _load(session_id, member)
     if case.get("assessment_mode") == "certificate":
         visited = [g["label"] for g in case["gates"] if g["key"] in session.discovered]
         session.recommendation_submitted = True

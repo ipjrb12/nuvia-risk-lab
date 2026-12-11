@@ -18,6 +18,7 @@ export interface RevealedNote { key: string; label: string; facts: string[] }
 export interface CaseSession {
   id: string;
   case_id: string;
+  user_id?: string | null;
   status: "active" | "complete";
   messages: MillerMessage[];
   discovered: string[];

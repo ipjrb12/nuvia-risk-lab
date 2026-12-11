@@ -53,3 +53,12 @@ No authentication or roles are implemented for this educational prototype.
 - 18 Reimagining (reimagining-insurer): live case `reimagine` in backend/cases_data4.py (source reimagine.txt), 16 characters, debrief.
 - 01 Underwriter Levels 2 & 3: live cases `uw-practice` (section underwriter-practice) and `uw-decide` (underwriter-decide) in cases_data4.py (source game1.txt), 20-point score; rendered by CaseConsole on /miller/practice and /miller/decide. All 19 labs now live.
 - Section page shows CaseConsole for every slug except the 5 original workspace labs (family-underwriting, family-claims, corporate-underwriting, captive-management, broking).
+
+## Accounts (Phase 2 — Emergent-managed Clerk: Google + email/password)
+- Clerk owns credentials, email verification, password reset and short-lived session JWTs (verified locally via JWKS in backend/clerk_auth.py).
+- `users` collection (lib/auth.py `current_member`): user_id (Clerk id), name, email, email_verified, role (admin|member), status, created_at, env. First admins via ADMIN_EMAIL (verified email, first sign-in).
+- All lab session/chat/assessment routes (cases + miller) require sign-in; sessions carry `user_id`; others' sessions answer 404. Anonymous pre-login sessions are claimed by the first signed-in user opening them (lib/auth.py `load_owned`).
+- Public: /sections, /cases, /cases/{id}, /miller/case (overviews). Routes: /sign-in, /sign-up, /account (profile + learning history via GET /api/me/sessions), /admin/users (GET /api/users, PATCH /api/users/{id}/role).
+- Case consoles resume the browser's session or the latest account session (any device).
+- Session `notes` are rebuilt on every load and exclude any fact starting with "GM" (private game-master guidance).
+- Next phases: 3 entitlements, 4 Stripe (Emergent sandbox), 5 access codes, 6 AI usage tracking, 7 admin + tests.

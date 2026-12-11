@@ -2,14 +2,29 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { ArrowUpRight, Menu, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Show, UserButton } from "@clerk/react";
+import { useMe } from "@/lib/account";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 
 const LOGO_URL = "/nuvia-logo.png";
 const links = [
   { to: "/", label: "Home" },
   { to: "/#modules", label: "Decision Lab" },
-  { to: "/miller/discover", label: "My Learning" },
+  { to: "/account", label: "My Learning" },
 ];
+
+function AuthControls() {
+  const { data: me } = useMe();
+  return (
+    <>
+      <Show when="signed-out"><Link to="/sign-in" data-testid="header-sign-in-link" className="rounded-full bg-[#e6b84a] px-4 py-1.5 text-xs font-bold text-[#0b2846] transition-colors duration-200 hover:bg-[#f0c860]">Sign in</Link></Show>
+      <Show when="signed-in">
+        {me?.role === "admin" && <Link to="/admin/users" data-testid="header-admin-link" className="text-xs font-bold uppercase tracking-[0.12em] text-[#e6b84a] hover:text-[#f0c860]">Admin</Link>}
+        <span data-testid="header-user-button"><UserButton /></span>
+      </Show>
+    </>
+  );
+}
 
 export default function BrandHeader() {
   const [open, setOpen] = useState(false);
@@ -29,7 +44,9 @@ export default function BrandHeader() {
             </NavLink>
           ))}
           <Link to="/#modules" data-testid="header-explore-link" className="flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white/80 transition-colors duration-200 hover:bg-white/20 hover:text-white"><Sparkles size={13} className="text-[#e6b84a]" /> Explore labs</Link>
+          <AuthControls />
         </nav>
+        <div className="flex items-center gap-3 md:hidden"><AuthControls /></div>
         <Sheet open={open} onOpenChange={setOpen}>
           <SheetTrigger render={<Button data-testid="mobile-navigation-button" variant="ghost" size="icon" className="text-white hover:bg-white/10 md:hidden" />}><Menu /></SheetTrigger>
           <SheetContent data-testid="mobile-navigation-panel" side="right" className="border-[#163c5d] bg-[#0a2846] text-white">

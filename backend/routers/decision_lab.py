@@ -1,7 +1,7 @@
 import os
 from typing import AsyncIterator
 
-from fastapi import APIRouter, HTTPException
+from fastapi import Depends, APIRouter, HTTPException
 from fastapi.responses import StreamingResponse
 from emergentintegrations.llm.chat import LlmChat, StreamDone, TextDelta, UserMessage
 
@@ -23,6 +23,8 @@ from models.decision_lab import (
     SectionInfo,
     now_iso,
 )
+
+from lib.auth import current_member, load_owned
 
 router = APIRouter()
 
@@ -105,10 +107,8 @@ def _clean_doc(doc: dict) -> dict:
     return doc
 
 
-async def _load_session(session_id: str) -> MillerSession:
-    doc = await db.miller_sessions.find_one({"id": session_id})
-    if not doc:
-        raise HTTPException(status_code=404, detail="Miller session not found")
+async def _load_session(session_id: str, member: dict) -> MillerSession:
+    doc = await load_owned("miller_sessions", session_id, member)
     return MillerSession(**_clean_doc(doc))
 
 
@@ -183,21 +183,21 @@ async def get_public_case() -> PublicCase:
 
 
 @router.post("/miller/sessions", response_model=MillerSession)
-async def create_miller_session(input: MillerSessionCreate) -> MillerSession:
+async def create_miller_session(input: MillerSessionCreate, member: dict = Depends(current_member)) -> MillerSession:
     opening = MillerMessage(role="assistant", author="Game Master", content="You are the Miller family’s risk adviser. Mrs. Miller has welcomed you to their mainly wooden home near the River Alba. The family is concerned about fire, theft, flooding, hurricanes, and their cars. You may investigate in any order — who would you like to speak with first, or what would you like to ask?")
-    session = MillerSession(level=input.level, messages=[opening])
+    session = MillerSession(level=input.level, user_id=member["user_id"], messages=[opening])
     await db.miller_sessions.insert_one(session.model_dump())
     return session
 
 
 @router.get("/miller/sessions/{session_id}", response_model=MillerSession)
-async def get_miller_session(session_id: str) -> MillerSession:
-    return await _load_session(session_id)
+async def get_miller_session(session_id: str, member: dict = Depends(current_member)) -> MillerSession:
+    return await _load_session(session_id, member)
 
 
 @router.post("/miller/sessions/{session_id}/messages")
-async def stream_miller_message(session_id: str, input: MillerMessageCreate) -> StreamingResponse:
-    session = await _load_session(session_id)
+async def stream_miller_message(session_id: str, input: MillerMessageCreate, member: dict = Depends(current_member)) -> StreamingResponse:
+    session = await _load_session(session_id, member)
     newly_discovered = _discoveries(input.content, input.character)
     for key in newly_discovered:
         if key not in session.discovered:
@@ -242,8 +242,8 @@ def _score(name: str, score: int, rationale: str) -> AssessmentDimension:
 
 
 @router.post("/miller/sessions/{session_id}/assessment", response_model=AssessmentReport)
-async def assess_miller_session(session_id: str, input: AssessmentRequest) -> AssessmentReport:
-    session = await _load_session(session_id)
+async def assess_miller_session(session_id: str, input: AssessmentRequest, member: dict = Depends(current_member)) -> AssessmentReport:
+    session = await _load_session(session_id, member)
     rubric = ["Quality of investigation", "Understanding of relevant risks", "Analysis of alternatives", "Professional reasoning", "Quality of final decision"]
     all_facts = "\n".join(f"- {f}" for item in DISCLOSURES.values() for f in item["facts"]) + "\n" + "\n".join(f"- {r}" for r in LOCKED_RULES)
     transcript = "\n".join(f"{m.author}: {m.content}" for m in session.messages)
@@ -256,7 +256,7 @@ async def assess_miller_session(session_id: str, input: AssessmentRequest) -> As
         dims = [AssessmentDimension(name=d["name"], score=d["score"], rationale=d.get("rationale", "")) for d in ai["dimensions"]]
         return AssessmentReport(dimensions=dims, total=sum(d.score for d in dims), strengths=ai["strengths"], opportunities=ai["opportunities"], learning_points=ai["learning_points"], recommendation=input.recommendation)
     # Fallback heuristic if the AI assessor is unavailable.
-    session = await _load_session(session_id)
+    session = await _load_session(session_id, member)
     corpus = " ".join(message.content for message in session.messages) + " " + input.recommendation
     lowered = corpus.lower()
     facts = len(session.discovered)

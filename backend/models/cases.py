@@ -46,6 +46,7 @@ class RevealedNote(BaseModel):
 class CaseSession(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     case_id: str
+    user_id: str | None = None
     status: Literal["active", "complete"] = "active"
     messages: list[MillerMessage] = Field(default_factory=list)
     discovered: list[str] = Field(default_factory=list)

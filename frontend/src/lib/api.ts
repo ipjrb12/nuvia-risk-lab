@@ -18,11 +18,18 @@ export class ApiError extends Error {
 
 type JsonBody = unknown;
 
+// Clerk session token (short-lived JWT, refreshed by Clerk) for protected routes; null when signed out.
+type ClerkGlobal = { session?: { getToken: () => Promise<string | null> } | null };
+async function authHeaders(): Promise<Record<string, string>> {
+  const clerk = (window as unknown as { Clerk?: ClerkGlobal }).Clerk;
+  const token = await clerk?.session?.getToken().catch(() => null);
+  return token ? { Authorization: `Bearer ${token}` } : {};
+}
+
 async function request<T>(method: string, path: string, body?: JsonBody): Promise<T> {
-  // Auth rides the httpOnly session cookie automatically — never add auth headers here.
   const res = await fetch(`${BASE}${path}`, {
     method,
-    headers: body === undefined ? undefined : { "Content-Type": "application/json" },
+    headers: { ...(await authHeaders()), ...(body === undefined ? {} : { "Content-Type": "application/json" }) },
     body: body === undefined ? undefined : JSON.stringify(body),
   });
 
@@ -52,7 +59,7 @@ export async function apiStreamPost<T>(
 ): Promise<void> {
   const res = await fetch(`${BASE}${path}`, {
     method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "text/event-stream" },
+    headers: { ...(await authHeaders()), "Content-Type": "application/json", Accept: "text/event-stream" },
     body: JSON.stringify(body),
   });
   if (!res.ok) {
